@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 85,
-  "last_30_days_visits": 85,
+  "all_time_pageviews": 89,
+  "last_30_days_visits": 89,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 85
+      "visits": 89
     }
   ],
   "cities": [
@@ -17,7 +17,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 98
+      "visits": 103
     },
     {
       "country_code": "US",
@@ -53,7 +53,7 @@
       "city": "Charlotte",
       "latitude": 35.2,
       "longitude": -80.8,
-      "visits": 2
+      "visits": 3
     },
     {
       "country_code": "US",
@@ -101,5 +101,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-11-29T16:44:41.039Z"
+  "updated_at": "2026-11-30T19:40:59.934Z"
 }
