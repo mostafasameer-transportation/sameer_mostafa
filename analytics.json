@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 89,
-  "last_30_days_visits": 89,
+  "all_time_pageviews": 91,
+  "last_30_days_visits": 91,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 89
+      "visits": 91
     }
   ],
   "cities": [
@@ -40,20 +40,20 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "Florida",
-      "city": "Orlando",
-      "latitude": 28.5,
-      "longitude": -81.4,
+      "region": "North Carolina",
+      "city": "Charlotte",
+      "latitude": 35.2,
+      "longitude": -80.8,
       "visits": 4
     },
     {
       "country_code": "US",
       "country": "United States",
-      "region": "North Carolina",
-      "city": "Charlotte",
-      "latitude": 35.2,
-      "longitude": -80.8,
-      "visits": 3
+      "region": "Florida",
+      "city": "Orlando",
+      "latitude": 28.5,
+      "longitude": -81.4,
+      "visits": 4
     },
     {
       "country_code": "US",
@@ -101,5 +101,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-11-30T19:40:59.934Z"
+  "updated_at": "2026-12-02T11:16:52.444Z"
 }
