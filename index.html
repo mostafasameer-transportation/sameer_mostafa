@@ -2051,6 +2051,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <a href="#skills" data-t="skills"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#D7A6FF"><path d="m14 6 4-4 4 4-4 4M13 7l4 4-9 9a2.8 2.8 0 0 1-4-4zM4 4l5 5"/></svg><span>Skills</span></a>
       <a href="#projects" data-t="projects"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#78B9FF"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2M13 8l-2 6"/></svg><span>Projects</span></a>
       <a href="#contact" data-t="contact"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#FF9EAE"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contact</span></a>
+      <button class="nav-theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch to light mode"><span class="theme-toggle-icon" aria-hidden="true">☀</span><span class="theme-toggle-label">Light mode</span></button>
     </nav>
   </div>
 </div>
@@ -4702,5 +4703,84 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   .photo-carousel-indicator span.active{width:18px!important;background:#79e6d4!important}
   .photo-carousel-indicator span:not(.active){width:5px!important}
 </style>
+
+<style id="profile-theme-toggle-styles">
+  .nav-theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;padding:7px 11px;border:1px solid var(--rule-strong);border-radius:18px;background:var(--panel-2);color:var(--ink);font:600 12px 'Inter',sans-serif;cursor:pointer;white-space:nowrap;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+  .nav-theme-toggle:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .nav-theme-toggle:focus-visible{outline:2px solid var(--pulse);outline-offset:3px}
+  .theme-toggle-icon{font-size:15px;line-height:1}
+  @media(max-width:760px){#navbar .nav-theme-toggle{width:100%;min-height:46px;justify-content:flex-start;padding:10px 8px;border:0;border-top:1px solid var(--rule);border-radius:0;background:transparent;font-size:15px!important}}
+  html[data-theme="light"]{
+    color-scheme:light;
+    --bg:#F5F7FB;--bg-2:#EDF2F8;--panel:#FFFFFF;--panel-2:#F1F5FA;
+    --ink:#172235;--ink-soft:#4B5A70;--ink-faint:#68778D;
+    --accent:#145DB8;--accent-dim:#246BC5;--accent-soft:rgba(20,93,184,.10);
+    --pulse:#087F78;--pulse-soft:rgba(8,127,120,.10);
+    --rule:rgba(24,43,68,.12);--rule-strong:rgba(24,43,68,.20);
+  }
+  html[data-theme="light"] body{
+    background:radial-gradient(circle at 15% 10%,rgba(20,93,184,.08),transparent 28%),radial-gradient(circle at 85% 20%,rgba(8,127,120,.07),transparent 24%),linear-gradient(180deg,#F8FAFD 0%,#EDF2F8 55%,#F8FAFD 100%);
+    color:var(--ink);
+  }
+  html[data-theme="light"] body::before{background:linear-gradient(rgba(24,43,68,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(24,43,68,.045) 1px,transparent 1px);opacity:.45}
+  html[data-theme="light"] body::after{opacity:.22}
+  html[data-theme="light"] #navbar{background:rgba(248,250,253,.88);border-bottom-color:rgba(24,43,68,.13)}
+  html[data-theme="light"] .nav-links a{color:#26364D;text-shadow:none}
+  html[data-theme="light"] .nav-links a:hover,html[data-theme="light"] .nav-links a.active{color:#0D4F9E}
+  html[data-theme="light"] .nav-theme-toggle{background:#E7EEF7;color:#18304D;border-color:rgba(24,43,68,.2)}
+  html[data-theme="light"] .nav-toggle{background:#E7EEF7;color:#18304D}
+  html[data-theme="light"] .stats{background:rgba(255,255,255,.82)}
+  html[data-theme="light"] .stat-marquee-item{color:#46566D}
+  html[data-theme="light"] .net-panel,html[data-theme="light"] .cv-secondary{background:rgba(255,255,255,.78)}
+  html[data-theme="light"] .net-node .nlabel{fill:#172235}
+  html[data-theme="light"] .net-node .ntag{fill:#68778D}
+  html[data-theme="light"] .net-node.center .nlabel{fill:#fff}
+  html[data-theme="light"] .hero .bio{color:#26364D!important}
+  html[data-theme="light"] .graduation-cover figcaption{background:rgba(255,255,255,.94);color:#42536A}
+  html[data-theme="light"] .photo-carousel-stage{background:radial-gradient(ellipse at center,#E6EDF5 0%,#DCE5EF 75%)}
+  html[data-theme="light"] .photo-carousel-indicator span{background:rgba(30,50,75,.45)}
+  html[data-theme="light"] .photo-carousel-indicator span.active{background:#087F78}
+  html[data-theme="light"] .timeline .t-item .what,html[data-theme="light"] .t-item .what{color:#26364D}
+  html[data-theme="light"] .nav-links{background-color:transparent}
+  @media(max-width:760px){html[data-theme="light"] #navbar .nav-links{background:rgba(248,250,253,.99);border-color:rgba(24,43,68,.18);box-shadow:0 18px 40px rgba(24,43,68,.15)}html[data-theme="light"] #navbar .nav-links a{border-bottom-color:rgba(24,43,68,.1)}}
+  html[data-theme="light"] .linkrow a{background:rgba(255,255,255,.72);border-color:rgba(24,43,68,.15)}
+  html[data-theme="light"] .cv-card{background:linear-gradient(125deg,rgba(20,93,184,.08),rgba(8,127,120,.045) 58%,rgba(255,255,255,.72));box-shadow:0 18px 55px rgba(24,43,68,.08)}
+  html[data-theme="light"] .cv-secondary{color:#18304D;border-color:rgba(24,43,68,.2)}
+  html[data-theme="light"] .hero-photo{box-shadow:0 0 0 1px rgba(24,43,68,.16),0 18px 42px rgba(24,43,68,.14)!important}
+  html[data-theme="light"] .nav-avatar{border-color:rgba(24,43,68,.3)}
+  html[data-theme="light"] .section-icon{background:color-mix(in srgb,var(--section-icon-color) 9%,#fff)}
+  html[data-theme="light"] .net-node circle{fill:#fff}
+  html[data-theme="light"] .net-node.center circle{fill:var(--accent)}
+  html[data-theme="light"] .legend-dot{box-shadow:0 0 0 2px rgba(24,43,68,.08)}
+  html[data-theme="light"] .stat-marquee-item .mini-mark{background:#fff;color:#18304D}
+  html[data-theme="light"] .stat-marquee-item .rg-mark{color:#fff}
+  @media(prefers-reduced-motion:reduce){.nav-theme-toggle{transition:none}}
+</style>
+
+<script id="profile-theme-toggle-script">
+(function(){
+  var root=document.documentElement;
+  var button=document.getElementById('themeToggle');
+  if(!button)return;
+  var saved=null;
+  try{saved=localStorage.getItem('mostafa-profile-theme')}catch(e){}
+  var initial=saved==='light'?'light':'dark';
+  function applyTheme(theme,save){
+    root.setAttribute('data-theme',theme);
+    var light=theme==='light';
+    button.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');
+    button.setAttribute('title',light?'Switch to dark mode':'Switch to light mode');
+    var icon=button.querySelector('.theme-toggle-icon');
+    var label=button.querySelector('.theme-toggle-label');
+    if(icon)icon.textContent=light?'☾':'☀';
+    if(label)label.textContent=light?'Dark mode':'Light mode';
+    if(save){try{localStorage.setItem('mostafa-profile-theme',theme)}catch(e){}}
+  }
+  applyTheme(initial,false);
+  button.addEventListener('click',function(){
+    applyTheme(root.getAttribute('data-theme')==='light'?'dark':'light',true);
+  });
+})();
+</script>
 </body>
 </html>
