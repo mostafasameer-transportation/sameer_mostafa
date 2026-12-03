@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 91,
-  "last_30_days_visits": 91,
+  "all_time_pageviews": 96,
+  "last_30_days_visits": 96,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 91
+      "visits": 96
     }
   ],
   "cities": [
@@ -17,7 +17,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 103
+      "visits": 110
     },
     {
       "country_code": "US",
@@ -101,5 +101,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-02T11:16:52.444Z"
+  "updated_at": "2026-12-03T14:21:22.297Z"
 }
