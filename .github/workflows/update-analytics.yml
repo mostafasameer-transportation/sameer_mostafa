@@ -2,6 +2,9 @@ name: Refresh public website analytics
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-analytics.yml"
   schedule:
     - cron: "17 6 * * *"
 
@@ -124,7 +127,7 @@ jobs:
               cities,
               updated_at: new Date().toISOString()
             };
-            fs.writeFileSync('analytics.json', JSON.stringify(output, null, 2) + '\\n');
+            fs.writeFileSync('analytics.json', JSON.stringify(output, null, 2) + '\n');
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
 
