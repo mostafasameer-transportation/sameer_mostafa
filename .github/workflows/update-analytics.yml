@@ -5,6 +5,12 @@ on:
   schedule:
     - cron: "17 6 * * *"
 
+# Serialize analytics refreshes on the same branch. Other website commits are
+# handled by the fetch/rebase-style publish loop below.
+concurrency:
+  group: refresh-public-website-analytics-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -14,6 +20,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Fetch aggregated GoatCounter statistics
         env:
@@ -22,7 +30,6 @@ jobs:
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          const https = require('node:https');
 
           const code = process.env.GOATCOUNTER_SITE_CODE;
           const token = process.env.GOATCOUNTER_API_TOKEN;
@@ -34,7 +41,7 @@ jobs:
           const base = `https://${code}.goatcounter.com/api/v0`;
           const end = new Date();
           const start = new Date(end.getTime() - 30 * 24 * 60 * 60 * 1000);
-          const iso = d => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
+          const iso = d => d.toISOString().replace(/\\.\\d{3}Z$/, 'Z');
 
           async function api(path) {
             const response = await fetch(base + path, {
@@ -93,9 +100,7 @@ jobs:
             }
             const cities = Array.from(cityTotals.values()).sort((a, b) => b.visits - a.visits);
 
-            // Location breakdowns include the city events too. Remove those event
-            // counts from country totals to keep the original country pageview
-            // markers comparable with the dashboard's pageview-only counters.
+            // Remove custom city-event counts from country pageview totals.
             for (const country of countries) {
               const cityEventVisits = cities
                 .filter(city => city.country_code === country.code)
@@ -103,8 +108,7 @@ jobs:
               country.visits = Math.max(0, (Number(country.visits) || 0) - cityEventVisits);
             }
 
-            // GoatCounter's totals include custom events. Subtract event totals so
-            // the dashboard's existing pageview/visit counters remain pageview-only.
+            // Exclude custom events from pageview/visit counters.
             const daily = Math.max(0,
               (Number(total.total) || (total.stats || []).reduce((sum, item) => sum + (Number(item.daily) || 0), 0))
               - (Number(total.total_events) || 0)
@@ -120,18 +124,53 @@ jobs:
               cities,
               updated_at: new Date().toISOString()
             };
-            fs.writeFileSync('analytics.json', JSON.stringify(output, null, 2) + '\n');
+            fs.writeFileSync('analytics.json', JSON.stringify(output, null, 2) + '\\n');
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
 
       - name: Publish updated public dashboard data
+        shell: bash
         run: |
-          if git diff --quiet -- analytics.json; then
-            echo "Analytics data has not changed."
-            exit 0
+          set -euo pipefail
+
+          if [[ "${GITHUB_REF_TYPE}" != "branch" ]]; then
+            echo "This workflow must publish to a branch, not a tag."
+            exit 1
           fi
+
+          # Preserve the freshly generated file while synchronizing the checkout.
+          cp analytics.json "${RUNNER_TEMP}/analytics.json"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add analytics.json
-          git commit -m "Refresh public website analytics"
-          git push
+
+          for attempt in 1 2 3 4 5; do
+            echo "Publishing analytics (attempt ${attempt}/5)..."
+
+            # Move the local checkout to the latest remote commit, retaining
+            # every website edit made since this workflow started.
+            git fetch origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+
+            # Reapply only the generated analytics file on top of that latest commit.
+            cp "${RUNNER_TEMP}/analytics.json" analytics.json
+            git add analytics.json
+
+            if git diff --cached --quiet; then
+              echo "Analytics data has not changed."
+              exit 0
+            fi
+
+            git commit -m "Refresh public website analytics"
+
+            if git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"; then
+              echo "Analytics dashboard data published successfully."
+              exit 0
+            fi
+
+            echo "Push was rejected, likely because another commit arrived. Synchronizing and retrying..."
+            sleep $((attempt * 2))
+          done
+
+          echo "Unable to publish analytics after 5 attempts."
+          exit 1
