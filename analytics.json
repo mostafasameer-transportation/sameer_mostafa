@@ -1,12 +1,37 @@
 {
   "status": "ready",
-  "all_time_pageviews": 96,
-  "last_30_days_visits": 96,
+  "all_time_pageviews": 118,
+  "last_30_days_visits": 113,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 96
+      "visits": 120
+    },
+    {
+      "code": "BD",
+      "country": "Bangladesh",
+      "visits": 3
+    },
+    {
+      "code": "SA",
+      "country": "Saudi Arabia",
+      "visits": 2
+    },
+    {
+      "code": "FR",
+      "country": "France",
+      "visits": 1
+    },
+    {
+      "code": "JP",
+      "country": "Japan",
+      "visits": 1
+    },
+    {
+      "code": "NO",
+      "country": "Norway",
+      "visits": 1
     }
   ],
   "cities": [
@@ -58,6 +83,141 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "Texas",
+      "city": "College Station",
+      "latitude": 30.6,
+      "longitude": -96.3,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "New York",
+      "city": "New York City",
+      "latitude": 40.7,
+      "longitude": -74,
+      "visits": 1
+    },
+    {
+      "country_code": "NO",
+      "country": "Norway",
+      "region": "Trondelag",
+      "city": "Trondheim",
+      "latitude": 63.4,
+      "longitude": 10.4,
+      "visits": 1
+    },
+    {
+      "country_code": "JP",
+      "country": "Japan",
+      "region": "Tokyo",
+      "city": "Tokyo",
+      "latitude": 35.7,
+      "longitude": 139.7,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Tennessee",
+      "city": "Arlington",
+      "latitude": 35.3,
+      "longitude": -89.7,
+      "visits": 1
+    },
+    {
+      "country_code": "SA",
+      "country": "Saudi Arabia",
+      "region": "Eastern Province",
+      "city": "Khobar",
+      "latitude": 26.3,
+      "longitude": 50.2,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Utah",
+      "city": "Salt Lake City",
+      "latitude": 40.8,
+      "longitude": -111.9,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "New York",
+      "city": "Ithaca",
+      "latitude": 42.4,
+      "longitude": -76.5,
+      "visits": 1
+    },
+    {
+      "country_code": "BD",
+      "country": "Bangladesh",
+      "region": "Dhaka Division",
+      "city": "Dhaka",
+      "latitude": 23.7,
+      "longitude": 90.4,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Missouri",
+      "city": "St. Louis",
+      "latitude": 38.6,
+      "longitude": -90.2,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Nebraska",
+      "city": "Lincoln",
+      "latitude": 40.8,
+      "longitude": -96.7,
+      "visits": 1
+    },
+    {
+      "country_code": "FR",
+      "country": "France",
+      "region": "Occitanie",
+      "city": "Montpellier",
+      "latitude": 43.6,
+      "longitude": 3.9,
+      "visits": 1
+    },
+    {
+      "country_code": "BD",
+      "country": "Bangladesh",
+      "region": "Chattogram",
+      "city": "Chattogram",
+      "latitude": 22.3,
+      "longitude": 91.8,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Colorado",
+      "city": "Denver",
+      "latitude": 39.7,
+      "longitude": -105,
+      "visits": 1
+    },
+    {
+      "country_code": "BD",
+      "country": "Bangladesh",
+      "region": "Chittagong",
+      "city": "Chattogram",
+      "latitude": 22.3,
+      "longitude": 91.8,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "District of Columbia",
       "city": "Washington",
       "latitude": 38.9,
@@ -101,5 +261,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-03T14:21:22.297Z"
+  "updated_at": "2026-12-04T15:21:22.993Z"
 }
