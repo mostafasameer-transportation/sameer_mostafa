@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 118,
-  "last_30_days_visits": 113,
+  "all_time_pageviews": 123,
+  "last_30_days_visits": 108,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 120
+      "visits": 107
     },
     {
       "code": "BD",
@@ -16,7 +16,7 @@
     {
       "code": "SA",
       "country": "Saudi Arabia",
-      "visits": 2
+      "visits": 3
     },
     {
       "code": "FR",
@@ -42,16 +42,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 110
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Georgia",
-      "city": "Atlanta",
-      "latitude": 33.7,
-      "longitude": -84.4,
-      "visits": 11
+      "visits": 101
     },
     {
       "country_code": "US",
@@ -69,7 +60,16 @@
       "city": "Charlotte",
       "latitude": 35.2,
       "longitude": -80.8,
-      "visits": 4
+      "visits": 5
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Georgia",
+      "city": "Atlanta",
+      "latitude": 33.7,
+      "longitude": -84.4,
+      "visits": 5
     },
     {
       "country_code": "US",
@@ -79,6 +79,15 @@
       "latitude": 28.5,
       "longitude": -81.4,
       "visits": 4
+    },
+    {
+      "country_code": "SA",
+      "country": "Saudi Arabia",
+      "region": "Eastern Province",
+      "city": "Khobar",
+      "latitude": 26.3,
+      "longitude": 50.2,
+      "visits": 2
     },
     {
       "country_code": "US",
@@ -123,15 +132,6 @@
       "city": "Arlington",
       "latitude": 35.3,
       "longitude": -89.7,
-      "visits": 1
-    },
-    {
-      "country_code": "SA",
-      "country": "Saudi Arabia",
-      "region": "Eastern Province",
-      "city": "Khobar",
-      "latitude": 26.3,
-      "longitude": 50.2,
       "visits": 1
     },
     {
@@ -261,5 +261,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-04T15:21:22.993Z"
+  "updated_at": "2026-12-05T16:03:02.475Z"
 }
