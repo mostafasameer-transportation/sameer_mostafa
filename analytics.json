@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 128,
-  "last_30_days_visits": 108,
+  "all_time_pageviews": 136,
+  "last_30_days_visits": 106,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 105
+      "visits": 104
     },
     {
       "code": "BD",
@@ -42,7 +42,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 108
+      "visits": 100
     },
     {
       "country_code": "US",
@@ -51,7 +51,7 @@
       "city": "Sunshine Parkway",
       "latitude": 26.5,
       "longitude": -80.2,
-      "visits": 10
+      "visits": 7
     },
     {
       "country_code": "US",
@@ -60,7 +60,7 @@
       "city": "Charlotte",
       "latitude": 35.2,
       "longitude": -80.8,
-      "visits": 5
+      "visits": 6
     },
     {
       "country_code": "US",
@@ -87,6 +87,15 @@
       "city": "College Station",
       "latitude": 30.6,
       "longitude": -96.3,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "District of Columbia",
+      "city": "Washington",
+      "latitude": 38.9,
+      "longitude": -77,
       "visits": 2
     },
     {
@@ -209,15 +218,6 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "District of Columbia",
-      "city": "Washington",
-      "latitude": 38.9,
-      "longitude": -77,
-      "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
       "region": "Texas",
       "city": "San Marcos",
       "latitude": 29.9,
@@ -245,15 +245,6 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "Maryland",
-      "city": "Baltimore",
-      "latitude": 39.3,
-      "longitude": -76.6,
-      "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
       "region": "Georgia",
       "city": "Atlanta",
       "latitude": 33.7,
@@ -261,5 +252,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-06T15:39:36.896Z"
+  "updated_at": "2026-12-08T18:21:32.351Z"
 }
