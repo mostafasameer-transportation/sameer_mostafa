@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 140,
-  "last_30_days_visits": 105,
+  "all_time_pageviews": 152,
+  "last_30_days_visits": 113,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 108
+      "visits": 112
     },
     {
       "code": "BD",
@@ -32,6 +32,11 @@
       "code": "NO",
       "country": "Norway",
       "visits": 1
+    },
+    {
+      "code": "RO",
+      "country": "Romania",
+      "visits": 1
     }
   ],
   "cities": [
@@ -42,7 +47,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 97
+      "visits": 108
     },
     {
       "country_code": "US",
@@ -70,6 +75,24 @@
       "latitude": 28.5,
       "longitude": -81.4,
       "visits": 4
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "California",
+      "city": "San Jose",
+      "latitude": 37.3,
+      "longitude": -121.9,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "New York",
+      "city": "New York City",
+      "latitude": 40.7,
+      "longitude": -74,
+      "visits": 2
     },
     {
       "country_code": "SA",
@@ -101,6 +124,15 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "Florida",
+      "city": "Cape Coral",
+      "latitude": 26.6,
+      "longitude": -81.9,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "Georgia",
       "city": "Atlanta",
       "latitude": 33.7,
@@ -110,10 +142,28 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "Massachusetts",
+      "city": "Boston",
+      "latitude": 42.4,
+      "longitude": -71.1,
+      "visits": 1
+    },
+    {
+      "country_code": "RO",
+      "country": "Romania",
+      "region": "Bucharest",
+      "city": "Bucharest",
+      "latitude": 44.4,
+      "longitude": 26.1,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "New York",
-      "city": "New York City",
-      "latitude": 40.7,
-      "longitude": -74,
+      "city": "Buffalo",
+      "latitude": 42.9,
+      "longitude": -78.9,
       "visits": 1
     },
     {
@@ -232,25 +282,7 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Cape Coral",
-      "latitude": 26.6,
-      "longitude": -81.9,
-      "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Virginia",
-      "city": "Plum Creek",
-      "latitude": 37.1,
-      "longitude": -80.5,
-      "visits": 1
     }
   ],
-  "updated_at": "2026-12-09T22:56:04.015Z"
+  "updated_at": "2026-12-10T22:39:15.103Z"
 }
