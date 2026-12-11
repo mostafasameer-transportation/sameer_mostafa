@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 152,
-  "last_30_days_visits": 113,
+  "all_time_pageviews": 163,
+  "last_30_days_visits": 120,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 112
+      "visits": 113
     },
     {
       "code": "BD",
@@ -17,6 +17,21 @@
       "code": "SA",
       "country": "Saudi Arabia",
       "visits": 3
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
+      "visits": 1
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "visits": 1
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "visits": 1
     },
     {
       "code": "FR",
@@ -47,16 +62,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 108
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Sunshine Parkway",
-      "latitude": 26.5,
-      "longitude": -80.2,
-      "visits": 7
+      "visits": 115
     },
     {
       "country_code": "US",
@@ -66,6 +72,24 @@
       "latitude": 35.2,
       "longitude": -80.8,
       "visits": 6
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Florida",
+      "city": "Sunshine Parkway",
+      "latitude": 26.5,
+      "longitude": -80.2,
+      "visits": 6
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "District of Columbia",
+      "city": "Washington",
+      "latitude": 38.9,
+      "longitude": -77,
+      "visits": 4
     },
     {
       "country_code": "US",
@@ -115,15 +139,6 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "District of Columbia",
-      "city": "Washington",
-      "latitude": 38.9,
-      "longitude": -77,
-      "visits": 2
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
       "region": "Florida",
       "city": "Cape Coral",
       "latitude": 26.6,
@@ -138,6 +153,42 @@
       "latitude": 33.7,
       "longitude": -84.4,
       "visits": 2
+    },
+    {
+      "country_code": "BR",
+      "country": "Brazil",
+      "region": "Sao Paulo",
+      "city": "Sao Paulo",
+      "latitude": -23.5,
+      "longitude": -46.6,
+      "visits": 1
+    },
+    {
+      "country_code": "CA",
+      "country": "Canada",
+      "region": "Ontario",
+      "city": "Toronto",
+      "latitude": 43.7,
+      "longitude": -79.4,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "California",
+      "city": "San Francisco",
+      "latitude": 37.8,
+      "longitude": -122.4,
+      "visits": 1
+    },
+    {
+      "country_code": "DE",
+      "country": "Germany",
+      "region": "Hessen",
+      "city": "Frankfurt am Main",
+      "latitude": 50.1,
+      "longitude": 8.7,
+      "visits": 1
     },
     {
       "country_code": "US",
@@ -282,7 +333,16 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Maryland",
+      "city": "Baltimore",
+      "latitude": 39.3,
+      "longitude": -76.6,
+      "visits": 1
     }
   ],
-  "updated_at": "2026-12-10T22:39:15.103Z"
+  "updated_at": "2026-12-11T23:30:50.056Z"
 }
