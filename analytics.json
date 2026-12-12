@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 163,
-  "last_30_days_visits": 120,
+  "all_time_pageviews": 170,
+  "last_30_days_visits": 126,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 113
+      "visits": 114
     },
     {
       "code": "BD",
@@ -19,13 +19,13 @@
       "visits": 3
     },
     {
-      "code": "BR",
-      "country": "Brazil",
-      "visits": 1
-    },
-    {
       "code": "CA",
       "country": "Canada",
+      "visits": 2
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
       "visits": 1
     },
     {
@@ -62,7 +62,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 115
+      "visits": 117
     },
     {
       "country_code": "US",
@@ -103,19 +103,19 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "California",
-      "city": "San Jose",
-      "latitude": 37.3,
-      "longitude": -121.9,
-      "visits": 2
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
       "region": "New York",
       "city": "New York City",
       "latitude": 40.7,
       "longitude": -74,
+      "visits": 3
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "California",
+      "city": "San Jose",
+      "latitude": 37.3,
+      "longitude": -121.9,
       "visits": 2
     },
     {
@@ -148,11 +148,38 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "Maryland",
+      "city": "Baltimore",
+      "latitude": 39.3,
+      "longitude": -76.6,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "Georgia",
       "city": "Atlanta",
       "latitude": 33.7,
       "longitude": -84.4,
       "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Pennsylvania",
+      "city": "Philadelphia",
+      "latitude": 39.9,
+      "longitude": -75.2,
+      "visits": 1
+    },
+    {
+      "country_code": "CA",
+      "country": "Canada",
+      "region": "British Columbia",
+      "city": "Metro Vancouver Regional",
+      "latitude": 49.3,
+      "longitude": -123.1,
+      "visits": 1
     },
     {
       "country_code": "BR",
@@ -333,16 +360,7 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Maryland",
-      "city": "Baltimore",
-      "latitude": 39.3,
-      "longitude": -76.6,
-      "visits": 1
     }
   ],
-  "updated_at": "2026-12-12T02:03:39.893Z"
+  "updated_at": "2026-12-12T22:06:58.958Z"
 }
