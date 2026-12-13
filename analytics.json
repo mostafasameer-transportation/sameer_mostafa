@@ -1,16 +1,26 @@
 {
   "status": "ready",
-  "all_time_pageviews": 170,
-  "last_30_days_visits": 126,
+  "all_time_pageviews": 183,
+  "last_30_days_visits": 138,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 114
+      "visits": 121
     },
     {
       "code": "BD",
       "country": "Bangladesh",
+      "visits": 3
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "visits": 3
+    },
+    {
+      "code": "FR",
+      "country": "France",
       "visits": 3
     },
     {
@@ -29,18 +39,13 @@
       "visits": 1
     },
     {
-      "code": "DE",
-      "country": "Germany",
-      "visits": 1
-    },
-    {
-      "code": "FR",
-      "country": "France",
-      "visits": 1
-    },
-    {
       "code": "JP",
       "country": "Japan",
+      "visits": 1
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
       "visits": 1
     },
     {
@@ -62,7 +67,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 117
+      "visits": 122
     },
     {
       "country_code": "US",
@@ -89,16 +94,7 @@
       "city": "Washington",
       "latitude": 38.9,
       "longitude": -77,
-      "visits": 4
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Orlando",
-      "latitude": 28.5,
-      "longitude": -81.4,
-      "visits": 4
+      "visits": 5
     },
     {
       "country_code": "US",
@@ -107,6 +103,15 @@
       "city": "New York City",
       "latitude": 40.7,
       "longitude": -74,
+      "visits": 4
+    },
+    {
+      "country_code": "DE",
+      "country": "Germany",
+      "region": "Hessen",
+      "city": "Frankfurt am Main",
+      "latitude": 50.1,
+      "longitude": 8.7,
       "visits": 3
     },
     {
@@ -116,6 +121,24 @@
       "city": "San Jose",
       "latitude": 37.3,
       "longitude": -121.9,
+      "visits": 3
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Florida",
+      "city": "Orlando",
+      "latitude": 28.5,
+      "longitude": -81.4,
+      "visits": 3
+    },
+    {
+      "country_code": "FR",
+      "country": "France",
+      "region": "Ile-de-France",
+      "city": "Paris",
+      "latitude": 48.9,
+      "longitude": 2.3,
       "visits": 2
     },
     {
@@ -164,6 +187,33 @@
       "visits": 2
     },
     {
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Provincie Noord-Holland",
+      "city": "Amsterdam",
+      "latitude": 52.4,
+      "longitude": 4.9,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Illinois",
+      "city": "Chicago",
+      "latitude": 41.9,
+      "longitude": -87.7,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Illinois",
+      "city": "Naperville",
+      "latitude": 41.8,
+      "longitude": -88.1,
+      "visits": 1
+    },
+    {
       "country_code": "US",
       "country": "United States",
       "region": "Pennsylvania",
@@ -206,15 +256,6 @@
       "city": "San Francisco",
       "latitude": 37.8,
       "longitude": -122.4,
-      "visits": 1
-    },
-    {
-      "country_code": "DE",
-      "country": "Germany",
-      "region": "Hessen",
-      "city": "Frankfurt am Main",
-      "latitude": 50.1,
-      "longitude": 8.7,
       "visits": 1
     },
     {
@@ -362,5 +403,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-12T22:06:58.958Z"
+  "updated_at": "2026-12-13T22:18:42.135Z"
 }
