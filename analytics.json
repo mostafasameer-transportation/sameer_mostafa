@@ -1,16 +1,21 @@
 {
   "status": "ready",
-  "all_time_pageviews": 183,
-  "last_30_days_visits": 138,
+  "all_time_pageviews": 190,
+  "last_30_days_visits": 141,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 121
+      "visits": 128
     },
     {
       "code": "BD",
       "country": "Bangladesh",
+      "visits": 3
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
       "visits": 3
     },
     {
@@ -27,11 +32,6 @@
       "code": "SA",
       "country": "Saudi Arabia",
       "visits": 3
-    },
-    {
-      "code": "CA",
-      "country": "Canada",
-      "visits": 2
     },
     {
       "code": "BR",
@@ -57,6 +57,11 @@
       "code": "RO",
       "country": "Romania",
       "visits": 1
+    },
+    {
+      "code": "TW",
+      "country": "Taiwan",
+      "visits": 1
     }
   ],
   "cities": [
@@ -67,7 +72,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 122
+      "visits": 123
     },
     {
       "country_code": "US",
@@ -124,15 +129,6 @@
       "visits": 3
     },
     {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Orlando",
-      "latitude": 28.5,
-      "longitude": -81.4,
-      "visits": 3
-    },
-    {
       "country_code": "FR",
       "country": "France",
       "region": "Ile-de-France",
@@ -171,6 +167,15 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "Florida",
+      "city": "Orlando",
+      "latitude": 28.5,
+      "longitude": -81.4,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "Maryland",
       "city": "Baltimore",
       "latitude": 39.3,
@@ -185,6 +190,33 @@
       "latitude": 33.7,
       "longitude": -84.4,
       "visits": 2
+    },
+    {
+      "country_code": "TW",
+      "country": "Taiwan",
+      "region": "Taipei",
+      "city": "Taipei",
+      "latitude": 25.1,
+      "longitude": 121.5,
+      "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Minnesota",
+      "city": "Minneapolis",
+      "latitude": 45,
+      "longitude": -93.3,
+      "visits": 1
+    },
+    {
+      "country_code": "CA",
+      "country": "Canada",
+      "region": "British Columbia",
+      "city": "Burnaby",
+      "latitude": 49.3,
+      "longitude": -123,
+      "visits": 1
     },
     {
       "country_code": "NL",
@@ -403,5 +435,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-13T22:18:42.135Z"
+  "updated_at": "2026-12-15T01:58:35.488Z"
 }
