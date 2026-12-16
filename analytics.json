@@ -1,22 +1,22 @@
 {
   "status": "ready",
-  "all_time_pageviews": 193,
-  "last_30_days_visits": 142,
+  "all_time_pageviews": 196,
+  "last_30_days_visits": 143,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 124
+      "visits": 128
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "visits": 4
     },
     {
       "code": "BD",
       "country": "Bangladesh",
       "visits": 3
-    },
-    {
-      "code": "CA",
-      "country": "Canada",
-      "visits": 2
     },
     {
       "code": "DE",
@@ -72,7 +72,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 126
+      "visits": 127
     },
     {
       "country_code": "US",
@@ -138,6 +138,15 @@
       "visits": 2
     },
     {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Illinois",
+      "city": "Chicago",
+      "latitude": 41.9,
+      "longitude": -87.7,
+      "visits": 2
+    },
+    {
       "country_code": "SA",
       "country": "Saudi Arabia",
       "region": "Eastern Province",
@@ -162,15 +171,6 @@
       "city": "Cape Coral",
       "latitude": 26.6,
       "longitude": -81.9,
-      "visits": 2
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Orlando",
-      "latitude": 28.5,
-      "longitude": -81.4,
       "visits": 2
     },
     {
@@ -234,15 +234,6 @@
       "city": "Amsterdam",
       "latitude": 52.4,
       "longitude": 4.9,
-      "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Illinois",
-      "city": "Chicago",
-      "latitude": 41.9,
-      "longitude": -87.7,
       "visits": 1
     },
     {
@@ -442,7 +433,16 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Florida",
+      "city": "Orlando",
+      "latitude": 28.5,
+      "longitude": -81.4,
+      "visits": 1
     }
   ],
-  "updated_at": "2026-12-16T03:00:14.801Z"
+  "updated_at": "2026-12-16T17:12:20.137Z"
 }
