@@ -1,17 +1,17 @@
 {
   "status": "ready",
-  "all_time_pageviews": 198,
-  "last_30_days_visits": 144,
+  "all_time_pageviews": 203,
+  "last_30_days_visits": 146,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 124
+      "visits": 125
     },
     {
       "code": "CA",
       "country": "Canada",
-      "visits": 4
+      "visits": 5
     },
     {
       "code": "BD",
@@ -72,7 +72,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 129
+      "visits": 130
     },
     {
       "country_code": "US",
@@ -144,6 +144,15 @@
       "city": "Chicago",
       "latitude": 41.9,
       "longitude": -87.7,
+      "visits": 2
+    },
+    {
+      "country_code": "CA",
+      "country": "Canada",
+      "region": "British Columbia",
+      "city": "Metro Vancouver Regional",
+      "latitude": 49.3,
+      "longitude": -123.1,
       "visits": 2
     },
     {
@@ -252,15 +261,6 @@
       "city": "Philadelphia",
       "latitude": 39.9,
       "longitude": -75.2,
-      "visits": 1
-    },
-    {
-      "country_code": "CA",
-      "country": "Canada",
-      "region": "British Columbia",
-      "city": "Metro Vancouver Regional",
-      "latitude": 49.3,
-      "longitude": -123.1,
       "visits": 1
     },
     {
@@ -444,5 +444,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-17T13:00:29.405Z"
+  "updated_at": "2026-12-18T12:41:25.458Z"
 }
