@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "all_time_pageviews": 203,
-  "last_30_days_visits": 146,
+  "all_time_pageviews": 205,
+  "last_30_days_visits": 147,
   "countries": [
     {
       "code": "US",
@@ -77,6 +77,15 @@
     {
       "country_code": "US",
       "country": "United States",
+      "region": "District of Columbia",
+      "city": "Washington",
+      "latitude": 38.9,
+      "longitude": -77,
+      "visits": 6
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
       "region": "North Carolina",
       "city": "Charlotte",
       "latitude": 35.2,
@@ -91,15 +100,6 @@
       "latitude": 26.5,
       "longitude": -80.2,
       "visits": 6
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "District of Columbia",
-      "city": "Washington",
-      "latitude": 38.9,
-      "longitude": -77,
-      "visits": 5
     },
     {
       "country_code": "US",
@@ -444,5 +444,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-18T12:41:25.458Z"
+  "updated_at": "2026-12-19T13:50:39.149Z"
 }
