@@ -1,7 +1,7 @@
 {
   "status": "ready",
-  "all_time_pageviews": 205,
-  "last_30_days_visits": 147,
+  "all_time_pageviews": 208,
+  "last_30_days_visits": 148,
   "countries": [
     {
       "code": "US",
@@ -72,7 +72,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 130
+      "visits": 131
     },
     {
       "country_code": "US",
@@ -199,6 +199,15 @@
       "latitude": 33.7,
       "longitude": -84.4,
       "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Washington",
+      "city": "Seattle",
+      "latitude": 47.6,
+      "longitude": -122.3,
+      "visits": 1
     },
     {
       "country_code": "CA",
@@ -433,16 +442,7 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Orlando",
-      "latitude": 28.5,
-      "longitude": -81.4,
-      "visits": 1
     }
   ],
-  "updated_at": "2026-12-19T13:50:39.149Z"
+  "updated_at": "2026-12-20T14:33:56.191Z"
 }
