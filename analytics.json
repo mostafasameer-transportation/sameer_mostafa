@@ -1,17 +1,22 @@
 {
   "status": "ready",
-  "all_time_pageviews": 208,
-  "last_30_days_visits": 148,
+  "all_time_pageviews": 213,
+  "last_30_days_visits": 150,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 125
+      "visits": 130
     },
     {
       "code": "CA",
       "country": "Canada",
       "visits": 5
+    },
+    {
+      "code": "PL",
+      "country": "Poland",
+      "visits": 2
     },
     {
       "code": "BD",
@@ -72,7 +77,16 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 131
+      "visits": 132
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "region": "Masovian Voivodeship",
+      "city": "Warsaw",
+      "latitude": 52.2,
+      "longitude": 21,
+      "visits": 6
     },
     {
       "country_code": "US",
@@ -171,15 +185,6 @@
       "city": "College Station",
       "latitude": 30.6,
       "longitude": -96.3,
-      "visits": 2
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Cape Coral",
-      "latitude": 26.6,
-      "longitude": -81.9,
       "visits": 2
     },
     {
@@ -442,7 +447,16 @@
       "latitude": 29.9,
       "longitude": -97.9,
       "visits": 1
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Florida",
+      "city": "Cape Coral",
+      "latitude": 26.6,
+      "longitude": -81.9,
+      "visits": 1
     }
   ],
-  "updated_at": "2026-12-20T14:33:56.191Z"
+  "updated_at": "2026-12-21T15:25:21.070Z"
 }
