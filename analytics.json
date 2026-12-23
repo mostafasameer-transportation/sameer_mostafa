@@ -1,22 +1,22 @@
 {
   "status": "ready",
-  "all_time_pageviews": 216,
-  "last_30_days_visits": 152,
+  "all_time_pageviews": 217,
+  "last_30_days_visits": 148,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 131
+      "visits": 128
+    },
+    {
+      "code": "PL",
+      "country": "Poland",
+      "visits": 3
     },
     {
       "code": "CA",
       "country": "Canada",
       "visits": 5
-    },
-    {
-      "code": "PL",
-      "country": "Poland",
-      "visits": 2
     },
     {
       "code": "BD",
@@ -77,7 +77,7 @@
       "city": "Miami",
       "latitude": 25.8,
       "longitude": -80.2,
-      "visits": 133
+      "visits": 122
     },
     {
       "country_code": "PL",
@@ -86,7 +86,7 @@
       "city": "Warsaw",
       "latitude": 52.2,
       "longitude": 21,
-      "visits": 6
+      "visits": 10
     },
     {
       "country_code": "US",
@@ -104,16 +104,7 @@
       "city": "Charlotte",
       "latitude": 35.2,
       "longitude": -80.8,
-      "visits": 6
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
-      "region": "Florida",
-      "city": "Sunshine Parkway",
-      "latitude": 26.5,
-      "longitude": -80.2,
-      "visits": 6
+      "visits": 5
     },
     {
       "country_code": "US",
@@ -194,6 +185,15 @@
       "city": "Baltimore",
       "latitude": 39.3,
       "longitude": -76.6,
+      "visits": 2
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "Florida",
+      "city": "Sunshine Parkway",
+      "latitude": 26.5,
+      "longitude": -80.2,
       "visits": 2
     },
     {
@@ -458,5 +458,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-22T13:57:42.345Z"
+  "updated_at": "2026-12-23T14:45:17.011Z"
 }
