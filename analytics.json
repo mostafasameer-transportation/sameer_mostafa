@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 229,
-  "last_30_days_visits": 148,
+  "all_time_pageviews": 231,
+  "last_30_days_visits": 147,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 124
+      "visits": 126
     },
     {
       "code": "PL",
@@ -100,15 +100,6 @@
     {
       "country_code": "US",
       "country": "United States",
-      "region": "North Carolina",
-      "city": "Charlotte",
-      "latitude": 35.2,
-      "longitude": -80.8,
-      "visits": 5
-    },
-    {
-      "country_code": "US",
-      "country": "United States",
       "region": "California",
       "city": "San Jose",
       "latitude": 37.3,
@@ -122,6 +113,15 @@
       "city": "New York City",
       "latitude": 40.7,
       "longitude": -74,
+      "visits": 4
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "region": "North Carolina",
+      "city": "Charlotte",
+      "latitude": 35.2,
+      "longitude": -80.8,
       "visits": 4
     },
     {
@@ -458,5 +458,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-27T14:43:59.435Z"
+  "updated_at": "2026-12-28T16:36:00.987Z"
 }
