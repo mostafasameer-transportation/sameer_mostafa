@@ -2090,13 +2090,13 @@ section img,figure img,.photo-mosaic img,.paper figure img{
         <circle class="emblem-orbit emblem-orbit-a" cx="80" cy="80" r="72" fill="none" stroke="#4fe2c4" stroke-width="1.6" stroke-dasharray="4 7"/>
         <circle class="emblem-orbit emblem-orbit-b" cx="80" cy="80" r="62" fill="none" stroke="#70c8f0" stroke-width="1" stroke-dasharray="2 8"/>
         <path d="M25 108 Q80 96 135 108 L135 128 Q80 116 25 128Z" fill="#0b5260" stroke="#6de8df" stroke-width="1.5"/>
-        <path d="M29 113 Q43 106 57 113 T85 113 T113 113 T131 113" fill="none" stroke="url(#emblemWater)" stroke-width="4" stroke-linecap="round" class="emblem-wave"/>
-        <path d="M29 122 Q43 115 57 122 T85 122 T113 122 T131 122" fill="none" stroke="#42b9df" stroke-width="2.2" stroke-linecap="round" class="emblem-wave emblem-wave-two"/>
-        <path d="M25 86 H135 M34 82 V68 M126 82 V68 M34 68 L80 25 L126 68" fill="none" stroke="url(#emblemMetal)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#emblemGlow)"/>
-        <path d="M34 68 Q80 16 126 68" fill="none" stroke="#d2fff1" stroke-width="2.4" stroke-dasharray="3 4"/>
-        <path d="M48 86 V70 M64 86 V55 M80 86 V47 M96 86 V55 M112 86 V70" stroke="#b5f8e5" stroke-width="2"/>
-        <g class="emblem-network" fill="#d8fff2" stroke="#1aa88e" stroke-width="1.5">
-          <path d="M48 40 L64 29 L80 38 L96 25 L112 40 M48 40 L64 55 L80 38 L96 55 L112 40" fill="none" stroke="#8ff5d6" stroke-width="1.6"/>
+        <path class="emblem-water-piece emblem-wave" d="M29 113 Q43 106 57 113 T85 113 T113 113 T131 113" fill="none" stroke="url(#emblemWater)" stroke-width="4" stroke-linecap="round"/>
+        <path class="emblem-water-piece emblem-wave emblem-wave-two" d="M29 122 Q43 115 57 122 T85 122 T113 122 T131 122" fill="none" stroke="#42b9df" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="emblem-bridge-piece" d="M25 86 H135 M34 82 V68 M126 82 V68 M34 68 L80 25 L126 68" fill="none" stroke="url(#emblemMetal)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#emblemGlow)"/>
+        <path class="emblem-bridge-cable" d="M34 68 Q80 16 126 68" fill="none" stroke="#d2fff1" stroke-width="2.4" stroke-dasharray="3 4"/>
+        <path class="emblem-bridge-piers" d="M48 86 V70 M64 86 V55 M80 86 V47 M96 86 V55 M112 86 V70" stroke="#b5f8e5" stroke-width="2"/>
+        <g class="emblem-network emblem-network-piece" fill="#d8fff2" stroke="#1aa88e" stroke-width="1.5">
+          <path class="emblem-network-links" d="M48 40 L64 29 L80 38 L96 25 L112 40 M48 40 L64 55 L80 38 L96 55 L112 40" fill="none" stroke="#8ff5d6" stroke-width="1.6"/>
           <circle cx="48" cy="40" r="4"/><circle cx="64" cy="29" r="4"/><circle cx="80" cy="38" r="4"/><circle cx="96" cy="25" r="4"/><circle cx="112" cy="40" r="4"/>
         </g>
         <circle cx="80" cy="80" r="5" fill="#f4fffa" stroke="#1a9d8a" stroke-width="2"/>
@@ -5846,6 +5846,35 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 #navbar .research-emblem:hover{animation-play-state:paused;filter:drop-shadow(0 0 10px rgba(95,255,215,.7))}
 @media(max-width:620px){#navbar .research-emblem{width:44px;height:44px;flex-basis:44px}#navbar .nav-name{min-height:48px;gap:7px}}
 @media(prefers-reduced-motion:reduce){#navbar .research-emblem{animation:none!important}#navbar .emblem-orbit-a,#navbar .emblem-orbit-b,#navbar .emblem-wave,#navbar .emblem-network{animation:none!important}}
+</style>
+<style id="left-corner-assembling-emblem">
+#navbar .nav-inner{position:relative}
+#navbar .nav-name{position:absolute;left:clamp(8px,1.4vw,24px);top:50%;transform:translateY(-50%);z-index:5;display:flex;align-items:center;gap:9px;max-width:240px;min-height:90px}
+#navbar .research-emblem{width:88px;height:88px;flex:0 0 88px;margin:0;animation:emblemCartoonRoam 5.1s ease-in-out infinite;transform-origin:50% 78%}
+#navbar .nav-avatar{display:none}
+#navbar .nav-brand-title{font-size:12px;line-height:1.2;max-width:125px}
+#navbar .nav-dot{display:none}
+#navbar .research-emblem-label{font-size:5.4px;bottom:-2px;padding:2px 5px}
+#navbar .emblem-bridge-piece,#navbar .emblem-bridge-cable,#navbar .emblem-bridge-piers{transform-box:fill-box;transform-origin:center;animation:emblemPieceBridge 4.8s ease-in-out infinite}
+#navbar .emblem-network-piece{transform-box:fill-box;transform-origin:center;animation:emblemPieceNetwork 4.8s ease-in-out infinite}
+#navbar .emblem-network-links{stroke-dasharray:180;stroke-dashoffset:180;animation:emblemConnectDots 4.8s ease-in-out infinite}
+#navbar .emblem-network-piece circle{transform-box:fill-box;transform-origin:center;animation:emblemDotSnap 4.8s cubic-bezier(.2,.8,.2,1) infinite}
+#navbar .emblem-network-piece circle:nth-of-type(1){animation-delay:0s}
+#navbar .emblem-network-piece circle:nth-of-type(2){animation-delay:.08s}
+#navbar .emblem-network-piece circle:nth-of-type(3){animation-delay:.16s}
+#navbar .emblem-network-piece circle:nth-of-type(4){animation-delay:.24s}
+#navbar .emblem-network-piece circle:nth-of-type(5){animation-delay:.32s}
+#navbar .emblem-water-piece{stroke-dasharray:150;stroke-dashoffset:150;animation:emblemWaterJoin 4.8s ease-in-out infinite}
+#navbar .emblem-orbit-a{animation-duration:15s}
+#navbar .emblem-orbit-b{animation-duration:10s}
+@keyframes emblemPieceBridge{0%,8%{transform:translateY(-7px) scale(.92);opacity:.3}26%,78%{transform:translateY(0) scale(1);opacity:1}92%,100%{transform:translateY(-7px) scale(.92);opacity:.3}}
+@keyframes emblemPieceNetwork{0%,10%{transform:translateY(-10px) scale(.75);opacity:.2}30%,80%{transform:translateY(0) scale(1);opacity:1}94%,100%{transform:translateY(-10px) scale(.75);opacity:.2}}
+@keyframes emblemConnectDots{0%,18%{stroke-dashoffset:180;opacity:.15}42%,82%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:180;opacity:.15}}
+@keyframes emblemDotSnap{0%,18%{transform:scale(.25);opacity:.15}40%,82%{transform:scale(1);opacity:1}96%,100%{transform:scale(.25);opacity:.15}}
+@keyframes emblemWaterJoin{0%,20%{stroke-dashoffset:150;opacity:.15}44%,84%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:150;opacity:.15}}
+@media(max-width:1150px){#navbar .nav-name{left:8px;max-width:100px}#navbar .research-emblem{width:70px;height:70px;flex-basis:70px}#navbar .nav-brand-title{display:none}}
+@media(max-width:760px){#navbar .nav-name{position:relative;left:auto;top:auto;transform:none;min-height:50px;max-width:none}#navbar .research-emblem{width:58px;height:58px;flex-basis:58px}#navbar .nav-brand-title{display:block;font-size:11px;max-width:100px}}
+@media(prefers-reduced-motion:reduce){#navbar .research-emblem,#navbar .emblem-bridge-piece,#navbar .emblem-bridge-cable,#navbar .emblem-bridge-piers,#navbar .emblem-network-piece,#navbar .emblem-network-links,#navbar .emblem-network-piece circle,#navbar .emblem-water-piece{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
 </style>
 </body>
 </html>
