@@ -2103,15 +2103,11 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 
 <div class="hero" id="top">
   <div class="hero-video-backdrop" aria-hidden="true">
-    <iframe
-      src="https://www.youtube-nocookie.com/embed/Z8Y_Xblv_9c?autoplay=1&mute=1&controls=0&loop=1&playlist=Z8Y_Xblv_9c&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1"
-      title="Aerial bridge corridor footage"
-      tabindex="-1"
-      loading="eager"
-      allow="autoplay; encrypted-media; picture-in-picture"
-      referrerpolicy="strict-origin-when-cross-origin">
-    </iframe>
+    <video autoplay muted loop playsinline preload="metadata" disablepictureinpicture>
+      <source src="https://upload.wikimedia.org/wikipedia/commons/9/99/Humber_Bay_Arch_Bridge.webm" type="video/webm">
+    </video>
   </div>
+  <a class="hero-video-credit" href="https://commons.wikimedia.org/wiki/File:Humber_Bay_Arch_Bridge.webm" target="_blank" rel="noopener noreferrer" aria-label="Video by Lucastphotography, Wikimedia Commons, Creative Commons Attribution 4.0">Video: Lucastphotography · CC BY 4.0</a>
   <canvas id="netCanvas"></canvas>
   <div class="wrap hero-inner">
     <figure class="graduation-cover" id="portfolio-photo-carousel" aria-label="Academic, research, and professional photographs, including Gordie Howe International Bridge field experience">
@@ -5188,7 +5184,7 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
     url('wayne-state-cover.jpg') center/cover no-repeat;
   pointer-events:none;
 }
-.hero-video-backdrop iframe{
+.hero-video-backdrop video{
   position:absolute;
   top:50%;
   left:50%;
@@ -5244,7 +5240,7 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
 .hero .stat .lbl{color:#c7d7eb!important}
 @media(max-width:760px){
   .hero{min-height:0;padding-top:38px!important}
-  .hero-video-backdrop iframe{opacity:.58}
+  .hero-video-backdrop video{opacity:.58}
   .hero::after{
     background:
       linear-gradient(90deg,rgba(3,22,62,.88),rgba(4,26,68,.78)),
@@ -5252,9 +5248,21 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   }
 }
 @media(prefers-reduced-motion:reduce){
-  .hero-video-backdrop iframe{display:none!important}
+  .hero-video-backdrop video{display:none!important}
   .hero-video-backdrop{background:#061b43!important}
 }
+
+.hero-video-credit{
+  position:absolute;right:18px;bottom:14px;z-index:4;
+  color:rgba(231,241,255,.72)!important;
+  font:500 11px/1.4 'Atkinson Hyperlegible',Arial,sans-serif;
+  letter-spacing:.025em;text-decoration:none!important;
+  padding:5px 8px;border-radius:6px;
+  background:rgba(3,13,34,.38);
+  border:1px solid rgba(210,229,255,.13);
+}
+.hero-video-credit:hover{color:#fff!important;background:rgba(3,13,34,.72)}
+@media(max-width:760px){.hero-video-credit{right:10px;bottom:9px;font-size:10px}}
 </style>
 
 </body>
