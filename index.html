@@ -864,20 +864,24 @@
     padding:12px;
   }
   .spider-svg{ width:100%; height:auto; display:block; }
-  .live-network-svg{border-radius:18px;background:#092653;overflow:hidden}
-  .live-web-edge{stroke:rgba(169,205,255,.35);stroke-width:1.15;fill:none}
-  .live-web-edge.secondary{stroke:rgba(169,205,255,.18);stroke-width:.85}
-  .live-network-node{cursor:pointer;outline:none}
-  .live-network-node .avatar-ring{fill:#12386f;stroke:#b9d7ff;stroke-width:2.2}
-  .live-network-node.featured .avatar-ring{stroke:#f28aa6;stroke-width:3}
-  .live-network-node image{pointer-events:none}
-  .live-network-node .initials{fill:#eaf3ff;font:700 12px Inter,sans-serif;text-anchor:middle;dominant-baseline:middle;pointer-events:none}
-  .live-network-node .person-name{fill:#f5f8ff;font:700 11px Inter,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#092653;stroke-width:3px;stroke-linejoin:round}
-  .live-network-node .theme-name{fill:#dceaff;font:700 9px Inter,sans-serif;text-anchor:middle;pointer-events:none}
-  .live-network-node:focus .avatar-ring,.live-network-node.is-active .avatar-ring{stroke:#66f2de;stroke-width:4}
+  .live-network-svg{display:block;width:100%;height:auto;border-radius:18px;overflow:hidden;background:#092653}
+  .live-edge{stroke:rgba(173,207,255,.48);stroke-width:1.45;fill:none;stroke-dasharray:5 9;animation:liveDash 8s linear infinite}
+  .live-cross{stroke-opacity:.38;stroke-width:1.05}
+  .live-topic-edge{stroke-opacity:.26;stroke-width:.9;stroke-dasharray:2 8}
+  .live-avatar-ring{fill:#12386f;stroke:#a9d0ff;stroke-width:2.2;filter:url(#liveNodeGlow)}
+  .live-person{cursor:pointer;outline:none}
+  .live-person:nth-child(3n) .live-avatar-ring{stroke:#ed8ca5;stroke-width:2.8}
+  .live-person:focus .live-avatar-ring{stroke:#66f2de;stroke-width:4}
+  .live-initials{fill:#f4f8ff;font:800 12px Inter,sans-serif;text-anchor:middle;dominant-baseline:middle}
+  .live-person-name{fill:#f5f8ff;font:750 12px Inter,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#092653;stroke-width:3px;stroke-linejoin:round}
+  .live-person-tag{fill:#c5d9f5;font:600 9px Inter,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#092653;stroke-width:2px}
+  .live-topic circle{fill:#12386f;stroke:#8dbdff;stroke-width:1.6}
+  .live-topic-text{fill:#eaf3ff;font:700 8px Inter,sans-serif;text-anchor:middle;dominant-baseline:middle}
   .live-center-label{fill:#fff;font:800 15px Inter,sans-serif;paint-order:stroke;stroke:#092653;stroke-width:4px;stroke-linejoin:round}
-  .live-center-sub{fill:#a9c8f4;font:700 8px Inter,sans-serif;letter-spacing:1.3px}
-  @media(max-width:600px){.live-network-svg{min-height:260px}.live-network-node .person-name{font-size:10px}.live-network-node .theme-name{display:none}}
+  .live-center-sub{fill:#b9d2f5;font:700 8px Inter,sans-serif;letter-spacing:1.2px}
+  @keyframes liveDash{to{stroke-dashoffset:-140}}
+  @media(max-width:600px){.live-network-svg{min-height:260px}.live-person-name{font-size:10px}.live-person-tag{font-size:8px}}
+  @media(prefers-reduced-motion:reduce){.live-edge{animation:none!important;stroke-dasharray:none}}  @media(max-width:600px){.live-network-svg{min-height:260px}.live-network-node .person-name{font-size:10px}.live-network-node .theme-name{display:none}}
   @media(prefers-reduced-motion:reduce){.live-web-edge{transition:none}}
   .web-hub{ stroke:#66f2de; stroke-width:1.5; fill:url(#spiderCenter); filter:url(#spiderGlow); }
   .web-ring{ fill:none; stroke:rgba(255,255,255,0.1); stroke-width:1.2; stroke-dasharray:4 8; }
@@ -2307,22 +2311,102 @@ section img,figure img,.photo-mosaic img,.paper figure img{
           <div class="badge">web</div>
         </div>
         <div class="spider-shell">
-          <svg class="spider-svg live-network-svg" viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated research collaboration network with Mostafa Sameer at the center">
-  <defs>
-    <radialGradient id="liveNetworkBg"><stop offset="0%" stop-color="#12356d"/><stop offset="100%" stop-color="#092653"/></radialGradient>
-    <filter id="liveNodeGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="liveCenterClip"><circle cx="0" cy="0" r="35"/></clipPath>
-    <clipPath id="liveAvatarClip"><circle cx="0" cy="0" r="21"/></clipPath>
-  </defs>
-  <rect x="0" y="0" width="760" height="500" rx="18" fill="url(#liveNetworkBg)"/>
-  <g class="live-web-lines" aria-hidden="true"></g>
-  <g class="live-web-nodes"></g>
-  <g class="live-network-center">
-    <circle cx="380" cy="240" r="43" fill="#f5f8ff" stroke="#fff" stroke-width="3" filter="url(#liveNodeGlow)"/>
-    <image href="/assets/profile-image-01.jpg?v=6" x="345" y="205" width="70" height="70" preserveAspectRatio="xMidYMid slice" clip-path="url(#liveCenterClip)"/>
-    <text x="380" y="292" text-anchor="middle" class="live-center-label">Mostafa Sameer</text>
-    <text x="380" y="309" text-anchor="middle" class="live-center-sub">RESEARCH NETWORK</text>
-  </g>
+          <svg class="spider-svg live-network-svg" viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated spider web research collaboration network">
+ <defs>
+  <radialGradient id="liveNetworkBg" cx="50%" cy="42%" r="75%"><stop offset="0%" stop-color="#12366f"/><stop offset="100%" stop-color="#092653"/></radialGradient>
+  <radialGradient id="liveCenterFill"><stop offset="0%" stop-color="#2e6fc5"/><stop offset="100%" stop-color="#0b2d60"/></radialGradient>
+  <filter id="liveNodeGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="avatarClip" clipPathUnits="userSpaceOnUse"><circle cx="0" cy="0" r="19"/></clipPath>
+  <clipPath id="centerClip" clipPathUnits="userSpaceOnUse"><circle cx="380" cy="240" r="35"/></clipPath>
+ </defs>
+ <rect width="760" height="500" rx="18" fill="url(#liveNetworkBg)"/>
+ <g class="live-web-lines"><line class="live-edge" x1="380" y1="240" x2="210" y2="95" style="animation-delay:0s"/><line class="live-edge" x1="380" y1="240" x2="500" y2="105" style="animation-delay:0.23s"/><line class="live-edge" x1="380" y1="240" x2="620" y2="225" style="animation-delay:0.46s"/><line class="live-edge" x1="380" y1="240" x2="540" y2="365" style="animation-delay:0.6900000000000001s"/><line class="live-edge" x1="380" y1="240" x2="375" y2="425" style="animation-delay:0.92s"/><line class="live-edge" x1="380" y1="240" x2="175" y2="365" style="animation-delay:1.1500000000000001s"/><line class="live-edge" x1="380" y1="240" x2="105" y2="225" style="animation-delay:1.3800000000000001s"/><line class="live-edge" x1="380" y1="240" x2="330" y2="65" style="animation-delay:1.61s"/><line class="live-edge live-cross" x1="210" y1="95" x2="500" y2="105" style="animation-delay:0s"/><line class="live-edge live-cross" x1="500" y1="105" x2="620" y2="225" style="animation-delay:0.31s"/><line class="live-edge live-cross" x1="620" y1="225" x2="540" y2="365" style="animation-delay:0.62s"/><line class="live-edge live-cross" x1="540" y1="365" x2="375" y2="425" style="animation-delay:0.9299999999999999s"/><line class="live-edge live-cross" x1="375" y1="425" x2="175" y2="365" style="animation-delay:1.24s"/><line class="live-edge live-cross" x1="175" y1="365" x2="105" y2="225" style="animation-delay:1.55s"/><line class="live-edge live-cross" x1="105" y1="225" x2="330" y2="65" style="animation-delay:1.8599999999999999s"/><line class="live-edge live-cross" x1="330" y1="65" x2="210" y2="95" style="animation-delay:2.17s"/><line class="live-edge live-topic-edge" x1="210" y1="95" x2="92" y2="36" style="animation-delay:0s"/><line class="live-edge live-topic-edge" x1="500" y1="105" x2="320" y2="38" style="animation-delay:0.17s"/><line class="live-edge live-topic-edge" x1="620" y1="225" x2="650" y2="72" style="animation-delay:0.34s"/><line class="live-edge live-topic-edge" x1="540" y1="365" x2="700" y2="165" style="animation-delay:0.51s"/><line class="live-edge live-topic-edge" x1="375" y1="425" x2="690" y2="300" style="animation-delay:0.68s"/><line class="live-edge live-topic-edge" x1="175" y1="365" x2="650" y2="430" style="animation-delay:0.8500000000000001s"/><line class="live-edge live-topic-edge" x1="105" y1="225" x2="480" y2="465" style="animation-delay:1.02s"/><line class="live-edge live-topic-edge" x1="330" y1="65" x2="280" y2="470" style="animation-delay:1.1900000000000002s"/><line class="live-edge live-topic-edge" x1="210" y1="95" x2="80" y2="430" style="animation-delay:1.36s"/><line class="live-edge live-topic-edge" x1="500" y1="105" x2="38" y2="290" style="animation-delay:1.53s"/><line class="live-edge live-topic-edge" x1="620" y1="225" x2="48" y2="150" style="animation-delay:1.7000000000000002s"/><line class="live-edge live-topic-edge" x1="540" y1="365" x2="145" y2="145" style="animation-delay:1.87s"/><line class="live-edge live-topic-edge" x1="375" y1="425" x2="270" y2="155" style="animation-delay:2.04s"/><line class="live-edge live-topic-edge" x1="175" y1="365" x2="420" y2="155" style="animation-delay:2.21s"/><line class="live-edge live-topic-edge" x1="105" y1="225" x2="565" y2="165" style="animation-delay:2.3800000000000003s"/><line class="live-edge live-topic-edge" x1="330" y1="65" x2="570" y2="285" style="animation-delay:2.5500000000000003s"/><line class="live-edge live-topic-edge" x1="210" y1="95" x2="430" y2="350" style="animation-delay:2.72s"/><line class="live-edge live-topic-edge" x1="500" y1="105" x2="275" y2="365" style="animation-delay:2.89s"/></g>
+ <g class="live-web-rings" fill="none" stroke="#8bbdff" stroke-opacity=".13"><circle cx="380" cy="240" r="82"/><circle cx="380" cy="240" r="150" stroke-dasharray="4 9"/><circle cx="380" cy="240" r="220" stroke-dasharray="2 12"/></g>
+ <g class="live-center">
+  <circle cx="380" cy="240" r="45" fill="none" stroke="#b7d7ff" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="380" cy="240" r="38" fill="url(#liveCenterFill)" stroke="#fff" stroke-width="3" filter="url(#liveNodeGlow)"/>
+  <image href="/assets/profile-image-01.jpg?v=6" x="345" y="205" width="70" height="70" preserveAspectRatio="xMidYMid slice" clip-path="url(#centerClip)"/>
+  <text class="live-center-label" x="380" y="292" text-anchor="middle">Mostafa Sameer</text>
+  <text class="live-center-sub" x="380" y="309" text-anchor="middle">RESEARCH NETWORK</text>
+ </g>
+ <g class="live-people"><g class="live-person" transform="translate(210 95)" tabindex="0" role="button" aria-label="Mahbub Hassan, AI / ML">
+ <animateTransform attributeName="transform" type="translate" values="210 95;215 88;212 100;205 97;210 95" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <image href="https://mahbubchula.github.io/mahbub/assets/images/profile.jpg" x="-20" y="-20" width="40" height="40" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+ <text class="live-person-name" x="0" y="39">Mahbub Hassan</text><text class="live-person-tag" x="0" y="51">AI / ML</text>
+ </g><g class="live-person" transform="translate(500 105)" tabindex="0" role="button" aria-label="Omar Nofal, Flood risk">
+ <animateTransform attributeName="transform" type="translate" values="500 105;505 98;502 110;495 107;500 105" dur="8.4s" begin="0.55s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <image href="https://cec.fiu.edu/about/directory/_assets/images/omar-nofal-headshot.webp" x="-20" y="-20" width="40" height="40" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+ <text class="live-person-name" x="0" y="39">Omar Nofal</text><text class="live-person-tag" x="0" y="51">Flood risk</text>
+ </g><g class="live-person" transform="translate(620 225)" tabindex="0" role="button" aria-label="Imran Reza, Transit">
+ <animateTransform attributeName="transform" type="translate" values="620 225;625 218;622 230;615 227;620 225" dur="9.8s" begin="1.10s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <text class="live-initials" x="0" y="1">IR</text>
+ <text class="live-person-name" x="0" y="39">Imran Reza</text><text class="live-person-tag" x="0" y="51">Transit</text>
+ </g><g class="live-person" transform="translate(540 365)" tabindex="0" role="button" aria-label="Md Kamrul Islam, Mobility">
+ <animateTransform attributeName="transform" type="translate" values="540 365;545 358;542 370;535 367;540 365" dur="11.2s" begin="1.65s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <text class="live-initials" x="0" y="1">MI</text>
+ <text class="live-person-name" x="0" y="39">Md Kamrul Islam</text><text class="live-person-tag" x="0" y="51">Mobility</text>
+ </g><g class="live-person" transform="translate(375 425)" tabindex="0" role="button" aria-label="Arindam G. Chowdhury, Wind engineering">
+ <animateTransform attributeName="transform" type="translate" values="375 425;380 418;377 430;370 427;375 425" dur="7s" begin="2.20s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <image href="https://case.fiu.edu/about/directory/people/_assets/profiles/arindam-gan-chowdhury.jpg" x="-20" y="-20" width="40" height="40" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+ <text class="live-person-name" x="0" y="39">Arindam G. Chowdhury</text><text class="live-person-tag" x="0" y="51">Wind engineering</text>
+ </g><g class="live-person" transform="translate(175 365)" tabindex="0" role="button" aria-label="Syed Aaqib Javed, GIS / safety">
+ <animateTransform attributeName="transform" type="translate" values="175 365;180 358;177 370;170 367;175 365" dur="8.4s" begin="2.75s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <text class="live-initials" x="0" y="1">SJ</text>
+ <text class="live-person-name" x="0" y="39">Syed Aaqib Javed</text><text class="live-person-tag" x="0" y="51">GIS / safety</text>
+ </g><g class="live-person" transform="translate(105 225)" tabindex="0" role="button" aria-label="Tanjeel A. B. Zaman, Resilience">
+ <animateTransform attributeName="transform" type="translate" values="105 225;110 218;107 230;100 227;105 225" dur="9.8s" begin="3.30s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <text class="live-initials" x="0" y="1">TZ</text>
+ <text class="live-person-name" x="0" y="39">Tanjeel A. B. Zaman</text><text class="live-person-tag" x="0" y="51">Resilience</text>
+ </g><g class="live-person" transform="translate(330 65)" tabindex="0" role="button" aria-label="Himadri Sen Gupta, Disaster data">
+ <animateTransform attributeName="transform" type="translate" values="330 65;335 58;332 70;325 67;330 65" dur="11.2s" begin="3.85s" repeatCount="indefinite"/>
+ <circle class="live-avatar-ring" r="23"/><circle r="20" fill="#173b70"/>
+ <text class="live-initials" x="0" y="1">HG</text>
+ <text class="live-person-name" x="0" y="39">Himadri Sen Gupta</text><text class="live-person-tag" x="0" y="51">Disaster data</text>
+ </g></g>
+ <g class="live-topics"><g class="live-topic" transform="translate(92 36)">
+ <animateTransform attributeName="transform" type="translate" values="92 36;95 32;90 39;92 36" dur="6s" begin="0.00s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">AV</text></g><g class="live-topic" transform="translate(320 38)">
+ <animateTransform attributeName="transform" type="translate" values="320 38;323 34;318 41;320 38" dur="7s" begin="0.19s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">ML</text></g><g class="live-topic" transform="translate(650 72)">
+ <animateTransform attributeName="transform" type="translate" values="650 72;653 68;648 75;650 72" dur="8s" begin="0.38s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">FL</text></g><g class="live-topic" transform="translate(700 165)">
+ <animateTransform attributeName="transform" type="translate" values="700 165;703 161;698 168;700 165" dur="9s" begin="0.57s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">BR</text></g><g class="live-topic" transform="translate(690 300)">
+ <animateTransform attributeName="transform" type="translate" values="690 300;693 296;688 303;690 300" dur="10s" begin="0.76s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">DT</text></g><g class="live-topic" transform="translate(650 430)">
+ <animateTransform attributeName="transform" type="translate" values="650 430;653 426;648 433;650 430" dur="6s" begin="0.95s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">GIS</text></g><g class="live-topic" transform="translate(480 465)">
+ <animateTransform attributeName="transform" type="translate" values="480 465;483 461;478 468;480 465" dur="7s" begin="1.14s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">TR</text></g><g class="live-topic" transform="translate(280 470)">
+ <animateTransform attributeName="transform" type="translate" values="280 470;283 466;278 473;280 470" dur="8s" begin="1.33s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">RS</text></g><g class="live-topic" transform="translate(80 430)">
+ <animateTransform attributeName="transform" type="translate" values="80 430;83 426;78 433;80 430" dur="9s" begin="1.52s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">SA</text></g><g class="live-topic" transform="translate(38 290)">
+ <animateTransform attributeName="transform" type="translate" values="38 290;41 286;36 293;38 290" dur="10s" begin="1.71s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">PM</text></g><g class="live-topic" transform="translate(48 150)">
+ <animateTransform attributeName="transform" type="translate" values="48 150;51 146;46 153;48 150" dur="6s" begin="1.90s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">AI</text></g><g class="live-topic" transform="translate(145 145)">
+ <animateTransform attributeName="transform" type="translate" values="145 145;148 141;143 148;145 145" dur="7s" begin="2.09s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">RF</text></g><g class="live-topic" transform="translate(270 155)">
+ <animateTransform attributeName="transform" type="translate" values="270 155;273 151;268 158;270 155" dur="8s" begin="2.28s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">NBI</text></g><g class="live-topic" transform="translate(420 155)">
+ <animateTransform attributeName="transform" type="translate" values="420 155;423 151;418 158;420 155" dur="9s" begin="2.47s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">EQ</text></g><g class="live-topic" transform="translate(565 165)">
+ <animateTransform attributeName="transform" type="translate" values="565 165;568 161;563 168;565 165" dur="10s" begin="2.66s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">CV</text></g><g class="live-topic" transform="translate(570 285)">
+ <animateTransform attributeName="transform" type="translate" values="570 285;573 281;568 288;570 285" dur="6s" begin="2.85s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">WDR</text></g><g class="live-topic" transform="translate(430 350)">
+ <animateTransform attributeName="transform" type="translate" values="430 350;433 346;428 353;430 350" dur="7s" begin="3.04s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">URB</text></g><g class="live-topic" transform="translate(275 365)">
+ <animateTransform attributeName="transform" type="translate" values="275 365;278 361;273 368;275 365" dur="8s" begin="3.23s" repeatCount="indefinite"/>
+ <circle r="12"/><text class="live-topic-text" x="0" y="1">RNI</text></g></g>
 </svg>
           <div class="research-web-key" aria-label="Research themes">
             <span>AI / ML</span><span>Flood risk</span><span>Bridge rehabilitation</span><span>Digital twins</span><span>Mobility</span><span>GIS and safety</span><span>Resilience</span><span>Pedestrian safety</span><span>Transit</span><span>Data fusion</span>
@@ -4707,85 +4791,6 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   });
 })();
 </script>
-<script>
-/* ---------- living research network animation ---------- */
-(function(){
-  const svg=document.querySelector('.live-network-svg');
-  if(!svg)return;
-  const ns='http://www.w3.org/2000/svg';
-  const edgeLayer=svg.querySelector('.live-web-lines');
-  const nodeLayer=svg.querySelector('.live-web-nodes');
-  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const people=[
-    {name:'Mahbub Hassan',tag:'AI & mobility',x:210,y:92,photo:'https://mahbubchula.github.io/mahbub/assets/images/profile.jpg',featured:true},
-    {name:'Omar Nofal',tag:'Flood resilience',x:500,y:105,photo:'https://cec.fiu.edu/about/directory/_assets/images/omar-nofal-headshot.webp',featured:true},
-    {name:'Imran Reza',tag:'Transit systems',x:610,y:220,initials:'IR'},
-    {name:'Md Kamrul Islam',tag:'Sustainable mobility',x:545,y:365,initials:'MI'},
-    {name:'Arindam Gan Chowdhury',tag:'Wind engineering',x:370,y:425,photo:'https://case.fiu.edu/about/directory/people/_assets/profiles/arindam-gan-chowdhury.jpg',featured:true},
-    {name:'Syed Aaqib Javed',tag:'GIS & safety',x:175,y:365,initials:'SJ'},
-    {name:'Tanjeel A. B. Zaman',tag:'Disaster resilience',x:105,y:225,initials:'TZ'},
-    {name:'Himadri Sen Gupta',tag:'Resilience analytics',x:330,y:65,photo:'https://www.csupueblo.edu/_global/images/pixel.gif',initials:'HG'}
-  ];
-  const topics=[
-    ['AV',92,36],['ML',320,38],['FL',650,72],['BR',700,165],['DT',690,300],
-    ['GIS',650,430],['TR',480,465],['RS',280,470],['SA',80,430],['PM',38,290],
-    ['AI',48,150],['RF',145,145],['NBI',270,155],['EQ',420,155],['CV',565,165],
-    ['WDR',570,285],['URB',430,350],['RNI',275,365]
-  ];
-  const nodes=[];
-  function el(tag,attrs,parent){const e=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>e.setAttribute(k,v));if(parent)parent.appendChild(e);return e;}
-  const edges=[];
-  people.forEach((p,i)=>{
-    edges.push({a:{x:380,y:240},b:p,node:i,phase:i*.7,amp:7});
-    const next=people[(i+1)%people.length];
-    edges.push({a:p,b:next,node:i,phase:i*.55,amp:5,secondary:true});
-    if(i%2===0)edges.push({a:p,b:people[(i+3)%people.length],node:i,phase:i*.42,amp:4,secondary:true});
-  });
-  topics.forEach((t,i)=>{
-    const nearest=people[i%people.length];
-    edges.push({a:nearest,b:{x:t[1],y:t[2]},phase:i*.5,amp:4,secondary:true});
-    if(i%3===0)edges.push({a:{x:380,y:240},b:{x:t[1],y:t[2]},phase:i*.3,amp:3,secondary:true});
-  });
-  edges.forEach(e=>{e.el=el('line',{class:'live-web-edge'+(e.secondary?' secondary':'')},edgeLayer);});
-  people.forEach((p,i)=>{
-    const g=el('g',{class:'live-network-node'+(p.featured?' featured':''),tabindex:'0',role:'button','aria-label':p.name+' · '+p.tag},nodeLayer);
-    el('title',{},g).textContent=p.name+' — '+p.tag;
-    el('circle',{class:'avatar-ring',cx:0,cy:0,r:24},g);
-    if(p.photo&&p.initials!=='HG'){
-      const im=el('image',{href:p.photo,x:-21,y:-21,width:42,height:42,preserveAspectRatio:'xMidYMid slice',clip-path:'url(#liveAvatarClip)'},g);
-      im.addEventListener('error',()=>{im.remove();el('text',{class:'initials',x:0,y:1},g).textContent=p.name.split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase();},{once:true});
-    }else{
-      el('text',{class:'initials',x:0,y:1},g).textContent=p.initials||p.name.split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase();
-    }
-    el('text',{class:'person-name',x:0,y:39},g).textContent=p.name;
-    el('text',{class:'theme-name',x:0,y:52},g).textContent=p.tag;
-    const activate=()=>{nodeLayer.querySelectorAll('.live-network-node').forEach(n=>n.classList.remove('is-active'));g.classList.add('is-active');};
-    g.addEventListener('click',activate);
-    g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();activate();}});
-    nodes.push({el:g,x:p.x,y:p.y,phase:i*1.17,amp:9+i%3*2,frequency:.00034+(i%3)*.00005});
-  });
-  topics.forEach((t,i)=>{
-    const g=el('g',{class:'live-network-node',tabindex:'0',role:'img','aria-label':'Research topic '+t[0]},nodeLayer);
-    el('circle',{class:'avatar-ring',cx:0,cy:0,r:13},g);
-    el('text',{class:'initials',x:0,y:1},g).textContent=t[0];
-    nodes.push({el:g,x:t[1],y:t[2],phase:i*.63,amp:5+i%3*2,frequency:.00042});
-  });
-  function position(point,time,phase,amp,frequency){
-    return {x:point.x+Math.sin(time*frequency+phase)*amp+Math.sin(time*frequency*.47+phase)*amp*.35,
-            y:point.y+Math.cos(time*frequency*.83+phase)*amp*.72};
-  }
-  function tick(time){
-    const coords=nodes.map(n=>position(n,time,n.phase,n.amp,n.frequency));
-    nodes.forEach((n,i)=>n.el.setAttribute('transform','translate('+coords[i].x.toFixed(2)+' '+coords[i].y.toFixed(2)+')'));
-    edges.forEach(e=>{
-      const get=(p)=>{if(p.node!==undefined)return coords[p.node];if(p.x===380&&p.y===240)return {x:380,y:240};return position(p,time,e.phase,e.amp,.00031);};
-      const a=get(e.a),b=get(e.b);
-      e.el.setAttribute('x1',a.x);e.el.setAttribute('y1',a.y);e.el.setAttribute('x2',b.x);e.el.setAttribute('y2',b.y);
-    });
-    if(!reduced)requestAnimationFrame(tick);
-  }
-  tick(0);
-})();
-</script>
+
 </body>
 </html>
