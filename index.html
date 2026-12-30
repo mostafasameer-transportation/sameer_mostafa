@@ -1947,6 +1947,34 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   html{font-size:16.5px!important}
   .wrap{padding-left:16px!important;padding-right:16px!important}
 }
+
+/* Nexus Lab profile subsection */
+.nexus-profile-section{position:relative}
+.nexus-profile-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,.8fr);gap:24px;align-items:center;padding:24px;border:1px solid rgba(126,211,63,.24);border-radius:18px;background:linear-gradient(135deg,rgba(20,52,38,.88),rgba(12,27,34,.94));color:#eef4ed;box-shadow:0 16px 40px rgba(0,0,0,.16)}
+.nexus-profile-brand{display:grid;grid-template-columns:170px 1fr;gap:24px;align-items:center}
+.nexus-profile-brand img{width:100%;max-width:170px;height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.22))}
+.nexus-profile-kicker{font-family:var(--mono-font,monospace);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#9fdf6c;margin-bottom:8px}
+.nexus-profile-brand h3{font-size:clamp(1.3rem,2vw,1.8rem);color:#fff;margin-bottom:8px}
+.nexus-profile-brand p:not(.nexus-profile-kicker){color:#d5e0d7;max-width:70ch}
+.nexus-profile-visit{display:inline-flex;gap:12px;align-items:center;margin-top:16px;padding:10px 16px;border:1px solid #7ed33f;border-radius:8px;color:#d7f4bd;font-weight:700}
+.nexus-profile-visit:hover{background:#7ed33f;color:#102318}
+.nexus-profile-meta{display:grid;gap:12px;border-left:1px solid rgba(255,255,255,.16);padding-left:22px}
+.nexus-profile-meta div{display:grid;gap:2px}
+.nexus-profile-meta span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#a8b9ae}
+.nexus-profile-meta strong{color:#fff;font-size:.95rem}
+.nexus-student-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:34px 0 16px}
+.nexus-student-heading h3{font-size:1.35rem;margin-bottom:4px}
+.nexus-student-heading p{color:var(--muted,#68736c)}
+.nexus-student-count{font-size:.7rem;letter-spacing:.1em;font-weight:700;color:#70b83e}
+.nexus-student-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.nexus-student-card{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:18px;border:1px solid rgba(110,150,120,.24);border-radius:14px;background:rgba(25,43,34,.48)}
+.nexus-student-initials{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#204b34,#6ab63a);color:#fff;font-weight:800;letter-spacing:.03em}
+.nexus-student-card h4{font-size:1.05rem;margin:1px 0 5px}
+.nexus-student-role{font-size:.83rem;font-weight:700;color:#77bd4b;margin-bottom:9px}
+.nexus-student-affiliation{font-size:.83rem;line-height:1.5;color:var(--text,#d6dfd8);margin-bottom:10px}
+.nexus-student-focus{font-size:.84rem;line-height:1.55;color:var(--muted,#aab7ad)}
+@media(max-width:900px){.nexus-profile-hero{grid-template-columns:1fr}.nexus-profile-meta{border-left:0;border-top:1px solid rgba(255,255,255,.16);padding:16px 0 0;grid-template-columns:repeat(3,minmax(0,1fr))}.nexus-student-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nexus-profile-brand{grid-template-columns:100px 1fr;gap:14px}.nexus-profile-brand img{max-width:100px}.nexus-profile-meta{grid-template-columns:1fr}.nexus-student-grid{grid-template-columns:1fr}.nexus-student-heading{align-items:start;flex-direction:column}.nexus-student-card{grid-template-columns:44px 1fr}.nexus-student-initials{width:42px;height:42px}}
 </style>
 <script>try{if(localStorage.getItem('mostafa-profile-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 </head>
@@ -3002,6 +3030,48 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   </section>
 
   <!-- PROJECTS -->
+  <!-- NEXUS LAB PROFILE -->
+  <section id="nexus-lab-profile" class="nexus-profile-section">
+    <div class="section-head">
+      <span class="section-icon" style="--section-icon-color:#72c94b" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 12c2-5 6-5 9 0s7 5 9 0M3 12c2 5 6 5 9 0s7-5 9 0"/><circle cx="3" cy="12" r="1.5"/><circle cx="21" cy="12" r="1.5"/></svg></span>
+      <span class="section-num">07</span><h2>Nexus Lab</h2>
+    </div>
+    <div class="nexus-profile-hero">
+      <div class="nexus-profile-brand">
+        <img src="/assets/nexus-lab-logo.svg" alt="Nexus Lab logo">
+        <div>
+          <p class="nexus-profile-kicker">Research group · Florida International University</p>
+          <h3>Connecting Ideas. Engineering Tomorrow.</h3>
+          <p>Nexus Lab brings together students and collaborators working on resilient infrastructure, bridge and transportation systems, environmental engineering, and data-informed decision support. The group connects structural, geospatial, and transportation research to practical infrastructure challenges.</p>
+          <a class="nexus-profile-visit" href="/nexus-lab/" target="_blank" rel="noopener">Explore the Nexus Lab website <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="nexus-profile-meta">
+        <div><span>Lab Director</span><strong>Mostafa Sameer</strong></div>
+        <div><span>Host institution</span><strong>Florida International University</strong></div>
+        <div><span>School</span><strong>Moss School of Construction</strong></div>
+      </div>
+    </div>
+    <div class="nexus-student-heading">
+      <div><h3>Students and Research Assistants</h3><p>Students contributing to Nexus Lab research, with their academic affiliations.</p></div>
+      <span class="nexus-student-count">03 STUDENT RESEARCHERS</span>
+    </div>
+    <div class="nexus-student-grid">
+      <article class="nexus-student-card">
+        <div class="nexus-student-initials">UK</div>
+        <div><h4>Utsho Kundu</h4><p class="nexus-student-role">Graduate Assistant to the Principal Investigator</p><p class="nexus-student-affiliation">Ahsanullah University of Science &amp; Technology (AUST)<br>Department of Civil Engineering · Structural Engineering</p><p class="nexus-student-focus">Research: Structural and seismic engineering, reinforced concrete, FRP strengthening, and nonlinear finite element analysis.</p></div>
+      </article>
+      <article class="nexus-student-card">
+        <div class="nexus-student-initials">JF</div>
+        <div><h4>MD Jan E Alam Fouad</h4><p class="nexus-student-role">Graduate Assistant to the Principal Investigator</p><p class="nexus-student-affiliation">Ahsanullah University of Science &amp; Technology (AUST)<br>Civil Engineering</p><p class="nexus-student-focus">Research: Applied civil engineering and sustainable infrastructure, connecting theoretical methods with practical engineering challenges.</p></div>
+      </article>
+      <article class="nexus-student-card">
+        <div class="nexus-student-initials">MI</div>
+        <div><h4>Sheikh Md. Iftakhar Uddin</h4><p class="nexus-student-role">Graduate Assistant to the Principal Investigator</p><p class="nexus-student-affiliation">Ahsanullah University of Science &amp; Technology (AUST)<br>Graduate Student, Civil Engineering · Environmental Engineering</p><p class="nexus-student-focus">Research: Urban sustainability, air quality, GIS and remote sensing, environmental analysis, and AI/ML applications in civil engineering.</p></div>
+      </article>
+    </div>
+  </section>
+
   <section id="projects">
     <div class="section-head">
       <span class="section-icon section-icon-projects" style="--section-icon-color:#7CB7FF" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 4h16v12H4zM8 20h8M12 16v4M8 8l-2 2 2 2M16 8l2 2-2 2M13 7l-2 6"/></svg></span>
