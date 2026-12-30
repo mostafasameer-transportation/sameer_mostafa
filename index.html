@@ -1553,9 +1553,10 @@
   .analytics-card .a-note{font-size:12px;color:var(--ink-faint);margin-top:3px}
   .analytics-panels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .analytics-panel h3{font-size:1.05rem;margin-bottom:14px}
-  .analytics-country{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:13px}
-  .analytics-country:last-child{border-bottom:0}
-  .analytics-country strong{color:var(--ink)}
+  .analytics-country-list{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+  .analytics-country-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--rule-strong);border-radius:999px;background:rgba(255,255,255,.035);font-size:13px;line-height:1}
+  .analytics-country-chip .flag{font-size:17px;line-height:1}
+  .analytics-country-chip strong{color:var(--ink);font-variant-numeric:tabular-nums}
   .analytics-bar{height:5px;background:rgba(255,255,255,.08);border-radius:8px;overflow:hidden;margin-top:6px}
   .analytics-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--pulse));border-radius:8px}
   .analytics-status{font-size:12px;color:var(--ink-faint);margin-top:16px}
@@ -1713,15 +1714,7 @@
 <!-- GoatCounter visitor tracking -->
 <script data-goatcounter="https://mostafasameer334.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-<style>
-#visitor-world-map .leaflet-container{font:inherit;background:#e8eef5;image-rendering:auto}
-#visitor-world-map .leaflet-tile{image-rendering:auto}
-.visitor-map-marker{background:rgba(72,132,196,.34);color:rgba(255,255,255,.94);border:1.5px solid rgba(255,255,255,.72);border-radius:50%;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-shadow:0 1px 3px rgba(12,35,60,.65);box-shadow:0 2px 12px rgba(0,0,0,.18);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-.visitor-map-marker span{line-height:1;color:rgba(255,255,255,.96)}
-#visitor-world-map .leaflet-popup-content-wrapper{border-radius:10px}
-#visitor-world-map .leaflet-popup-content{margin:12px 16px;font-size:14px}
-@media(max-width:650px){#visitor-world-map{height:400px!important}}
-</style>
+
 
 <style>
 /* Keep portfolio content visible even if the scroll-reveal observer is delayed or unavailable.
@@ -3109,13 +3102,9 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <article class="analytics-card"><div class="a-label">Countries represented</div><div class="a-value" id="analytics-country-count">—</div><div class="a-note">Approximate visitor locations</div></article>
     </div>
     <div class="analytics-panel" style="margin-top:22px">
-      <h3>Where visitors are from</h3>
-      <p style="color:var(--ink-soft);font-size:13.5px;margin:0 0 14px">Explore approximate visitor locations by country and city. Select a marker to see the city, region, country, visit count, and rounded coordinates.</p>
-      
-      <div id="visitor-world-map" role="img" aria-label="World map showing approximate visitor counts by country" style="height:480px;width:100%;border-radius:12px;overflow:hidden;background:#e8eef5">
-        <div class="empty-bars" style="padding:35px;text-align:center">The visitor map will appear here when analytics data is available.</div>
-      </div>
-      <div id="analytics-countries" style="margin-top:18px"></div>
+      <h3>Visitors by country</h3>
+      <p style="color:var(--ink-soft);font-size:13.5px;margin:0 0 16px">Approximate visit counts by country. City and regional details are not displayed.</p>
+      <div id="analytics-countries" class="analytics-country-list" aria-label="Visitor counts by country"></div>
       <div class="analytics-status" id="analytics-updated">Waiting for analytics data.</div>
     </div>
     <p class="analytics-privacy"></p>
@@ -4283,7 +4272,46 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 })();
 </script>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+/* ---------- compact country-level visitor analytics ---------- */
+(function(){
+  const fmt=n=>Number(n||0).toLocaleString();
+  const totalEl=document.getElementById('analytics-total');
+  const monthEl=document.getElementById('analytics-month');
+  const countEl=document.getElementById('analytics-country-count');
+  const listEl=document.getElementById('analytics-countries');
+  const updatedEl=document.getElementById('analytics-updated');
+
+  function flagFor(code){
+    const value=String(code||'').toUpperCase();
+    if(!/^[A-Z]{2}$/.test(value))return '🌐';
+    return Array.from(value).map(letter=>String.fromCodePoint(127397+letter.charCodeAt(0))).join('');
+  }
+  function esc(value){
+    return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  fetch('analytics.json?ts='+Date.now(),{cache:'no-store'})
+    .then(response=>{if(!response.ok)throw new Error('Analytics feed unavailable');return response.json();})
+    .then(data=>{
+      if(data.status!=='ready')throw new Error('Analytics setup is not complete');
+      totalEl.textContent=fmt(data.all_time_pageviews);
+      monthEl.textContent=fmt(data.last_30_days_visits);
+      const countries=Array.isArray(data.countries)?data.countries:[];
+      countEl.textContent=fmt(countries.length);
+      const sorted=countries.slice().sort((a,b)=>(Number(b.visits)||0)-(Number(a.visits)||0));
+      listEl.innerHTML=sorted.map(country=>{
+        const flag=flagFor(country.code);
+        return '<span class="analytics-country-chip" title="'+esc(country.country)+'" aria-label="'+esc(country.country)+': '+fmt(country.visits)+' visits"><span class="flag" aria-hidden="true">'+flag+'</span><strong>'+fmt(country.visits)+'</strong></span>';
+      }).join('');
+      updatedEl.textContent='Last updated: '+(data.updated_at?new Date(data.updated_at).toLocaleString():'not available');
+    })
+    .catch(()=>{
+      listEl.textContent='Visitor analytics are temporarily unavailable.';
+      updatedEl.textContent='Analytics data could not be loaded.';
+    });
+})();
+</script>
 <script>
 /* ---------- public visitor location map ---------- */
 (function(){
