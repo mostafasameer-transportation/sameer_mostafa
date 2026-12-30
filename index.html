@@ -5584,5 +5584,88 @@ html[data-theme="light"] .hero :is(h1,.role,.bio,.eyebrow,.linkrow a,.stat .lbl)
 html[data-theme="light"] .hero .graduation-cover figcaption{color:#fff!important}
 </style>
 
+
+<style id="deep-teal-background-refresh">
+/* Deep teal identity: remove the navy cast while preserving legibility. */
+:root{
+  --bg:#03110F;--bg-2:#061A17;--panel:#0A211D;--panel-2:#0E2A25;
+  --ink:#F3F7F5;--ink-soft:#C0D0CA;--ink-faint:#91A69E;
+  --accent:#79C7B5;--accent-dim:#4CA996;--accent-soft:rgba(121,199,181,.14);
+  --pulse:#8AD8B5;--pulse-soft:rgba(138,216,181,.12);
+  --rule:rgba(220,245,236,.09);--rule-strong:rgba(220,245,236,.17);
+}
+body{
+  background:
+    radial-gradient(circle at 15% 10%,rgba(37,112,91,.12),transparent 30%),
+    radial-gradient(circle at 85% 22%,rgba(28,94,78,.10),transparent 26%),
+    linear-gradient(180deg,#020B09 0%,#041410 55%,#020B09 100%)!important;
+}
+html[data-theme="dark"]{
+  --bg:#03110F;--bg-2:#061A17;--panel:#0A211D;--panel-2:#0E2A25;
+  --ink:#F3F7F5;--ink-soft:#C0D0CA;--ink-faint:#91A69E;
+  --accent:#79C7B5;--accent-dim:#4CA996;--accent-soft:rgba(121,199,181,.14);
+  --pulse:#8AD8B5;--pulse-soft:rgba(138,216,181,.12);
+  --rule:rgba(220,245,236,.09);--rule-strong:rgba(220,245,236,.17);
+  background:#03110F!important;
+}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#020B09 0%,#041410 55%,#020B09 100%)!important;color:#F3F7F5!important}
+html[data-theme="dark"] #navbar{background:rgba(2,13,11,.97)!important;border-bottom-color:rgba(220,245,236,.12)!important}
+html[data-theme="dark"] .stats,
+html[data-theme="dark"] .paper,
+html[data-theme="dark"] .analytics-card,
+html[data-theme="dark"] .analytics-panel,
+html[data-theme="dark"] .metric-panel,
+html[data-theme="dark"] .metric-card,
+html[data-theme="dark"] .skillblock,
+html[data-theme="dark"] .proj-card,
+html[data-theme="dark"] .nexus-student-card,
+html[data-theme="dark"] .floodguard-detail-card,
+html[data-theme="dark"] .net-panel{
+  background:#0A211D!important;border-color:rgba(220,245,236,.13)!important;color:#F3F7F5!important;
+}
+html[data-theme="dark"] .paper .title,
+html[data-theme="dark"] .nexus-student-card h4,
+html[data-theme="dark"] .floodguard-detail-card h4{color:#F3F7F5!important}
+html[data-theme="dark"] .paper .authors,
+html[data-theme="dark"] .paper .venue,
+html[data-theme="dark"] .paper .desc{color:#C0D0CA!important}
+html[data-theme="dark"] .linkrow a,
+html[data-theme="dark"] .cv-secondary{background:#0D2923!important;color:#D8EEE7!important;border-color:rgba(220,245,236,.16)!important}
+html[data-theme="dark"] .cv-card{background:linear-gradient(125deg,#10352C,#0A211D 65%,#0D2923)!important;border-color:rgba(121,199,181,.23)!important}
+html[data-theme="dark"] .cv-primary{background:#79C7B5!important;color:#062019!important;border-color:#79C7B5!important}
+html[data-theme="dark"] .stat .num{color:#8AD8B5!important}
+html[data-theme="dark"] .stat .lbl,
+html[data-theme="dark"] .stat-marquee-item{color:#C0D0CA!important}
+html[data-theme="dark"] .graduation-cover,
+html[data-theme="dark"] .photo-carousel-stage{background:#0B211C!important;border-color:rgba(220,245,236,.15)!important}
+html[data-theme="dark"] .section-num{color:#A4B9B0!important}
+html[data-theme="dark"] .nav-links a{color:#D1E0DA!important}
+html[data-theme="dark"] .nav-links a:hover,
+html[data-theme="dark"] .nav-links a.active{color:#9BE0CD!important;border-bottom-color:#79C7B5!important}
+/* Keep light-mode text black, but shift its teal-tinted surfaces away from grey. */
+html[data-theme="light"]{
+  --bg:#D6E0DC;--bg-2:#CBD9D3;--panel:#E4EBE7;--panel-2:#DCE6E0;
+  --ink:#000000;--ink-soft:#050807;--ink-faint:#202A26;
+  --accent:#075B50;--accent-dim:#06483F;--accent-soft:rgba(7,91,80,.12);
+  --pulse:#17624E;--pulse-soft:rgba(23,98,78,.12);
+  --rule:rgba(0,0,0,.16);--rule-strong:rgba(0,0,0,.24);
+  background:#D6E0DC!important;
+}
+html[data-theme="light"] body{background:linear-gradient(180deg,#DCE5E0 0%,#CEDBD5 52%,#DCE5E0 100%)!important;color:#000!important}
+html[data-theme="light"] .paper,
+html[data-theme="light"] .analytics-card,
+html[data-theme="light"] .analytics-panel,
+html[data-theme="light"] .metric-panel,
+html[data-theme="light"] .metric-card,
+html[data-theme="light"] .skillblock,
+html[data-theme="light"] .proj-card,
+html[data-theme="light"] .nexus-student-card,
+html[data-theme="light"] .floodguard-detail-card,
+html[data-theme="light"] .net-panel{background:#E4EBE7!important;border-color:rgba(0,0,0,.2)!important}
+html[data-theme="light"] #navbar{background:rgba(214,224,220,.97)!important}
+html[data-theme="light"] .chip{background:#C8D8D0!important;color:#000!important}
+html[data-theme="light"] .cv-card{background:linear-gradient(125deg,#C8DAD1,#E0E9E4 68%,#E7EEEA)!important}
+</style>
+
 </body>
 </html>
