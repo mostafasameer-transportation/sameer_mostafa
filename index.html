@@ -2111,13 +2111,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   <a class="hero-video-credit" href="https://commons.wikimedia.org/wiki/File:Emmerich_Rheinbr%C3%BCcke-aerial.webm" target="_blank" rel="noopener noreferrer" aria-label="Video by Quahadi, Wikimedia Commons, Creative Commons Attribution ShareAlike 3.0">Video: Quahadi · CC BY-SA 3.0</a>
   <canvas id="netCanvas"></canvas>
   <div class="wrap hero-inner">
-    <figure class="graduation-cover" id="portfolio-photo-carousel" aria-label="Academic, research, and professional photographs, including Gordie Howe International Bridge field experience">
-      <div class="photo-carousel-stage" id="photoCarouselStage">
-        <img class="photo-slide active" src="wayne-state-cover.jpg" alt="Mostafa Sameer at Wayne State University graduation, holding his diploma">
-      </div>
-      <figcaption id="photoCarouselCaption">Academic, research, and professional milestones · Mostafa Sameer</figcaption>
-      <div class="photo-carousel-indicator" aria-hidden="true"><span></span><span></span><span></span></div>
-    </figure>
+    
     <div class="hero-grid">
       <div class="hero-photo">
         <img src="/assets/profile-image-01.jpg?v=6" alt="Portrait of Mostafa Sameer">
@@ -2144,10 +2138,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
         </div>
       </div>
     </div>
-    <figure class="profile-graduation-feature">
-      <img src="wayne-state-graduation.jpg" alt="Mostafa Sameer in academic regalia beside the Wayne State University campus graduation sculpture" loading="lazy" decoding="async">
-      <figcaption>Wayne State University · M.S. Graduation</figcaption>
-    </figure>
+
   </div>
 
   <div class="stats wrap" style="max-width:1120px; margin:40px auto 0; padding-left:28px; padding-right:28px;">
@@ -3153,6 +3144,21 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <div class="analytics-status" id="analytics-updated">Waiting for analytics data.</div>
     </div>
     <p class="analytics-privacy"></p>
+  </section>
+
+  <section class="graduation-gallery-bottom" id="graduation-gallery" aria-label="Academic, research, and professional photo gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num">12</span><h2>Academic &amp; Professional Moments</h2>
+      </div>
+      <figure class="graduation-cover" id="portfolio-photo-carousel" aria-label="Academic, research, and professional photographs, including Gordie Howe International Bridge field experience">
+      <div class="photo-carousel-stage" id="photoCarouselStage">
+        <img class="photo-slide active" src="wayne-state-cover.jpg" alt="Mostafa Sameer at Wayne State University graduation, holding his diploma">
+      </div>
+      <figcaption id="photoCarouselCaption">Academic, research, and professional milestones · Mostafa Sameer</figcaption>
+      <div class="photo-carousel-indicator" aria-hidden="true"><span></span><span></span><span></span></div>
+    </figure>
+    </div>
   </section>
 
   <!-- FOOTER / CONTACT -->
@@ -5769,6 +5775,13 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 .profile-graduation-feature img{display:block;width:100%;max-height:520px;object-fit:contain;object-position:center;border-radius:10px;background:#06130f}
 .profile-graduation-feature figcaption{padding:12px 8px 5px;text-align:center;color:var(--ink-soft);font-size:14px;letter-spacing:.025em}
 @media(max-width:620px){.profile-graduation-feature{margin:26px auto 4px;padding:6px;border-radius:12px}.profile-graduation-feature img{max-height:340px}.profile-graduation-feature figcaption{font-size:12px}}
+</style>
+<style id="graduation-gallery-bottom-layout">
+.graduation-gallery-bottom{padding:34px 0 46px;margin-top:24px;border-top:1px solid var(--rule)}
+.graduation-gallery-bottom .graduation-cover{width:min(100%,1080px);margin:18px auto 0}
+.graduation-gallery-bottom .photo-carousel-stage{height:clamp(250px,48vw,620px)}
+.graduation-gallery-bottom .photo-carousel-stage .photo-slide{object-fit:contain}
+@media(max-width:620px){.graduation-gallery-bottom{padding:24px 0 32px}.graduation-gallery-bottom .photo-carousel-stage{height:clamp(220px,65vw,380px)}}
 </style>
 </body>
 </html>
