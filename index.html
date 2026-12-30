@@ -2949,7 +2949,20 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <span class="section-icon section-icon-skills" style="--section-icon-color:#D7A6FF" data-tooltip="Technical and research skills" title="Technical and research skills" tabindex="0"><svg viewBox="0 0 24 24" focusable="false"><path d="m14 6 4-4 4 4-4 4M13 7l4 4-9 9a2.8 2.8 0 0 1-4-4zM4 4l5 5"/></svg></span>
       <span class="section-num">06</span><h2>Skills</h2>
     </div>
-    <div class="skillblock"><h4>Modeling &amp; Simulation</h4><div class="chip-row"><span class="chip">PTV VISUM</span><span class="chip">PTV VISSIM</span><span class="chip">Synchro</span><span class="chip">CARLA</span><span class="chip">HEC-RAS</span></div></div>
+    <div class="research-skill-map" role="img" aria-label="Research skills network connecting modeling and simulation, geospatial design, and analysis and programming">
+  <svg viewBox="0 0 1000 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <defs><linearGradient id="skillLineGlow" x1="0" x2="1"><stop offset="0" stop-color="#4cc8a2" stop-opacity=".2"/><stop offset=".5" stop-color="#a0ffe0" stop-opacity=".95"/><stop offset="1" stop-color="#4cc8a2" stop-opacity=".2"/></linearGradient><filter id="skillNodeGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <g fill="none" stroke="url(#skillLineGlow)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 8">
+      <path d="M500 90 L250 40 L110 40 M500 90 L375 145 L110 145 M500 90 L750 40 L890 40 M500 90 L625 145 L890 145 M500 90 L500 18"/>
+      <path d="M250 40 L205 18 M250 40 L205 62 M750 40 L795 18 M750 40 L795 62 M375 145 L330 123 M375 145 L330 167 M625 145 L670 123 M625 145 L670 167"/>
+    </g>
+    <g fill="#9fffe0" filter="url(#skillNodeGlow)"><circle cx="500" cy="90" r="7"/><circle cx="250" cy="40" r="5"/><circle cx="375" cy="145" r="5"/><circle cx="750" cy="40" r="5"/><circle cx="625" cy="145" r="5"/><circle cx="500" cy="18" r="4"/><circle cx="110" cy="40" r="3.5"/><circle cx="110" cy="145" r="3.5"/><circle cx="890" cy="40" r="3.5"/><circle cx="890" cy="145" r="3.5"/></g>
+    <g fill="#d7fff1" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle"><text x="500" y="75">RESEARCH SKILLS</text><text x="250" y="23">SIMULATION</text><text x="375" y="174">GEOSPATIAL</text><text x="750" y="23">ANALYTICS</text><text x="625" y="174">PROGRAMMING</text></g>
+    <circle class="skill-map-pulse" cx="500" cy="90" r="12" fill="none" stroke="#b4ffe7" stroke-width="1.5"/>
+  </svg>
+  <span class="skill-map-caption">An interconnected toolkit for infrastructure, mobility, and resilience research</span>
+</div>
+<div class="skillblock"><h4>Modeling &amp; Simulation</h4><div class="chip-row"><span class="chip">PTV VISUM</span><span class="chip">PTV VISSIM</span><span class="chip">Synchro</span><span class="chip">CARLA</span><span class="chip">HEC-RAS</span></div></div>
     <div class="skillblock"><h4>Geospatial &amp; Design</h4><div class="chip-row"><span class="chip">ArcGIS Pro</span><span class="chip">AutoCAD</span><span class="chip">Civil 3D</span><span class="chip">ParkCAD</span><span class="chip">AutoTURN</span></div></div>
     <div class="skillblock"><h4>Analysis &amp; Programming</h4><div class="chip-row"><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">Minitab</span><span class="chip">Statistical modeling</span><span class="chip">Machine learning</span></div></div>
   </section>
@@ -5989,6 +6002,27 @@ html{scroll-behavior:smooth}
 @keyframes courseworkWebDrift{0%{background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0;filter:brightness(.8)}100%{background-position:2px -2px,-2px 2px,2px 1px,-1px -2px,2px -1px,1px 1px,-1px 2px,2px -1px;filter:brightness(1.25)}}
 @keyframes courseworkSignal{0%,100%{transform:translate(-2px,-50%) scale(.72);opacity:.65}50%{transform:translate(1px,-50%) scale(1.25);opacity:1}}
 @media(prefers-reduced-motion:reduce){.coursework-list span::before,.coursework-list span::after{animation:none!important}.coursework-list span{transition:none!important}}
+</style>
+<style id="research-skill-network-visual">
+#skills .research-skill-map{position:relative;overflow:hidden;margin:0 0 22px;padding:8px 16px 10px;border:1px solid rgba(117,218,185,.25);border-radius:16px;background:radial-gradient(ellipse at center,rgba(32,103,81,.28),rgba(5,26,22,.55) 72%);box-shadow:inset 0 0 28px rgba(73,221,173,.055),0 10px 28px rgba(0,0,0,.12)}
+#skills .research-skill-map::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(151,255,220,.28) 1px,transparent 1.5px);background-size:24px 24px;opacity:.2;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+#skills .research-skill-map svg{position:relative;display:block;width:100%;height:auto;max-height:175px;overflow:visible}
+#skills .skill-map-caption{display:block;text-align:center;color:var(--ink-soft);font-size:11px;letter-spacing:.045em;margin-top:-2px}
+#skills .skill-map-pulse{transform-origin:500px 90px;animation:skillMapPulse 2.8s ease-out infinite}
+#skills .skillblock{position:relative;margin:0 0 16px 18px;padding:13px 16px 15px 20px;border:1px solid rgba(117,218,185,.2);border-radius:14px;background:linear-gradient(110deg,rgba(11,48,39,.72),rgba(8,31,27,.7));box-shadow:inset 0 0 22px rgba(80,217,174,.035);overflow:visible}
+#skills .skillblock::before{content:"";position:absolute;left:-18px;top:50%;width:18px;border-top:1.5px dashed rgba(118,235,195,.65)}
+#skills .skillblock::after{content:"";position:absolute;left:-23px;top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#9fffe0;box-shadow:0 0 9px 3px rgba(94,242,190,.55);animation:skillBranchPulse 3s ease-in-out infinite}
+#skills .skillblock:nth-of-type(2)::after{animation-delay:-1s}#skills .skillblock:nth-of-type(3)::after{animation-delay:-2s}
+#skills .skillblock h4{display:flex;align-items:center;gap:9px;margin-bottom:11px;color:#a8e8cf;letter-spacing:.055em}
+#skills .skillblock h4::before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#9fffe0;box-shadow:0 0 8px rgba(104,255,203,.8)}
+#skills .skillblock .chip-row{gap:9px}
+#skills .skillblock .chip{position:relative;display:inline-flex;align-items:center;gap:7px;padding:7px 12px 7px 10px;border:1px solid rgba(133,221,191,.27);border-radius:20px;background:linear-gradient(135deg,rgba(223,247,237,.97),rgba(193,228,216,.94));color:#174b3e;font-size:12.5px;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+#skills .skillblock .chip::before{content:"";width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#188c70;box-shadow:0 0 6px rgba(24,140,112,.45)}
+#skills .skillblock .chip:hover{transform:translateY(-3px);border-color:#8effd4;box-shadow:0 6px 18px rgba(57,217,164,.18)}
+@keyframes skillMapPulse{0%{opacity:.85;transform:scale(.75)}80%,100%{opacity:0;transform:scale(2.7)}}
+@keyframes skillBranchPulse{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}
+@media(max-width:620px){#skills .research-skill-map{padding:7px 5px}#skills .research-skill-map svg{min-height:100px}#skills .skillblock{margin-left:13px;padding:12px 10px 13px 14px}#skills .skillblock::before{left:-13px;width:13px}#skills .skillblock::after{left:-18px}}
+@media(prefers-reduced-motion:reduce){#skills .skill-map-pulse,#skills .skillblock::after{animation:none!important}#skills .skillblock .chip{transition:none!important}}
 </style>
 </body>
 </html>
