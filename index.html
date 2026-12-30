@@ -2102,6 +2102,16 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 </div>
 
 <div class="hero" id="top">
+  <div class="hero-video-backdrop" aria-hidden="true">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/Z8Y_Xblv_9c?autoplay=1&mute=1&controls=0&loop=1&playlist=Z8Y_Xblv_9c&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1"
+      title="Aerial bridge corridor footage"
+      tabindex="-1"
+      loading="eager"
+      allow="autoplay; encrypted-media; picture-in-picture"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+  </div>
   <canvas id="netCanvas"></canvas>
   <div class="wrap hero-inner">
     <figure class="graduation-cover" id="portfolio-photo-carousel" aria-label="Academic, research, and professional photographs, including Gordie Howe International Bridge field experience">
@@ -5158,6 +5168,94 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   });
 })();
 </script>
+
+
+<style id="deep-navy-video-hero">
+/* Deep navy, full-bleed moving infrastructure backdrop */
+.hero{
+  isolation:isolate;
+  background:#061b43!important;
+  min-height:640px;
+  padding-top:64px;
+}
+.hero-video-backdrop{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(3,22,62,.96),rgba(4,25,66,.86) 48%,rgba(3,13,34,.72)),
+    url('wayne-state-cover.jpg') center/cover no-repeat;
+  pointer-events:none;
+}
+.hero-video-backdrop iframe{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width: max(100vw, 177.78vh);
+  height: max(100%, 56.25vw);
+  min-width:100%;
+  min-height:100%;
+  transform:translate(-50%,-50%);
+  border:0;
+  opacity:.78;
+  filter:saturate(.82) contrast(1.08) brightness(.78);
+}
+.hero::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background-image:
+    linear-gradient(rgba(144,190,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(144,190,255,.045) 1px,transparent 1px);
+  background-size:38px 38px;
+  mask-image:linear-gradient(to bottom,black 0%,black 68%,transparent 100%);
+  pointer-events:none;
+}
+.hero::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(3,22,62,.91) 0%,rgba(4,26,68,.78) 47%,rgba(3,13,34,.66) 100%),
+    linear-gradient(180deg,rgba(2,14,39,.24) 0%,rgba(3,12,29,.22) 58%,#070b13 100%);
+}
+#netCanvas{z-index:1!important;opacity:.32}
+.hero-inner{z-index:2!important}
+.hero h1{color:#fff!important;text-shadow:0 3px 26px rgba(0,0,0,.28)}
+.hero .eyebrow{color:#9bdcff!important}
+.hero .role{color:#d4e2f4!important}
+.hero .bio{color:#f0f5fc!important;text-shadow:0 1px 12px rgba(0,0,0,.18)}
+.hero .linkrow a{color:#dcecff!important;background:rgba(4,23,58,.46)!important;border-color:rgba(188,218,255,.24)!important}
+.hero .linkrow a:hover{background:rgba(36,91,157,.45)!important;border-color:#9bdcff!important}
+.hero .graduation-cover{
+  background:rgba(5,22,54,.45)!important;
+  border-color:rgba(190,219,255,.25)!important;
+  box-shadow:0 22px 65px rgba(0,0,0,.28)!important;
+  backdrop-filter:blur(5px);
+}
+.hero .photo-carousel-stage{background:rgba(4,18,45,.22)!important}
+.hero .graduation-cover figcaption{background:rgba(3,15,39,.82)!important;color:#d4e2f4!important}
+.hero .stats{background:rgba(3,18,47,.68)!important;border-color:rgba(194,220,255,.18)!important}
+.hero .stat{border-color:rgba(194,220,255,.16)!important}
+.hero .stat .lbl{color:#c7d7eb!important}
+@media(max-width:760px){
+  .hero{min-height:0;padding-top:38px!important}
+  .hero-video-backdrop iframe{opacity:.58}
+  .hero::after{
+    background:
+      linear-gradient(90deg,rgba(3,22,62,.88),rgba(4,26,68,.78)),
+      linear-gradient(180deg,rgba(2,14,39,.18),#070b13 100%);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-video-backdrop iframe{display:none!important}
+  .hero-video-backdrop{background:#061b43!important}
+}
+</style>
 
 </body>
 </html>
