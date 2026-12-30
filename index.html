@@ -2136,7 +2136,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
     
     <div class="hero-grid">
       <div class="hero-photo">
-        <img src="/assets/family-journey.webp?v=1" alt="Mostafa Sameer with his family, displayed alongside his civil engineering journey">
+        <img src="/assets/family-journey.jpg?v=2" alt="Mostafa Sameer with his family, displayed alongside his civil engineering journey">
       </div>
       <div>
         <div class="eyebrow">
@@ -5931,6 +5931,11 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 @keyframes researchDotPulse{0%,100%{transform:scale(.78);opacity:.68}50%{transform:scale(1.2);opacity:1}}
 @media(max-width:760px){.stats .stat-marquee{height:44px}.stats .stat-track{gap:22px}.stats .stat-marquee-item{font-size:11px}.stats .stat-feature-label{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.stats .stat-track,.stats .paper-dot{animation:none!important}.stats .stat-track{transform:none!important}}
+</style>
+<style id="profile-photo-load-and-frame-fix">
+#hero .hero-photo{display:block!important;width:min(100%,290px)!important;height:auto!important;aspect-ratio:3/5!important;overflow:hidden!important;border-radius:18px!important;background:rgba(5,24,22,.72)!important}
+#hero .hero-photo img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;object-fit:cover!important;object-position:center 42%!important;border-radius:18px!important;opacity:1!important;visibility:visible!important}
+@media(max-width:760px){#hero .hero-photo{width:min(100%,250px)!important;max-width:250px!important;aspect-ratio:3/4!important}#hero .hero-photo img{object-position:center 38%!important}}
 </style>
 </body>
 </html>
