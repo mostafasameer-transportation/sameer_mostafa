@@ -864,6 +864,21 @@
     padding:12px;
   }
   .spider-svg{ width:100%; height:auto; display:block; }
+  .live-network-svg{border-radius:18px;background:#092653;overflow:hidden}
+  .live-web-edge{stroke:rgba(169,205,255,.35);stroke-width:1.15;fill:none}
+  .live-web-edge.secondary{stroke:rgba(169,205,255,.18);stroke-width:.85}
+  .live-network-node{cursor:pointer;outline:none}
+  .live-network-node .avatar-ring{fill:#12386f;stroke:#b9d7ff;stroke-width:2.2}
+  .live-network-node.featured .avatar-ring{stroke:#f28aa6;stroke-width:3}
+  .live-network-node image{pointer-events:none}
+  .live-network-node .initials{fill:#eaf3ff;font:700 12px Inter,sans-serif;text-anchor:middle;dominant-baseline:middle;pointer-events:none}
+  .live-network-node .person-name{fill:#f5f8ff;font:700 11px Inter,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#092653;stroke-width:3px;stroke-linejoin:round}
+  .live-network-node .theme-name{fill:#dceaff;font:700 9px Inter,sans-serif;text-anchor:middle;pointer-events:none}
+  .live-network-node:focus .avatar-ring,.live-network-node.is-active .avatar-ring{stroke:#66f2de;stroke-width:4}
+  .live-center-label{fill:#fff;font:800 15px Inter,sans-serif;paint-order:stroke;stroke:#092653;stroke-width:4px;stroke-linejoin:round}
+  .live-center-sub{fill:#a9c8f4;font:700 8px Inter,sans-serif;letter-spacing:1.3px}
+  @media(max-width:600px){.live-network-svg{min-height:260px}.live-network-node .person-name{font-size:10px}.live-network-node .theme-name{display:none}}
+  @media(prefers-reduced-motion:reduce){.live-web-edge{transition:none}}
   .web-hub{ stroke:#66f2de; stroke-width:1.5; fill:url(#spiderCenter); filter:url(#spiderGlow); }
   .web-ring{ fill:none; stroke:rgba(255,255,255,0.1); stroke-width:1.2; stroke-dasharray:4 8; }
   .ring-a{ animation:spin 18s linear infinite; transform-origin:280px 280px; }
@@ -2292,103 +2307,23 @@ section img,figure img,.photo-mosaic img,.paper figure img{
           <div class="badge">web</div>
         </div>
         <div class="spider-shell">
-          <svg class="spider-svg" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" aria-label="Animated spider web of research areas and collaborators">
-            <defs>
-              <radialGradient id="spiderCenter" cx="50%" cy="50%" r="65%">
-                <stop offset="0%" stop-color="#7cb7ff" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#1356C9" stop-opacity="1"/>
-              </radialGradient>
-              <filter id="spiderGlow" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur stdDeviation="7" result="blur"/>
-                <feMerge>
-                  <feMergeNode in="blur"/>
-                  <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-              </filter>
-            </defs>
-
-            <circle cx="280" cy="280" r="60" class="web-hub" />
-            <g class="web-ripples" aria-hidden="true">
-              <circle cx="280" cy="280" r="60" class="hub-ripple ripple-one"/>
-              <circle cx="280" cy="280" r="60" class="hub-ripple ripple-two"/>
-            </g>
-            <circle cx="280" cy="280" r="112" class="web-ring ring-a" />
-            <circle cx="280" cy="280" r="172" class="web-ring ring-b" />
-            <circle cx="280" cy="280" r="232" class="web-ring ring-c" />
-            <g class="web-orbits" aria-hidden="true">
-              <g class="web-orbit orbit-a"><circle class="orbit-dot" cx="280" cy="168" r="4.5" fill="#66f2de"/><circle cx="280" cy="168" r="9" fill="none" stroke="#66f2de" stroke-opacity=".35"/></g>
-              <g class="web-orbit orbit-b"><circle class="orbit-dot" cx="452" cy="280" r="4" fill="#7cb7ff"/><circle cx="452" cy="280" r="8" fill="none" stroke="#7cb7ff" stroke-opacity=".36"/></g>
-              <g class="web-orbit orbit-c"><circle class="orbit-dot" cx="280" cy="48" r="3.5" fill="#66f2de"/></g>
-            </g>
-
-            <g class="web-lines">
-              <line x1="280" y1="280" x2="280" y2="48"/>
-              <line x1="280" y1="280" x2="430" y2="88"/>
-              <line x1="280" y1="280" x2="512" y2="202"/>
-              <line x1="280" y1="280" x2="510" y2="380"/>
-              <line x1="280" y1="280" x2="414" y2="482"/>
-              <line x1="280" y1="280" x2="270" y2="516"/>
-              <line x1="280" y1="280" x2="120" y2="482"/>
-              <line x1="280" y1="280" x2="70" y2="360"/>
-              <line x1="280" y1="280" x2="62" y2="182"/>
-              <line x1="280" y1="280" x2="132" y2="86"/>
-            </g>
-
-            <g class="web-routes">
-              <path d="M128 86 C230 132, 330 132, 432 88" />
-              <path d="M70 182 C170 250, 390 250, 512 202" />
-              <path d="M62 360 C192 300, 360 300, 510 380" />
-              <path d="M120 482 C180 390, 380 390, 414 482" />
-              <path d="M270 516 C285 410, 295 410, 280 280" />
-            </g>
-
-            <g class="web-node">
-              <circle cx="280" cy="280" r="60" fill="url(#spiderCenter)" filter="url(#spiderGlow)"/>
-              <text x="280" y="272" text-anchor="middle" class="hub-name">Mostafa Sameer</text>
-              <text x="280" y="294" text-anchor="middle" class="hub-sub">research center</text>
-            </g>
-
-            <g class="web-node">
-              <circle cx="280" cy="48" r="22"/>
-              <text x="280" y="20" text-anchor="middle" class="node-label">AV / ML</text>
-            </g>
-            <g class="web-node">
-              <circle cx="430" cy="88" r="22"/>
-              <text x="430" y="62" text-anchor="middle" class="node-label">Flood risk</text>
-            </g>
-            <g class="web-node">
-              <circle cx="512" cy="202" r="22"/>
-              <text x="512" y="176" text-anchor="middle" class="node-label">Bridge rehab</text>
-            </g>
-            <g class="web-node">
-              <circle cx="510" cy="380" r="22"/>
-              <text x="510" y="406" text-anchor="middle" class="node-label">Digital twins</text>
-            </g>
-            <g class="web-node">
-              <circle cx="414" cy="482" r="22"/>
-              <text x="414" y="518" text-anchor="middle" class="node-label">Mobility</text>
-            </g>
-            <g class="web-node">
-              <circle cx="270" cy="516" r="22"/>
-              <text x="270" y="548" text-anchor="middle" class="node-label">GIS / safety</text>
-            </g>
-            <g class="web-node">
-              <circle cx="120" cy="482" r="22"/>
-              <text x="120" y="518" text-anchor="middle" class="node-label">Resilience</text>
-            </g>
-            <g class="web-node">
-              <circle cx="70" cy="360" r="22"/>
-              <text x="70" y="392" text-anchor="middle" class="node-label">Ped safety</text>
-            </g>
-            <g class="web-node">
-              <circle cx="62" cy="182" r="22"/>
-              <text x="62" y="150" text-anchor="middle" class="node-label">Transit</text>
-            </g>
-            <g class="web-node">
-              <circle cx="132" cy="86" r="22"/>
-              <text x="132" y="60" text-anchor="middle" class="node-label">Data fusion</text>
-            </g>
-          </svg>
+          <svg class="spider-svg live-network-svg" viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated research collaboration network with Mostafa Sameer at the center">
+  <defs>
+    <radialGradient id="liveNetworkBg"><stop offset="0%" stop-color="#12356d"/><stop offset="100%" stop-color="#092653"/></radialGradient>
+    <filter id="liveNodeGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="liveCenterClip"><circle cx="0" cy="0" r="35"/></clipPath>
+    <clipPath id="liveAvatarClip"><circle cx="0" cy="0" r="21"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="760" height="500" rx="18" fill="url(#liveNetworkBg)"/>
+  <g class="live-web-lines" aria-hidden="true"></g>
+  <g class="live-web-nodes"></g>
+  <g class="live-network-center">
+    <circle cx="380" cy="240" r="43" fill="#f5f8ff" stroke="#fff" stroke-width="3" filter="url(#liveNodeGlow)"/>
+    <image href="/assets/profile-image-01.jpg?v=6" x="345" y="205" width="70" height="70" preserveAspectRatio="xMidYMid slice" clip-path="url(#liveCenterClip)"/>
+    <text x="380" y="292" text-anchor="middle" class="live-center-label">Mostafa Sameer</text>
+    <text x="380" y="309" text-anchor="middle" class="live-center-sub">RESEARCH NETWORK</text>
+  </g>
+</svg>
           <div class="research-web-key" aria-label="Research themes">
             <span>AI / ML</span><span>Flood risk</span><span>Bridge rehabilitation</span><span>Digital twins</span><span>Mobility</span><span>GIS and safety</span><span>Resilience</span><span>Pedestrian safety</span><span>Transit</span><span>Data fusion</span>
           </div>
@@ -4770,6 +4705,86 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   button.addEventListener('click',function(){
     applyTheme(root.getAttribute('data-theme')==='light'?'dark':'light',true);
   });
+})();
+</script>
+<script>
+/* ---------- living research network animation ---------- */
+(function(){
+  const svg=document.querySelector('.live-network-svg');
+  if(!svg)return;
+  const ns='http://www.w3.org/2000/svg';
+  const edgeLayer=svg.querySelector('.live-web-lines');
+  const nodeLayer=svg.querySelector('.live-web-nodes');
+  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const people=[
+    {name:'Mahbub Hassan',tag:'AI & mobility',x:210,y:92,photo:'https://mahbubchula.github.io/mahbub/assets/images/profile.jpg',featured:true},
+    {name:'Omar Nofal',tag:'Flood resilience',x:500,y:105,photo:'https://cec.fiu.edu/about/directory/_assets/images/omar-nofal-headshot.webp',featured:true},
+    {name:'Imran Reza',tag:'Transit systems',x:610,y:220,initials:'IR'},
+    {name:'Md Kamrul Islam',tag:'Sustainable mobility',x:545,y:365,initials:'MI'},
+    {name:'Arindam Gan Chowdhury',tag:'Wind engineering',x:370,y:425,photo:'https://case.fiu.edu/about/directory/people/_assets/profiles/arindam-gan-chowdhury.jpg',featured:true},
+    {name:'Syed Aaqib Javed',tag:'GIS & safety',x:175,y:365,initials:'SJ'},
+    {name:'Tanjeel A. B. Zaman',tag:'Disaster resilience',x:105,y:225,initials:'TZ'},
+    {name:'Himadri Sen Gupta',tag:'Resilience analytics',x:330,y:65,photo:'https://www.csupueblo.edu/_global/images/pixel.gif',initials:'HG'}
+  ];
+  const topics=[
+    ['AV',92,36],['ML',320,38],['FL',650,72],['BR',700,165],['DT',690,300],
+    ['GIS',650,430],['TR',480,465],['RS',280,470],['SA',80,430],['PM',38,290],
+    ['AI',48,150],['RF',145,145],['NBI',270,155],['EQ',420,155],['CV',565,165],
+    ['WDR',570,285],['URB',430,350],['RNI',275,365]
+  ];
+  const nodes=[];
+  function el(tag,attrs,parent){const e=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>e.setAttribute(k,v));if(parent)parent.appendChild(e);return e;}
+  const edges=[];
+  people.forEach((p,i)=>{
+    edges.push({a:{x:380,y:240},b:p,node:i,phase:i*.7,amp:7});
+    const next=people[(i+1)%people.length];
+    edges.push({a:p,b:next,node:i,phase:i*.55,amp:5,secondary:true});
+    if(i%2===0)edges.push({a:p,b:people[(i+3)%people.length],node:i,phase:i*.42,amp:4,secondary:true});
+  });
+  topics.forEach((t,i)=>{
+    const nearest=people[i%people.length];
+    edges.push({a:nearest,b:{x:t[1],y:t[2]},phase:i*.5,amp:4,secondary:true});
+    if(i%3===0)edges.push({a:{x:380,y:240},b:{x:t[1],y:t[2]},phase:i*.3,amp:3,secondary:true});
+  });
+  edges.forEach(e=>{e.el=el('line',{class:'live-web-edge'+(e.secondary?' secondary':'')},edgeLayer);});
+  people.forEach((p,i)=>{
+    const g=el('g',{class:'live-network-node'+(p.featured?' featured':''),tabindex:'0',role:'button','aria-label':p.name+' · '+p.tag},nodeLayer);
+    el('title',{},g).textContent=p.name+' — '+p.tag;
+    el('circle',{class:'avatar-ring',cx:0,cy:0,r:24},g);
+    if(p.photo&&p.initials!=='HG'){
+      const im=el('image',{href:p.photo,x:-21,y:-21,width:42,height:42,preserveAspectRatio:'xMidYMid slice',clip-path:'url(#liveAvatarClip)'},g);
+      im.addEventListener('error',()=>{im.remove();el('text',{class:'initials',x:0,y:1},g).textContent=p.name.split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase();},{once:true});
+    }else{
+      el('text',{class:'initials',x:0,y:1},g).textContent=p.initials||p.name.split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase();
+    }
+    el('text',{class:'person-name',x:0,y:39},g).textContent=p.name;
+    el('text',{class:'theme-name',x:0,y:52},g).textContent=p.tag;
+    const activate=()=>{nodeLayer.querySelectorAll('.live-network-node').forEach(n=>n.classList.remove('is-active'));g.classList.add('is-active');};
+    g.addEventListener('click',activate);
+    g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();activate();}});
+    nodes.push({el:g,x:p.x,y:p.y,phase:i*1.17,amp:9+i%3*2,frequency:.00034+(i%3)*.00005});
+  });
+  topics.forEach((t,i)=>{
+    const g=el('g',{class:'live-network-node',tabindex:'0',role:'img','aria-label':'Research topic '+t[0]},nodeLayer);
+    el('circle',{class:'avatar-ring',cx:0,cy:0,r:13},g);
+    el('text',{class:'initials',x:0,y:1},g).textContent=t[0];
+    nodes.push({el:g,x:t[1],y:t[2],phase:i*.63,amp:5+i%3*2,frequency:.00042});
+  });
+  function position(point,time,phase,amp,frequency){
+    return {x:point.x+Math.sin(time*frequency+phase)*amp+Math.sin(time*frequency*.47+phase)*amp*.35,
+            y:point.y+Math.cos(time*frequency*.83+phase)*amp*.72};
+  }
+  function tick(time){
+    const coords=nodes.map(n=>position(n,time,n.phase,n.amp,n.frequency));
+    nodes.forEach((n,i)=>n.el.setAttribute('transform','translate('+coords[i].x.toFixed(2)+' '+coords[i].y.toFixed(2)+')'));
+    edges.forEach(e=>{
+      const get=(p)=>{if(p.node!==undefined)return coords[p.node];if(p.x===380&&p.y===240)return {x:380,y:240};return position(p,time,e.phase,e.amp,.00031);};
+      const a=get(e.a),b=get(e.b);
+      e.el.setAttribute('x1',a.x);e.el.setAttribute('y1',a.y);e.el.setAttribute('x2',b.x);e.el.setAttribute('y2',b.y);
+    });
+    if(!reduced)requestAnimationFrame(tick);
+  }
+  tick(0);
 })();
 </script>
 </body>
