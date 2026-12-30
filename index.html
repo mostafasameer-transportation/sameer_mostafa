@@ -1731,6 +1731,64 @@
     .paper figure.visual-summary svg,.paper figure img,.paper figure .abstract-picture img{height:66px!important}
   }
 
+
+  /* Editorial research hero: clear hierarchy with restrained, purposeful motion. */
+  .hero{padding:clamp(42px,6vw,78px) 0 0!important;overflow:hidden}
+  .hero-inner{max-width:1320px!important;padding-bottom:24px!important}
+  .hero-showcase{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(420px,.96fr);gap:clamp(34px,5vw,76px);align-items:center;min-height:520px}
+  .hero-copy{max-width:680px;padding:20px 0 34px}
+  .hero-overline{margin:26px 0 8px;color:#6A7E87;font:600 .72rem 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+  .hero h1{font-size:clamp(3.2rem,6.2vw,5.6rem)!important;line-height:.99!important;letter-spacing:-.045em!important;margin:0 0 17px!important}
+  .hero .role{font-size:1.08rem;line-height:1.65;margin:0;color:#526873!important}
+  .hero .bio{font-size:1rem;line-height:1.82;max-width:62ch;margin:22px 0 0;color:#344B58!important}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}
+  .hero-actions a{display:inline-flex;align-items:center;gap:13px;padding:12px 17px;border-radius:7px;font:700 .86rem 'Manrope',sans-serif;text-decoration:none;transition:transform .25s ease,background .25s ease,border-color .25s ease}
+  .hero-actions a:hover{transform:translateY(-3px);text-decoration:none}
+  .hero-action-primary{background:#176B78;color:#fff!important;border:1px solid #176B78;box-shadow:0 8px 22px rgba(23,107,120,.16)}
+  .hero-action-primary:hover{background:#125763;color:#fff!important}
+  .hero-action-secondary{background:#fff;color:#244653!important;border:1px solid rgba(23,43,58,.18)}
+  .hero-action-secondary:hover{border-color:#176B78;background:#F0F6F4}
+  .hero-social-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:25px}
+  .hero-social-links a{font:600 .76rem 'Manrope',sans-serif;color:#61747D;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px;transition:color .2s ease,border-color .2s ease}
+  .hero-social-links a:hover{color:#176B78;border-color:#176B78;text-decoration:none}
+  .hero-motion-panel{position:relative;min-height:445px;aspect-ratio:1.22/1;overflow:hidden;border-radius:17px;background:radial-gradient(ellipse at 55% 43%,#173F4D 0%,#102B3A 43%,#0D1E2A 100%);box-shadow:0 24px 60px rgba(15,38,50,.18);isolation:isolate}
+  .hero-motion-panel:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.055),transparent 42%,rgba(8,18,27,.2));z-index:1}
+  .hero-motion-topline{position:absolute;z-index:2;top:22px;left:24px;right:24px;display:flex;justify-content:space-between;color:#A9C8CA;font:500 .64rem 'IBM Plex Mono',monospace;letter-spacing:.13em}
+  .hero-motion-svg{position:absolute;inset:3% 0 0;width:100%;height:94%;overflow:visible}
+  .hero-grid-lines path{stroke:#A6CFD0;stroke-width:.7;fill:none;stroke-dasharray:2 7}
+  .hero-orbit ellipse{fill:none;stroke:#8DC9C3;stroke-width:1;stroke-opacity:.34;stroke-dasharray:4 9;transform-origin:350px 220px}
+  .hero-orbit-one{animation:heroOrbit 38s linear infinite}
+  .hero-orbit-two{animation:heroOrbitReverse 46s linear infinite}
+  .hero-network-lines path{fill:none;stroke:#72B8B5;stroke-width:1.2;stroke-opacity:.45;stroke-dasharray:5 9;animation:heroNetworkFlow 16s linear infinite}
+  .hero-network-nodes circle{fill:#A4DDD0;stroke:#D7F2E8;stroke-width:1.5;filter:drop-shadow(0 0 7px rgba(143,221,202,.7));transform-box:fill-box;transform-origin:center;animation:heroNode 3.4s ease-in-out infinite}
+  .hero-network-nodes circle:nth-child(3n){animation-delay:-1.2s}
+  .hero-bridge-art path{fill:none;stroke:url(#heroBridge);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
+  .hero-bridge-art .hero-deck{stroke:#D2E9DB;stroke-width:3.2}
+  .hero-water-lines path{fill:none;stroke:url(#heroWater);stroke-width:2;stroke-dasharray:55 16;animation:heroWaterFlow 13s linear infinite}
+  .hero-water-lines path:nth-child(2){animation-delay:-4s;opacity:.7}
+  .hero-water-lines path:nth-child(3){animation-delay:-8s;opacity:.45}
+  .hero-scan-ring{fill:none;stroke:#A6E3D2;stroke-width:1.4;stroke-opacity:.8;transform-box:fill-box;transform-origin:center;animation:heroScan 3.8s ease-out infinite}
+  .hero-scan-ring.delay{animation-delay:1.9s}
+  .hero-motion-caption{position:absolute;z-index:2;left:24px;bottom:22px;display:flex;align-items:center;gap:9px;color:#D1E2E1;font:500 .72rem 'Manrope',sans-serif;letter-spacing:.025em}
+  .hero-motion-caption i{font-style:normal;color:#79B8B4}
+  .hero-motion-dot{width:7px;height:7px;border-radius:50%;background:#80D0B8;box-shadow:0 0 0 4px rgba(128,208,184,.13)}
+  .hero-portrait-frame{position:absolute;z-index:3;right:22px;bottom:20px;width:74px;height:74px;border-radius:50%;overflow:hidden;border:3px solid rgba(220,244,234,.9);box-shadow:0 5px 18px rgba(0,0,0,.28)}
+  .hero-portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}
+  @keyframes heroOrbit{to{transform:rotate(360deg)}}
+  @keyframes heroOrbitReverse{to{transform:rotate(-360deg)}}
+  @keyframes heroNetworkFlow{to{stroke-dashoffset:-224}}
+  @keyframes heroNode{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.22);opacity:1}}
+  @keyframes heroWaterFlow{to{stroke-dashoffset:-284}}
+  @keyframes heroScan{0%{transform:scale(.55);opacity:.85}100%{transform:scale(2.4);opacity:0}}
+  html[data-theme="dark"] .hero-overline{color:#9BAFB5!important}
+  html[data-theme="dark"] .hero .role{color:#B8C9CE!important}
+  html[data-theme="dark"] .hero .bio{color:#D6E1E3!important}
+  html[data-theme="dark"] .hero-action-secondary{background:#1B2B36;color:#D5E5E6!important;border-color:rgba(225,238,240,.18)}
+  html[data-theme="dark"] .hero-social-links a{color:#B3C2C7}
+  @media(max-width:980px){.hero-showcase{grid-template-columns:1fr;gap:28px;min-height:0}.hero-copy{max-width:780px;padding-bottom:0}.hero-motion-panel{min-height:360px;max-width:760px;width:100%;justify-self:center}}
+  @media(max-width:600px){.hero{padding-top:28px!important}.hero-inner{padding-left:20px!important;padding-right:20px!important}.hero-copy{padding-top:5px}.hero h1{font-size:clamp(2.8rem,13vw,4.1rem)!important}.hero .bio{font-size:.94rem}.hero-motion-panel{min-height:280px;aspect-ratio:1.05/1;border-radius:13px}.hero-motion-caption{left:15px;bottom:16px;font-size:.64rem;gap:6px}.hero-motion-topline{left:16px;right:16px;top:15px;font-size:.58rem}.hero-portrait-frame{width:58px;height:58px;right:15px;bottom:13px}.hero-social-links{gap:13px}}
+  @media(prefers-reduced-motion:reduce){.hero-orbit-one,.hero-orbit-two,.hero-network-lines path,.hero-network-nodes circle,.hero-water-lines path,.hero-scan-ring{animation:none!important}}
+
 </style>
 <!-- GoatCounter visitor tracking -->
 <script data-goatcounter="https://mostafasameer334.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -2102,44 +2160,69 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 </div>
 
 <div class="hero" id="top">
-  <canvas id="netCanvas"></canvas>
+  <canvas id="netCanvas" aria-hidden="true"></canvas>
   <div class="wrap hero-inner">
-    <figure class="graduation-cover" id="portfolio-photo-carousel" aria-label="Academic, research, and professional photographs, including Gordie Howe International Bridge field experience">
-      <div class="photo-carousel-stage" id="photoCarouselStage">
-        <img class="photo-slide active" src="wayne-state-cover.jpg" alt="Mostafa Sameer at Wayne State University graduation, holding his diploma">
-      </div>
-      <figcaption id="photoCarouselCaption">Academic, research, and professional milestones · Mostafa Sameer</figcaption>
-      <div class="photo-carousel-indicator" aria-hidden="true"><span></span><span></span><span></span></div>
-    </figure>
-    <div class="hero-grid">
-      <div class="hero-photo">
-        <img src="/assets/profile-image-01.jpg?v=6" alt="Portrait of Mostafa Sameer">
-      </div>
-      <div>
+    <div class="hero-showcase">
+      <div class="hero-copy">
         <div class="eyebrow">
-          <span class="route-icon"><svg class="route" width="20" height="10" viewBox="0 0 20 10"><line x1="0" y1="5" x2="14" y2="5" stroke="#1356C9" stroke-width="2"/><circle cx="17" cy="5" r="3" fill="#1356C9"/></svg></span>
+          <span class="route-icon" aria-hidden="true"><svg class="route" width="20" height="10" viewBox="0 0 20 10"><line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="5" r="3" fill="currentColor"/></svg></span>
           Civil Engineering · Resilient &amp; Connected Infrastructure
         </div>
+        <p class="hero-overline">Researcher · Engineer · Lab Director</p>
         <h1>Mostafa Sameer</h1>
-        <p class="role">Doctoral Candidate · Moss School of Construction · Florida International University</p>
-        <p class="bio">My journey in civil engineering began in Bangladesh, where the devastating 2013 garment factory collapse strengthened my understanding of engineering as a responsibility to protect lives and communities. From my civil engineering education and industry experience at KDS Textile Mills to graduate study at Wayne State University and quality assurance work on the Gordie Howe International Bridge, each step deepened my interest in safer, more resilient infrastructure. Today, as a Ph.D. candidate at Florida International University, I connect structural and transportation engineering with geospatial analytics, digital twins, and data-driven methods to study bridge rehabilitation, flood risk, and infrastructure resilience. My goal is to turn engineering research into practical insights that help communities prepare for disruption and recover stronger.</p>
-        <div class="linkrow social-icon-row" aria-label="Contact and professional profiles">
-          <a class="social-icon" href="mailto:msame009@fiu.edu" aria-label="Email Mostafa Sameer" title="Email">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <button class="copy-btn" id="copyEmailBtn" type="button" title="Copy email address" aria-label="Copy email address">copy</button>
-          <a class="social-icon" href="https://scholar.google.com/citations?user=2y27LskAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="" loading="lazy"></a>
-          <a class="social-icon" href="https://www.researchgate.net/profile/Mostafa-Sameer" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate"><img src="https://cdn.simpleicons.org/researchgate/00CCBB" alt="" loading="lazy"></a>
-          <a class="social-icon" href="https://www.linkedin.com/in/mostafa-sameer" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 1 1 .001-4.121 2.06 2.06 0 0 1-.001 4.121zM3.555 9h3.564v11.452H3.555zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg></a>
-          <a class="social-icon" href="https://github.com/mostafasameer-transportation" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" loading="lazy"></a>
-          <a class="social-icon" href="https://fiu.academia.edu/MostafaSameer" target="_blank" rel="noopener noreferrer" aria-label="Academia.edu" title="Academia.edu"><img src="https://cdn.simpleicons.org/academia/FFFFFF" alt="" loading="lazy"></a>
-          <a class="social-icon" href="https://orcid.org/0000-0002-5972-0796" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID"><img src="https://cdn.simpleicons.org/orcid/A6CE39" alt="" loading="lazy"></a>
+        <p class="role">Ph.D. Candidate in Civil Engineering<br>Florida International University · Moss School of Construction</p>
+        <p class="bio">I work at the intersection of structural and transportation engineering, geospatial analytics, and data-driven resilience. My research focuses on bridge rehabilitation and recovery, flood risk, and connected infrastructure, with the goal of turning complex engineering evidence into practical decisions for safer and more resilient communities.</p>
+        <div class="hero-actions">
+          <a class="hero-action-primary" href="#research">Explore my research <span aria-hidden="true">↗</span></a>
+          <a class="hero-action-secondary" href="/Mostafa_Sameer_CV.pdf" target="_blank" rel="noopener noreferrer">View academic CV <span aria-hidden="true">↗</span></a>
         </div>
+        <div class="hero-social-links" aria-label="Professional profiles">
+          <a href="mailto:msame009@fiu.edu">Email</a>
+          <a href="https://scholar.google.com/citations?user=2y27LskAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/mostafa-sameer" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/mostafasameer-transportation" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://orcid.org/0000-0002-5972-0796" target="_blank" rel="noopener noreferrer">ORCID</a>
+        </div>
+      </div>
+      <div class="hero-motion-panel" role="img" aria-label="Animated illustration of a connected bridge network, flood dynamics, and resilient infrastructure">
+        <div class="hero-motion-topline"><span>RESEARCH IN MOTION</span><span>01 / 04</span></div>
+        <svg class="hero-motion-svg" viewBox="0 0 640 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="heroBridge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A6D8D1"/><stop offset="1" stop-color="#4B9AA5"/></linearGradient>
+            <linearGradient id="heroWater" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2E8EA0" stop-opacity="0"/><stop offset=".5" stop-color="#66C3C8" stop-opacity=".85"/><stop offset="1" stop-color="#2E8EA0" stop-opacity="0"/></linearGradient>
+            <radialGradient id="heroGlow"><stop offset="0" stop-color="#83D2C4" stop-opacity=".25"/><stop offset="1" stop-color="#83D2C4" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g class="hero-grid-lines" opacity=".22">
+            <path d="M40 70H600M40 130H600M40 190H600M40 250H600M40 310H600M40 370H600M40 430H600"/>
+            <path d="M80 35V465M160 35V465M240 35V465M320 35V465M400 35V465M480 35V465M560 35V465"/>
+          </g>
+          <circle cx="350" cy="220" r="190" fill="url(#heroGlow)"/>
+          <g class="hero-orbit hero-orbit-one"><ellipse cx="350" cy="220" rx="220" ry="92" transform="rotate(-24 350 220)"/></g>
+          <g class="hero-orbit hero-orbit-two"><ellipse cx="350" cy="220" rx="175" ry="145" transform="rotate(48 350 220)"/></g>
+          <g class="hero-network-lines">
+            <path d="M90 330 190 205 310 270 420 125 555 205"/>
+            <path d="M115 120 190 205 350 95 420 125 520 390"/>
+            <path d="M190 205 235 390 390 350 520 390"/>
+            <path d="M310 270 390 350 555 205"/>
+          </g>
+          <g class="hero-network-nodes">
+            <circle cx="90" cy="330" r="5"/><circle cx="115" cy="120" r="5"/><circle cx="190" cy="205" r="8"/><circle cx="235" cy="390" r="5"/><circle cx="310" cy="270" r="7"/><circle cx="350" cy="95" r="5"/><circle cx="390" cy="350" r="7"/><circle cx="420" cy="125" r="8"/><circle cx="520" cy="390" r="5"/><circle cx="555" cy="205" r="6"/>
+          </g>
+          <g class="hero-bridge-art">
+            <path d="M70 345H570M110 345 145 215 180 345M460 345 495 215 530 345"/>
+            <path d="M145 215V345M495 215V345M145 215Q320 330 495 215"/>
+            <path d="M145 245 185 345M190 263 220 345M235 278 255 345M280 289 290 345M325 292 325 345M370 282 360 345M415 265 395 345M460 245 430 345"/>
+            <path d="M75 345H565" class="hero-deck"/>
+          </g>
+          <g class="hero-water-lines"><path d="M40 382Q100 365 160 382T280 382T400 382T520 382T640 382"/><path d="M40 410Q100 393 160 410T280 410T400 410T520 410T640 410"/><path d="M40 438Q100 421 160 438T280 438T400 438T520 438T640 438"/></g>
+          <circle class="hero-scan-ring" cx="420" cy="125" r="25"/><circle class="hero-scan-ring delay" cx="190" cy="205" r="25"/>
+        </svg>
+        <div class="hero-motion-caption"><span class="hero-motion-dot"></span> Bridges <i>·</i> Flood risk <i>·</i> Network resilience</div>
+        <div class="hero-portrait-frame"><img src="/assets/profile-image-01.jpg?v=6" alt="Portrait of Mostafa Sameer" loading="eager"></div>
       </div>
     </div>
   </div>
-
-  <div class="stats wrap" style="max-width:1120px; margin:40px auto 0; padding-left:28px; padding-right:28px;">
+<div class="stats wrap" style="max-width:1120px; margin:40px auto 0; padding-left:28px; padding-right:28px;">
     <div class="stat">
       <div class="num count" data-target="112">0</div><div class="lbl">Research outputs (ResearchGate)</div>
       <div class="stat-marquee" aria-label="ResearchGate and selected research titles">
