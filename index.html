@@ -1574,7 +1574,7 @@
   .analytics-panel h3{font-size:1.05rem;margin-bottom:14px}
   .analytics-country-list{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
   .analytics-country-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--rule-strong);border-radius:999px;background:rgba(255,255,255,.035);font-size:13px;line-height:1}
-  .analytics-country-chip .flag{font-size:17px;line-height:1}
+  .analytics-country-chip .flag{display:block;width:25px;height:18px;flex:0 0 25px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.2);background:rgba(255,255,255,.08)}
   .analytics-country-chip strong{color:var(--ink);font-variant-numeric:tabular-nums}
   .analytics-bar{height:5px;background:rgba(255,255,255,.08);border-radius:8px;overflow:hidden;margin-top:6px}
   .analytics-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--pulse));border-radius:8px}
@@ -4372,10 +4372,9 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   const listEl=document.getElementById('analytics-countries');
   const updatedEl=document.getElementById('analytics-updated');
 
-  function flagFor(code){
-    const value=String(code||'').toUpperCase();
-    if(!/^[A-Z]{2}$/.test(value))return '🌐';
-    return Array.from(value).map(letter=>String.fromCodePoint(127397+letter.charCodeAt(0))).join('');
+  function flagUrl(code){
+    const value=String(code||'').toLowerCase();
+    return /^[a-z]{2}$/.test(value)?'https://flagcdn.com/w40/'+value+'.png':'';
   }
   function esc(value){
     return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -4391,8 +4390,10 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       countEl.textContent=fmt(countries.length);
       const sorted=countries.slice().sort((a,b)=>(Number(b.visits)||0)-(Number(a.visits)||0));
       listEl.innerHTML=sorted.map(country=>{
-        const flag=flagFor(country.code);
-        return '<span class="analytics-country-chip" title="'+esc(country.country)+'" aria-label="'+esc(country.country)+': '+fmt(country.visits)+' visits"><span class="flag" aria-hidden="true">'+flag+'</span><strong>'+fmt(country.visits)+'</strong></span>';
+        const flag=flagUrl(country.code);
+        const name=esc(country.country);
+        const flagMarkup=flag?'<img class="flag" src="'+flag+'" alt="Flag of '+name+'" width="25" height="18" loading="lazy" decoding="async" onerror="this.replaceWith(document.createTextNode(\'🌐\'))">':'<span aria-hidden="true">🌐</span>';
+        return '<span class="analytics-country-chip" title="'+name+'" aria-label="'+name+': '+fmt(country.visits)+' visits">'+flagMarkup+'<strong>'+fmt(country.visits)+'</strong></span>';
       }).join('');
       updatedEl.textContent='Last updated: '+(data.updated_at?new Date(data.updated_at).toLocaleString():'not available');
     })
