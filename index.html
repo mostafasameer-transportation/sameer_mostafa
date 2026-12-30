@@ -5876,5 +5876,29 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 @media(max-width:760px){#navbar .nav-name{position:relative;left:auto;top:auto;transform:none;min-height:50px;max-width:none}#navbar .research-emblem{width:58px;height:58px;flex-basis:58px}#navbar .nav-brand-title{display:block;font-size:11px;max-width:100px}}
 @media(prefers-reduced-motion:reduce){#navbar .research-emblem,#navbar .emblem-bridge-piece,#navbar .emblem-bridge-cable,#navbar .emblem-bridge-piers,#navbar .emblem-network-piece,#navbar .emblem-network-links,#navbar .emblem-network-piece circle,#navbar .emblem-water-piece{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
 </style>
+<style id="nav-brand-clear-left-layout">
+#navbar .nav-inner{max-width:1480px;width:100%;margin:0 auto;padding:10px clamp(14px,2vw,30px);display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;column-gap:clamp(16px,2vw,30px);row-gap:8px}
+#navbar .nav-name{position:relative!important;left:auto!important;top:auto!important;transform:none!important;z-index:5;display:flex;align-items:center;justify-content:flex-start;gap:10px;width:230px;max-width:230px;min-height:76px;flex:0 0 230px;white-space:normal}
+#navbar .research-emblem{position:relative;display:block;width:70px;height:70px;flex:0 0 70px;margin:0;overflow:visible}
+#navbar .nav-brand-title{display:block!important;max-width:145px;font-size:13px;line-height:1.2;white-space:normal}
+#navbar .nav-dot{display:none!important}
+#navbar .nav-links{flex:1 1 760px;min-width:0;display:flex;align-items:center;align-content:center;justify-content:flex-start;gap:8px 15px;margin:0}
+#navbar .nav-toggle{flex:0 0 auto;margin-left:auto}
+@media(max-width:1100px){
+ #navbar .nav-inner{column-gap:12px}
+ #navbar .nav-name{width:190px;max-width:190px;flex-basis:190px;min-height:64px}
+ #navbar .research-emblem{width:58px;height:58px;flex-basis:58px}
+ #navbar .nav-brand-title{display:block!important;font-size:11px;max-width:115px}
+ #navbar .nav-links{flex-basis:calc(100% - 205px);gap:6px 10px}
+}
+@media(max-width:760px){
+ #navbar .nav-inner{padding:8px 12px;gap:7px}
+ #navbar .nav-name{width:auto;max-width:none;min-height:52px;flex:1 1 auto}
+ #navbar .research-emblem{width:52px;height:52px;flex-basis:52px}
+ #navbar .nav-brand-title{max-width:135px;font-size:12px}
+ #navbar .nav-links{flex:1 0 100%;order:3;justify-content:flex-start}
+ #navbar .nav-toggle{margin-left:auto}
+}
+</style>
 </body>
 </html>
