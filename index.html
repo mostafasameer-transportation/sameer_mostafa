@@ -2080,7 +2080,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 
 <div id="navbar">
   <div class="nav-inner">
-    <div class="nav-name" aria-label="Mostafa Sameer’s Homepage"><div class="research-emblem" role="img" aria-label="Original animated emblem combining Nexus Lab infrastructure networks, FloodGuard Miami flood resilience, and bridge engineering research">
+    <a class="nav-name nav-home-link" href="#top" aria-label="Mostafa Sameer’s Homepage: return to the top of the website" title="Return to the top of the homepage"><div class="research-emblem" role="img" aria-label="Original animated emblem combining Nexus Lab infrastructure networks, FloodGuard Miami flood resilience, and bridge engineering research">
       <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="emblemMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fffe0"/><stop offset=".48" stop-color="#31bca6"/><stop offset="1" stop-color="#187d8c"/></linearGradient>
@@ -2102,7 +2102,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
         <circle cx="80" cy="80" r="5" fill="#f4fffa" stroke="#1a9d8a" stroke-width="2"/>
       </svg>
       <span class="research-emblem-label">NEXUS · FLOOD · BRIDGES</span>
-    </div><img class="nav-avatar" src="/assets/profile-image-01.jpg?v=6" alt="" aria-hidden="true"><span class="nav-dot"></span><span class="nav-brand-title">Mostafa Sameer’s Homepage</span></div>
+    </div><img class="nav-avatar" src="/assets/profile-image-01.jpg?v=6" alt="" aria-hidden="true"><span class="nav-dot"></span><span class="nav-brand-title">Mostafa Sameer’s Homepage</span></a>
     <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation menu"><span class="nav-toggle-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="nav-toggle-label">Menu</span></button>
     <nav class="nav-links" id="navLinks">
       <a href="#metrics" data-t="metrics"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#69B7FF"><path d="M4 19V5m0 14h16M7 15l3-4 3 2 4-6"/><circle cx="18" cy="7" r="1.4"/></svg><span>Scholar</span></a>
@@ -5971,6 +5971,12 @@ document.addEventListener('pointerenter',()=>document.body.classList.add('cursor
 .social-icon-row a.youtube-social-icon{position:relative}
 .social-icon-row a.youtube-social-icon img{width:25px;height:25px;filter:drop-shadow(0 0 5px rgba(255,0,51,.35))}
 .social-icon-row a.youtube-social-icon:hover{border-color:rgba(255,0,51,.8)!important;box-shadow:0 0 18px rgba(255,0,51,.3),0 0 30px rgba(255,0,51,.12)!important}
+</style>
+<style id="homepage-brand-back-to-top">
+#navbar .nav-inner .nav-home-link{color:inherit;text-decoration:none;cursor:pointer;display:flex;align-items:center;gap:10px;transition:filter .22s ease,transform .22s ease}
+#navbar .nav-inner .nav-home-link:hover{filter:brightness(1.35) drop-shadow(0 0 9px rgba(111,255,215,.32));transform:translateY(-1px);text-decoration:none}
+#navbar .nav-inner .nav-home-link:focus-visible{outline:2px solid #8ff5d6;outline-offset:5px;border-radius:8px}
+html{scroll-behavior:smooth}
 </style>
 </body>
 </html>
