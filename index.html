@@ -3199,6 +3199,47 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   </section>
 
 
+  <!-- MEDIA COVERAGE AND PROFESSIONAL RECOGNITION -->
+  <section id="media-coverage">
+    <div class="section-head">
+      <span class="section-icon" style="--section-icon-color:#8DE7C8" data-tooltip="Media coverage and professional recognition" title="Media coverage and professional recognition" tabindex="0" aria-hidden="false">
+        <svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5M8 17h3M17 13l2 2 3-4"/></svg>
+      </span>
+      <span class="section-num">10A</span><h2>Media Coverage &amp; Professional Recognition</h2>
+    </div>
+    <p class="section-intro reveal">Selected stories and features that highlight my community contribution, engineering education, professional development, and personal journey.</p>
+    <div class="media-recognition-grid">
+      <article class="media-recognition-card reveal-left">
+        <div class="media-recognition-visual oneblood"><span class="media-recognition-symbol">♥</span><span>COMMUNITY IMPACT</span></div>
+        <div class="media-recognition-body">
+          <div class="media-recognition-source">OneBlood · Lifesaving Stories</div>
+          <h3>My OneBlood Story</h3>
+          <p>A personal feature in OneBlood’s Lifesaving Stories series, recognizing the impact of blood donation and community participation.</p>
+          <a href="https://www.oneblood.org/why-give/lifesaving-stories/mostafa-s.html" target="_blank" rel="noopener noreferrer">Read the OneBlood story <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="media-recognition-card reveal-right">
+        <div class="media-recognition-visual wayne"><span class="media-recognition-symbol">W</span><span>ENGINEERING EDUCATION</span></div>
+        <div class="media-recognition-body">
+          <div class="media-recognition-source">Wayne State University · College of Engineering</div>
+          <h3>Starting Strong: How Internships Provide Wayne State Engineering Students with a Competitive Edge</h3>
+          <p>A university feature discussing the value of internship experience in engineering education and career development.</p>
+          <a href="https://engineering.wayne.edu/news/starting-strong-how-internships-provide-wayne-state-engineering-students-with-a-competitive-edge-63170" target="_blank" rel="noopener noreferrer">Read the Wayne State feature <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="media-recognition-card reveal-left">
+        <div class="media-recognition-visual linkedin"><span class="media-recognition-symbol">in</span><span>PERSONAL STORY</span></div>
+        <div class="media-recognition-body">
+          <div class="media-recognition-source">LinkedIn · Personal Story</div>
+          <h3>Looking at Shirts: The Story Behind an Embroidered Name</h3>
+          <p>A personal reflection on the meaning and story behind an embroidered shirt, and the perspective that can sit behind an everyday detail.</p>
+          <a href="https://www.linkedin.com/pulse/looking-shirts-many-people-might-just-see-embroidered-mostafa-sameer-klcue/" target="_blank" rel="noopener noreferrer">Read the LinkedIn article <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
   <!-- PUBLIC WEBSITE ANALYTICS -->
   <section id="analytics">
     <div class="section-head">
@@ -6093,6 +6134,29 @@ html{scroll-behavior:smooth}
 @keyframes skillLiveBlink{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.3)}}
 @media(max-width:700px){#skills .research-skill-map{padding:10px 8px}#skills .skill-map-topline{font-size:8px;letter-spacing:.1em}#skills .research-skill-map svg{min-height:160px}#skills .skill-map-legend{gap:7px 12px;font-size:9px}#skills .skillblock{margin-left:17px;padding:13px 12px 14px 15px}#skills .skillblock::before{left:-17px;width:17px}#skills .skillblock::after{left:-22px}}
 @media(prefers-reduced-motion:reduce){#skills .research-skill-map::before,#skills .research-skill-map::after,#skills .skill-map-live i,#skills .skill-network-lines path,#skills .skill-orbit,#skills .skill-hub-pulse{animation:none!important}#skills .skillblock{transition:none!important}}
+</style>
+<style id="media-coverage-recognition-cards">
+#media-coverage .media-recognition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+#media-coverage .media-recognition-card{min-width:0;overflow:hidden;border:1px solid rgba(125,220,190,.23);border-radius:16px;background:linear-gradient(145deg,rgba(14,48,40,.88),rgba(7,27,24,.92));box-shadow:0 10px 28px rgba(0,0,0,.13);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+#media-coverage .media-recognition-card:hover{transform:translateY(-5px);border-color:rgba(145,255,218,.65);box-shadow:0 15px 34px rgba(20,180,132,.13),0 0 20px rgba(100,255,205,.06)}
+#media-coverage .media-recognition-visual{height:112px;position:relative;display:flex;align-items:center;justify-content:center;gap:14px;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(127,245,201,.18),transparent 60%),linear-gradient(120deg,#0c3028,#102d36);color:#b9f8df}
+#media-coverage .media-recognition-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(171,255,224,.5) 1px,transparent 1.6px);background-size:19px 19px;opacity:.2;mask-image:linear-gradient(90deg,transparent,#000,transparent)}
+#media-coverage .media-recognition-visual::after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(151,255,222,.22);border-radius:50%;box-shadow:0 0 0 14px rgba(151,255,222,.035),0 0 0 29px rgba(151,255,222,.025);animation:mediaOrbit 14s linear infinite}
+#media-coverage .media-recognition-visual span{position:relative;z-index:1}
+#media-coverage .media-recognition-symbol{font:700 38px/1 Arial,sans-serif;text-shadow:0 0 18px rgba(135,255,216,.55)}
+#media-coverage .media-recognition-visual>span:last-child{font:700 9px/1.3 Arial,sans-serif;letter-spacing:.16em}
+#media-coverage .media-recognition-visual.wayne{background:radial-gradient(circle at center,rgba(255,201,68,.18),transparent 60%),linear-gradient(120deg,#142d45,#102d36);color:#f5d98a}
+#media-coverage .media-recognition-visual.linkedin{background:radial-gradient(circle at center,rgba(78,160,255,.2),transparent 60%),linear-gradient(120deg,#0c2944,#102d36);color:#9dccff}
+#media-coverage .media-recognition-body{padding:17px 18px 19px}
+#media-coverage .media-recognition-source{color:#9fe6ca;font:700 10px/1.45 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;margin-bottom:9px}
+#media-coverage .media-recognition-body h3{font-size:17px;line-height:1.35;color:var(--ink);margin:0 0 10px}
+#media-coverage .media-recognition-body p{font-size:13px;line-height:1.65;color:var(--ink-soft);margin:0 0 15px}
+#media-coverage .media-recognition-body a{display:inline-flex;align-items:center;gap:7px;color:#9ce9cc;font-size:12px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(156,233,204,.35);padding-bottom:3px}
+#media-coverage .media-recognition-body a:hover{color:#d5fff0;border-color:#d5fff0;text-shadow:0 0 10px rgba(140,255,215,.4)}
+@keyframes mediaOrbit{to{transform:rotate(360deg)}}
+@media(max-width:900px){#media-coverage .media-recognition-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#media-coverage .media-recognition-grid{grid-template-columns:1fr}#media-coverage .media-recognition-visual{height:95px}}
+@media(prefers-reduced-motion:reduce){#media-coverage .media-recognition-visual::after{animation:none!important}#media-coverage .media-recognition-card{transition:none!important}}
 </style>
 </body>
 </html>
