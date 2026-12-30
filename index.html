@@ -5978,5 +5978,17 @@ document.addEventListener('pointerenter',()=>document.body.classList.add('cursor
 #navbar .nav-inner .nav-home-link:focus-visible{outline:2px solid #8ff5d6;outline-offset:5px;border-radius:8px}
 html{scroll-behavior:smooth}
 </style>
+<style id="coursework-network-chip-animation">
+.coursework-list span{position:relative;isolation:isolate;overflow:hidden;padding:7px 48px 7px 12px!important;border-color:rgba(125,220,190,.2)!important;background:linear-gradient(120deg,rgba(18,58,49,.56),rgba(13,38,34,.62))!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.018);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
+.coursework-list span::before{content:"";position:absolute;z-index:-1;right:8px;top:50%;width:34px;height:25px;transform:translateY(-50%);opacity:.72;background-image:radial-gradient(circle at 5px 6px,#a5ffe2 0 1.7px,transparent 2.5px),radial-gradient(circle at 17px 4px,#76eacb 0 1.6px,transparent 2.4px),radial-gradient(circle at 28px 11px,#a5ffe2 0 1.7px,transparent 2.5px),radial-gradient(circle at 11px 20px,#76eacb 0 1.5px,transparent 2.3px),radial-gradient(circle at 25px 22px,#a5ffe2 0 1.5px,transparent 2.3px),linear-gradient(27deg,transparent 47%,rgba(105,232,195,.58) 49%,rgba(105,232,195,.58) 51%,transparent 53%),linear-gradient(-27deg,transparent 47%,rgba(105,232,195,.48) 49%,rgba(105,232,195,.48) 51%,transparent 53%),linear-gradient(115deg,transparent 48%,rgba(105,232,195,.42) 49%,rgba(105,232,195,.42) 51%,transparent 52%);background-size:34px 25px;animation:courseworkWebDrift 5.5s ease-in-out infinite alternate}
+.coursework-list span::after{content:"";position:absolute;right:11px;top:50%;width:5px;height:5px;border-radius:50%;background:#c6ffec;box-shadow:0 0 7px 2px rgba(111,255,211,.9);transform:translateY(-50%);animation:courseworkSignal 2.8s ease-in-out infinite}
+.coursework-list span:nth-child(2n)::before{animation-delay:-1.4s}.coursework-list span:nth-child(3n)::before{animation-delay:-2.6s}.coursework-list span:nth-child(2n)::after{animation-delay:-.8s}.coursework-list span:nth-child(3n)::after{animation-delay:-1.7s}
+.coursework-list span:hover{transform:translateY(-3px) scale(1.025);border-color:rgba(135,255,216,.72)!important;background:linear-gradient(120deg,rgba(25,91,72,.78),rgba(15,57,49,.84))!important;box-shadow:0 7px 22px rgba(42,220,169,.14),inset 0 0 16px rgba(100,255,205,.08)}
+.coursework-list span:hover::before{opacity:1;filter:drop-shadow(0 0 4px rgba(126,255,215,.55))}
+.coursework-list span:hover::after{width:7px;height:7px;box-shadow:0 0 10px 3px rgba(111,255,211,1)}
+@keyframes courseworkWebDrift{0%{background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0;filter:brightness(.8)}100%{background-position:2px -2px,-2px 2px,2px 1px,-1px -2px,2px -1px,1px 1px,-1px 2px,2px -1px;filter:brightness(1.25)}}
+@keyframes courseworkSignal{0%,100%{transform:translate(-2px,-50%) scale(.72);opacity:.65}50%{transform:translate(1px,-50%) scale(1.25);opacity:1}}
+@media(prefers-reduced-motion:reduce){.coursework-list span::before,.coursework-list span::after{animation:none!important}.coursework-list span{transition:none!important}}
+</style>
 </body>
 </html>
