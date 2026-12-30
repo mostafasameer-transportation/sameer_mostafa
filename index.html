@@ -122,6 +122,8 @@
   .nav-links{ display:flex; gap:15px; flex-wrap:wrap; align-items:center; }
   .nav-links a{display:inline-flex;align-items:center;gap:6px;color:#E4EAF2;font-size:12.8px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap;text-shadow:0 0 10px rgba(255,255,255,.08)}
   .nav-item-icon{width:17px;height:17px;flex:0 0 17px;display:block;fill:none;stroke:var(--nav-icon-color);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px color-mix(in srgb,var(--nav-icon-color) 42%,transparent));transition:transform .22s ease,filter .22s ease}
+  .nav-nexus-icon{--nav-icon-color:#8bd45a;stroke-width:1.65;filter:drop-shadow(0 0 5px rgba(139,212,90,.38))}
+  .nav-links a:hover .nav-nexus-icon,.nav-links a.active .nav-nexus-icon{filter:drop-shadow(0 0 8px rgba(139,212,90,.7))}
   .nav-links a:hover .nav-item-icon,.nav-links a.active .nav-item-icon{transform:translateY(-2px) scale(1.12);filter:drop-shadow(0 0 7px var(--nav-icon-color))}
   .nav-links a:hover,.nav-links a.active{color:#fff;text-decoration:none;border-bottom-color:var(--accent)}
   @media(max-width:560px){.nav-links a{gap:10px;font-size:14px}.nav-item-icon{width:19px;height:19px;flex-basis:19px}}
@@ -2085,7 +2087,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <a href="#analytics" data-t="analytics"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#55E7D2"><path d="M4 20h16M6 17v-5h3v5M11 17V5h3v12M16 17V9h3v8"/></svg><span>Analytics</span></a>
       <a href="#updates" data-t="updates"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#FFD166"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/><path d="M9 1v4m6-4v4"/></svg><span>Updates</span></a>
       <a href="#network" data-t="network"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#55E7D2"><circle cx="12" cy="5" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><path d="m10.8 7-4.3 8.8m6.7-8.8 4.3 8.8M7.5 18h9"/></svg><span>Network</span></a>
-      <a href="/nexus-lab/" data-t="nexuslab" aria-label="Visit Nexus Lab website" title="Nexus Lab"><span>Nexus Lab</span></a>
+      <a href="/nexus-lab/" data-t="nexuslab" aria-label="Visit Nexus Lab website" title="Nexus Lab"><svg class="nav-item-icon nav-nexus-icon" viewBox="0 0 24 24" role="img" aria-label="Nexus Lab symbol" focusable="false"><path d="M2.5 12c2.2-4.8 6.2-4.8 9.5 0s7.3 4.8 9.5 0M2.5 12c2.2 4.8 6.2 4.8 9.5 0s7.3-4.8 9.5 0" /><path d="M5 12V7.5l7-4 7 4V12M8 12V9l4-2.2L16 9v3" /><circle cx="2.5" cy="12" r="1.2"/><circle cx="21.5" cy="12" r="1.2"/></svg><span>Nexus Lab</span></a>
       <a href="#publications" data-t="publications"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#F2C879"><path d="M4 4.5A3.5 3.5 0 0 1 7.5 1H20v18H7.5A3.5 3.5 0 0 0 4 22zM4 4.5v17M8 6h8M8 10h8M8 14h6"/></svg><span>Publications</span></a>
       <a href="https://drive.google.com/file/d/14NUSdshvP8MBszKCzyECFlGDMqMWgIhp/view?usp=drivesdk" data-t="cv" target="_blank" rel="noopener" aria-label="View CV or resume PDF in a new tab" title="View CV / Resume"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#B8C5FF"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg><span>CV / Resume</span></a>
       <a href="#education" data-t="education"><svg class="nav-item-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="--nav-icon-color:#FFD166"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3.5 3 8.5 3 12 0v-5M22 9v7"/></svg><span>Education</span></a>
@@ -4835,6 +4837,54 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
     html[data-theme="light"] #navbar .nav-links{background:#FFFFFF!important;border-color:rgba(24,43,68,.18)!important;box-shadow:0 18px 40px rgba(24,43,68,.12)!important}
     html[data-theme="light"] #navbar .nav-links a{border-bottom-color:rgba(24,43,68,.1)!important}
   }
+
+  /* Refined light theme for research panels and the Nexus Lab identity. */
+  html[data-theme="light"] .nexus-profile-hero{
+    background:linear-gradient(135deg,#F2F8F0 0%,#F7FAFD 58%,#EAF2F8 100%)!important;
+    color:#172B25!important;border:1px solid rgba(35,91,57,.2)!important;
+    box-shadow:0 14px 34px rgba(25,55,42,.08)!important
+  }
+  html[data-theme="light"] .nexus-profile-brand h3{color:#173B2A!important}
+  html[data-theme="light"] .nexus-profile-brand p:not(.nexus-profile-kicker){color:#43594C!important}
+  html[data-theme="light"] .nexus-profile-kicker{color:#397A35!important}
+  html[data-theme="light"] .nexus-profile-meta{border-color:rgba(35,91,57,.2)!important}
+  html[data-theme="light"] .nexus-profile-meta div span{color:#5B6E61!important}
+  html[data-theme="light"] .nexus-profile-meta div strong{color:#1B3528!important}
+  html[data-theme="light"] .nexus-profile-visit{background:#1F633C!important;color:#fff!important;border-color:#1F633C!important}
+  html[data-theme="light"] .nexus-profile-visit:hover{background:#174B2D!important;color:#fff!important}
+  html[data-theme="light"] .nexus-student-card{
+    background:linear-gradient(145deg,#FFFFFF,#F4F8F5)!important;
+    border:1px solid rgba(35,91,57,.16)!important;
+    box-shadow:0 8px 24px rgba(25,55,42,.055)!important;color:#1B2B23!important
+  }
+  html[data-theme="light"] .nexus-student-card h4{color:#173B2A!important}
+  html[data-theme="light"] .nexus-student-role{color:#397A35!important}
+  html[data-theme="light"] .nexus-student-affiliation{color:#40564A!important}
+  html[data-theme="light"] .nexus-student-focus{color:#5A6B60!important}
+  html[data-theme="light"] .nexus-student-initials{background:linear-gradient(145deg,#1E5637,#77B84B)!important;color:#fff!important}
+  html[data-theme="light"] .analytics-card,
+  html[data-theme="light"] .analytics-panel,
+  html[data-theme="light"] .metric-panel,
+  html[data-theme="light"] .metric-card,
+  html[data-theme="light"] .skillblock,
+  html[data-theme="light"] .paper,
+  html[data-theme="light"] .proj-card{
+    background:#FFFFFF!important;background-image:none!important;
+    color:#172235!important;border-color:rgba(24,43,68,.15)!important;
+    box-shadow:0 8px 24px rgba(24,43,68,.045)!important
+  }
+  html[data-theme="light"] .analytics-panel h3,
+  html[data-theme="light"] .analytics-card .a-label,
+  html[data-theme="light"] .analytics-card .a-note{color:#46566D!important}
+  html[data-theme="light"] .analytics-country-chip{
+    background:#F3F6FA!important;border-color:rgba(24,43,68,.16)!important;color:#172235!important
+  }
+  html[data-theme="light"] .analytics-country-chip strong{color:#172235!important}
+  html[data-theme="light"] .analytics-status,
+  html[data-theme="light"] .analytics-privacy{color:#58677B!important}
+  html[data-theme="light"] .nav-links .nav-nexus-icon{--nav-icon-color:#4C963D}
+  html[data-theme="light"] .nav-links a:hover .nav-nexus-icon,
+  html[data-theme="light"] .nav-links a.active .nav-nexus-icon{filter:drop-shadow(0 0 5px rgba(76,150,61,.28))}
 
 </style>
 
