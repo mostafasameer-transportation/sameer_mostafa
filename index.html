@@ -5444,5 +5444,60 @@ html[data-theme="light"] svg{image-rendering:auto}
 }
 </style>
 
+
+<style id="classic-editorial-typography">
+/* Site-wide classic academic typography, with restrained italic accents. */
+html,body,body *{
+  font-family:"Times New Roman",Times,serif!important;
+  font-kerning:normal;
+  text-rendering:optimizeLegibility;
+}
+body{
+  font-size:17px!important;
+  line-height:1.78!important;
+  letter-spacing:.005em!important;
+}
+h1,h2,h3,h4,h5,h6,
+.nav-name,.stat .num{
+  font-family:"Times New Roman",Times,serif!important;
+  font-weight:700!important;
+  letter-spacing:-.012em!important;
+  line-height:1.22!important;
+}
+p,li,.what,.desc,.detail,.bio,.section-intro{
+  line-height:1.78;
+}
+nav a,.nav-links a,.cv-button,button,
+input,select,textarea{
+  font-family:"Times New Roman",Times,serif!important;
+}
+.mono,.section-num,.when,.cv-kicker,
+.floodguard-kicker,.floodguard-award-label,
+.hero-video-credit{
+  font-family:"IBM Plex Mono","Courier New",monospace!important;
+  letter-spacing:.035em;
+}
+em,i,blockquote,.quote,.rec-quote,
+.recommendation-quote,.testimonial-quote{
+  font-style:italic!important;
+}
+figcaption,.caption,.photo-caption{
+  font-style:italic!important;
+  line-height:1.55!important;
+}
+.section-intro,.net-intro{
+  font-style:italic!important;
+}
+.paper .venue,.paper .authors,
+.cv-copy .cv-detail,.floodguard-footnote{
+  font-style:italic;
+}
+a{ text-underline-offset:3px; }
+@media(max-width:760px){
+  body{font-size:16px!important;line-height:1.76!important}
+  p,li,.what,.desc,.detail,.bio{line-height:1.76}
+}
+</style>
+
 </body>
 </html>
