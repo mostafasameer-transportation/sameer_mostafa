@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic & Structural Engineering Profile | Mostafa Sameer</title>
+<link rel="canonical" href="https://mostafasameer.me/structural-profile/">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,300&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg:    #060b18;
+  --bg2:   #0d1525;
+  --bg3:   #111d31;
+  --cyan:  #38bdf8;
+  --amber: #f59e0b;
+  --green: #34d399;
+  --text:        #cbd5e1;
+  --text-bright: #f1f5f9;
+  --text-muted:  #64748b;
+  --border: rgba(56,189,248,.12);
+  --glow:   0 0 40px rgba(56,189,248,.12);
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans:  'DM Sans', system-ui, -apple-system, sans-serif;
+  --mono:  'DM Mono', 'Courier New', monospace;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);overflow-x:hidden}\n.nav-logo{text-decoration:none}
+
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(56,189,248,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(56,189,248,.025) 1px,transparent 1px);
+  background-size:60px 60px;pointer-events:none;z-index:0
+}
+
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--cyan)}
+
+/* NAV */
+nav{
+  position:fixed;top:0;width:100%;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.2rem 4rem;
+  background:rgba(6,11,24,.85);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);transition:padding .3s
+}
+nav.scrolled{padding:.8rem 4rem}
+.nav-logo{font-family:var(--serif);font-size:1.1rem;font-weight:600;color:var(--text-bright)}
+.nav-logo span{color:var(--cyan)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{
+  font-size:.78rem;font-weight:500;color:var(--text-muted);
+  text-decoration:none;letter-spacing:.08em;text-transform:uppercase;
+  transition:color .2s;position:relative
+}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--cyan);transition:width .3s}
+.nav-links a:hover{color:var(--cyan)}
+.nav-links a:hover::after{width:100%}
+
+/* HERO */
+#hero{
+  position:relative;min-height:100vh;
+  display:flex;align-items:center;
+  padding:8rem 4rem 4rem;overflow:hidden
+}
+canvas#heroCanvas{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:780px}
+
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:var(--mono);font-size:.72rem;color:var(--cyan);
+  background:rgba(56,189,248,.07);border:1px solid rgba(56,189,248,.2);
+  padding:.35rem .9rem;border-radius:2px;margin-bottom:2rem;
+  animation:fadeUp .8s ease both
+}
+.hero-tag::before{content:'//';opacity:.5}
+
+.hero-name{
+  font-family:var(--serif);
+  font-size:clamp(3rem,8vw,6rem);
+  font-weight:700;line-height:.95;color:var(--text-bright);
+  animation:fadeUp .8s .15s ease both;margin-bottom:.4rem
+}
+.hero-name em{font-style:italic;color:var(--cyan);display:block}
+
+.hero-roles{
+  font-family:var(--mono);font-size:1rem;color:var(--amber);
+  margin-bottom:2rem;animation:fadeUp .8s .3s ease both;min-height:1.6em
+}
+.blink{display:inline-block;width:2px;height:1em;background:var(--amber);margin-left:2px;vertical-align:middle;animation:blink .8s step-end infinite}
+
+.hero-desc{font-size:1rem;line-height:1.8;color:var(--text);max-width:560px;animation:fadeUp .8s .45s ease both;margin-bottom:2.5rem}
+
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;animation:fadeUp .8s .6s ease both}
+.btn{
+  padding:.8rem 2rem;font-size:.875rem;border-radius:2px;
+  text-decoration:none;transition:all .2s;letter-spacing:.04em;display:inline-block;font-weight:500
+}
+.btn-p{background:var(--cyan);color:#060b18;border:none}
+.btn-p:hover{background:#7dd3fc;transform:translateY(-2px)}
+.btn-o{background:transparent;border:1px solid rgba(56,189,248,.3);color:var(--cyan)}
+.btn-o:hover{background:rgba(56,189,248,.08);border-color:var(--cyan);transform:translateY(-2px)}
+
+.scroll-hint{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;
+  font-family:var(--mono);font-size:.62rem;color:var(--text-muted);
+  letter-spacing:.12em;animation:fadeIn 1s 1.5s ease both;z-index:2
+}
+.scroll-line{width:1px;height:36px;background:var(--border);position:relative;overflow:hidden}
+.scroll-line::after{content:'';position:absolute;top:-100%;width:100%;height:100%;background:var(--cyan);animation:scrollDrop 1.6s ease infinite}
+
+/* SECTIONS */
+section{position:relative;z-index:1}
+.wrap{max-width:1100px;margin:0 auto;padding:6rem 4rem}
+
+.s-label{display:flex;align-items:center;gap:.9rem;font-family:var(--mono);font-size:.68rem;color:var(--cyan);letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem}
+.s-label::before{content:'';display:block;width:28px;height:1px;background:var(--cyan)}
+.s-title{font-family:var(--serif);font-size:clamp(1.9rem,3.5vw,2.75rem);font-weight:600;color:var(--text-bright);line-height:1.1;margin-bottom:1rem}
+
+/* ABOUT */
+#about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:5rem;align-items:start}
+.about-badges{display:flex;flex-direction:column;gap:.9rem;margin-top:2rem}
+.badge{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--bg3);border:1px solid var(--border);border-radius:4px;transition:all .3s}
+.badge:hover{border-color:rgba(56,189,248,.3);transform:translateX(4px)}
+.b-icon{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.ic{background:rgba(56,189,248,.15)}.ia{background:rgba(245,158,11,.15)}.ig{background:rgba(52,211,153,.15)}
+.b-title{font-size:.84rem;font-weight:500;color:var(--text-bright);display:block}
+.b-sub{font-size:.7rem;color:var(--text-muted);font-family:var(--mono);display:block}
+.about-text p{font-size:.975rem;line-height:1.85;color:var(--text);margin-bottom:1.15rem}
+.about-text p strong{color:var(--cyan);font-weight:500}
+.about-quote{margin-top:2rem;padding:1.4rem;border-left:2px solid var(--amber);background:rgba(245,158,11,.05);border-radius:0 4px 4px 0}
+.about-quote p{font-family:var(--serif);font-style:italic;font-size:1rem;color:#fde68a;margin:0;line-height:1.65}
+
+/* RESEARCH */
+#research{background:var(--bg)}
+.r-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.r-card{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:1.75rem;transition:all .35s;position:relative;overflow:hidden}
+.r-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),transparent);opacity:0;transition:opacity .3s}
+.r-card:hover{border-color:rgba(56,189,248,.25);transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,0,0,.4),var(--glow)}
+.r-card:hover::before{opacity:1}
+.r-icon{font-size:1.9rem;margin-bottom:1.1rem}
+.r-card h3{font-family:var(--serif);font-size:1.1rem;font-weight:600;color:var(--text-bright);margin-bottom:.65rem}
+.r-card p{font-size:.845rem;line-height:1.7;color:var(--text-muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.1rem}
+.tag{font-family:var(--mono);font-size:.62rem;padding:.2rem .6rem;border-radius:2px;letter-spacing:.05em}
+.tc{background:rgba(56,189,248,.1);color:var(--cyan)}
+.ta{background:rgba(245,158,11,.1);color:var(--amber)}
+.tg{background:rgba(52,211,153,.1);color:var(--green)}
+
+/* NEWS */
+#news{background:var(--bg2)}
+.ticker-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 1.25rem;background:rgba(56,189,248,.05);border:1px solid rgba(56,189,248,.15);border-radius:4px;margin-bottom:3rem;overflow:hidden}
+.ticker-lbl{font-family:var(--mono);font-size:.62rem;color:var(--bg);background:var(--amber);padding:.15rem .5rem;border-radius:2px;white-space:nowrap;font-weight:600;flex-shrink:0}
+.ticker-scroll{overflow:hidden;flex:1}
+.ticker-inner{display:inline-block;white-space:nowrap;font-family:var(--mono);font-size:.78rem;color:var(--cyan);animation:ticker 28s linear infinite}
+.tl{position:relative}
+.tl::before{content:'';position:absolute;left:120px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--cyan),transparent);opacity:.25}
+.tl-item{display:grid;grid-template-columns:120px 1fr;gap:2rem;margin-bottom:2rem;opacity:0;transform:translateY(20px);transition:all .5s ease}
+.tl-item.vis{opacity:1;transform:translateY(0)}
+.tl-date{font-family:var(--mono);font-size:.68rem;color:var(--text-muted);text-align:right;padding-top:.3rem;line-height:1.5}
+.tl-body{position:relative;padding-left:2rem}
+.tl-body::before{content:'';position:absolute;left:-4px;top:.35rem;width:8px;height:8px;border-radius:50%;background:var(--bg2);border:2px solid var(--cyan)}
+.tl-item.big .tl-body::before{background:var(--cyan);box-shadow:0 0 12px rgba(56,189,248,.6)}
+.tl-body h4{font-size:.91rem;font-weight:500;color:var(--text-bright);margin-bottom:.2rem}
+.tl-body p{font-size:.815rem;color:var(--text-muted);line-height:1.6}
+.chip{display:inline-flex;align-items:center;font-family:var(--mono);font-size:.58rem;color:var(--amber);background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25);padding:.12rem .45rem;border-radius:2px;margin-bottom:.35rem;letter-spacing:.06em}
+
+/* PUBLICATIONS */
+#pubs{background:var(--bg)}
+.pub-list{display:flex;flex-direction:column;gap:1rem;margin-top:2.5rem}
+.pub-card{display:flex;gap:1.5rem;align-items:flex-start;padding:1.5rem;background:var(--bg2);border:1px solid var(--border);border-radius:4px;transition:all .3s;opacity:0;transform:translateX(-20px)}
+.pub-card.vis{opacity:1;transform:translateX(0)}
+.pub-card:hover{border-color:rgba(56,189,248,.2);box-shadow:var(--glow)}
+.pub-yr{font-family:var(--mono);font-size:.72rem;color:var(--cyan);background:rgba(56,189,248,.08);border:1px solid rgba(56,189,248,.15);padding:.3rem .6rem;border-radius:2px;white-space:nowrap;flex-shrink:0}
+.pub-info h4{font-size:.91rem;font-weight:500;color:var(--text-bright);margin-bottom:.3rem;line-height:1.4}
+.pub-info p{font-size:.78rem;color:var(--text-muted);font-style:italic;margin-bottom:.45rem}
+.ps{font-family:var(--mono);font-size:.62rem;padding:.15rem .5rem;border-radius:2px}
+.ps-a{background:rgba(52,211,153,.1);color:var(--green)}
+.ps-p{background:rgba(56,189,248,.1);color:var(--cyan)}
+.ps-r{background:rgba(245,158,11,.1);color:var(--amber)}
+
+/* SKILLS */
+#skills{background:var(--bg2)}
+.sk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3rem;margin-top:3rem}
+.sk-group h3{font-family:var(--mono);font-size:.68rem;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.5rem;border-bottom:1px solid var(--border);padding-bottom:.75rem}
+.sk-item{margin-bottom:1rem}
+.sk-label{display:flex;justify-content:space-between;font-size:.79rem;color:var(--text);margin-bottom:.35rem}
+.sk-pct{color:var(--cyan);font-family:var(--mono);font-size:.7rem}
+.sk-bar{height:2px;background:rgba(255,255,255,.05);border-radius:1px;overflow:hidden}
+.sk-fill{height:100%;background:linear-gradient(90deg,var(--cyan),#7dd3fc);border-radius:1px;width:0;transition:width 1.2s cubic-bezier(.4,0,.2,1)}
+
+/* CONTACT */
+#contact{background:var(--bg)}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.ct-text p{font-size:.975rem;line-height:1.8;color:var(--text);margin-bottom:2rem}
+.social-links{display:flex;flex-direction:column;gap:.7rem}
+.slink{display:flex;align-items:center;gap:.9rem;padding:.875rem 1.25rem;background:var(--bg2);border:1px solid var(--border);border-radius:4px;text-decoration:none;color:var(--text);font-size:.875rem;transition:all .25s}
+.slink:hover{border-color:rgba(56,189,248,.3);color:var(--cyan);transform:translateX(6px);background:rgba(56,189,248,.04)}
+.slink-arr{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-muted)}
+.info-cards{display:flex;flex-direction:column;gap:1.1rem}
+.ic-card{padding:1.4rem;background:var(--bg2);border:1px solid var(--border);border-radius:4px}
+.ic-lbl{font-family:var(--mono);font-size:.62rem;color:var(--text-muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.35rem}
+.ic-val{font-size:.88rem;color:var(--text-bright);font-weight:500;line-height:1.5}
+.ic-val a{color:var(--cyan);text-decoration:none}
+.ic-val a:hover{text-decoration:underline}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:2rem 4rem;display:flex;align-items:center;justify-content:space-between;background:var(--bg);position:relative;z-index:1}
+.f-copy{font-family:var(--mono);font-size:.68rem;color:var(--text-muted)}
+.f-status{font-family:var(--mono);font-size:.68rem;color:var(--green);display:flex;align-items:center;gap:.5rem}
+.f-dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 2s ease infinite}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:all .6s ease}
+.reveal.vis{opacity:1;transform:translateY(0)}
+
+/* KEYFRAMES */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes scrollDrop{0%{top:-100%}100%{top:100%}}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+
+@media(max-width:900px){
+  nav{padding:1rem 2rem}
+  .wrap{padding:4rem 2rem}
+  #hero{padding:7rem 2rem 4rem}
+  .about-grid,.r-grid,.sk-grid,.ct-grid{grid-template-columns:1fr}
+  .r-grid{grid-template-columns:repeat(2,1fr)}
+  .tl::before{left:80px}
+  .tl-item{grid-template-columns:80px 1fr}
+}
+@media(max-width:560px){
+  .r-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="nav-logo" href="https://mostafasameer.me/" aria-label="Return to Mostafa Sameer main portfolio">M.<span>Sameer</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#pubs">Publications</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="bridge-framework.html">Bridge Framework</a></li>
+    <li><a href="https://mostafasameer.me/">Main Portfolio ↗</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-tag">PhD Researcher · FIU · Civil &amp; Structural Engineering</div>
+    <h1 class="hero-name">Mostafa<em>Sameer</em></h1>
+    <div class="hero-roles"><span id="tw"></span><span class="blink"></span></div>
+    <p class="hero-desc">Building resilient infrastructure for a changing climate. My research bridges structural engineering, machine learning, and GIS to protect communities from hurricanes and floods.</p>
+    <div class="hero-cta">
+      <a href="https://drive.google.com/file/d/1qsHCojzpsSoCXXJ86tyAwvgpC5A0nDwN/view?usp=sharing" class="btn btn-p" target="_blank">View CV</a>
+      <a href="#research" class="btn btn-o">Explore Research</a>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><div class="scroll-line"></div></div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="s-label">01 — About</div>
+      <h2 class="s-title">Engineer.<br>Researcher.<br>Builder.</h2>
+      <div class="about-badges">
+        <div class="badge"><div class="b-icon ic">🎓</div><div><span class="b-title">PhD Candidate — FIU</span><span class="b-sub">Structural Engineering · Disaster Resilience</span></div></div>
+        <div class="badge"><div class="b-icon ia">🏛️</div><div><span class="b-title">MS — Wayne State University</span><span class="b-sub">Civil &amp; Transportation Engineering · 2024</span></div></div>
+        <div class="badge"><div class="b-icon ig">🏆</div><div><span class="b-title">1st Place — EmpowHer Hackathon 2025</span><span class="b-sub">FloodGuard Miami · Tech Unicorn Track</span></div></div>
+        <div class="badge"><div class="b-icon ic">🔬</div><div><span class="b-title">Associate Member — Sigma Xi</span><span class="b-sub">Scientific Research Honor Society · FIU</span></div></div>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:.15s">
+      <div class="about-text">
+        <p>My journey into engineering began with the <strong>2013 Rana Plaza collapse</strong> in Dhaka — a tragedy that exposed the profound responsibility engineers carry. Watching 1,134 lives lost to structural failure planted a seed that grew into a career devoted to building safer, more resilient environments.</p>
+        <p>Today I work under <strong>Dr. Wallied Orabi</strong> at <strong>Florida International University</strong>, focusing on hurricane-resistant infrastructure and flood risk assessment. My research uses machine learning, GIS, and computational modeling to understand and reduce the vulnerability of coastal communities.</p>
+        <p>Before FIU, I worked as a quality technician on the <strong>$5.6B Gordie Howe International Bridge</strong>, ensuring AASHTO and ASTM compliance. I also interned at Fluor Corporation on large-scale infrastructure projects.</p>
+      </div>
+      <div class="about-quote"><p>"Every structure I help design carries the weight of countless lives depending on it to stand — not just today, but for generations."</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="reveal"><div class="s-label">02 — Research</div><h2 class="s-title">Areas of Focus</h2></div>
+    <div class="r-grid">
+      <div class="r-card reveal" style="transition-delay:.1s"><div class="r-icon">🌀</div><h3>Hurricane-Resistant Infrastructure</h3><p>Studying wind-driven rain intrusion through sliding glass door systems in Miami-Dade. Contributing to Florida Building Commission standards protecting millions of coastal residents.</p><div class="tags"><span class="tag tc">Wind Engineering</span><span class="tag ta">Building Codes</span></div></div>
+      <div class="r-card reveal" style="transition-delay:.2s"><div class="r-icon">🌊</div><h3>Flood Risk &amp; Modeling Resolution</h3><p>Investigating how spatial modeling resolution affects flood risk analysis outcomes. Presented at EMI 2025. Applied GIS-based assessments to Bangladesh and U.S. coastal zones.</p><div class="tags"><span class="tag tc">GIS</span><span class="tag tg">Hydrologic Modeling</span><span class="tag ta">Bangladesh</span></div></div>
+      <div class="r-card reveal" style="transition-delay:.3s"><div class="r-icon">🤖</div><h3>ML for Infrastructure Vulnerability</h3><p>Leveraging machine learning (PyTorch, Scikit-learn) to build predictive models assessing coastal infrastructure vulnerability — informing next-generation building codes.</p><div class="tags"><span class="tag tc">PyTorch</span><span class="tag ta">Predictive Modeling</span></div></div>
+      <div class="r-card reveal" style="transition-delay:.4s"><div class="r-icon">🏗️</div><h3>Disaster Resilience in Bangladesh</h3><p>Computational review of disaster resilience research in Bangladesh — accepted in Elsevier Progress in Disaster Science. Focuses on flood-prone regions and long-term planning.</p><div class="tags"><span class="tag tg">Elsevier</span><span class="tag ta">Resilience</span></div></div>
+      <div class="r-card reveal" style="transition-delay:.5s"><div class="r-icon">🚗</div><h3>Transportation &amp; Mobility</h3><p>Traffic behavior research using CARLA driving simulation at Wayne State's Emerging Mobility Lab. Attended TRB annual meeting in Washington, DC.</p><div class="tags"><span class="tag tc">CARLA</span><span class="tag ta">TRB</span></div></div>
+      <div class="r-card reveal" style="transition-delay:.6s"><div class="r-icon">🛡️</div><h3>FloodGuard Miami</h3><p>Award-winning hackathon project (1st Place, EmpowHer 2025 – Tech Unicorn Track). A real-time flood risk communication tool for Miami communities.</p><div class="tags"><span class="tag tg">🏆 1st Place</span><span class="tag tc">Smart City</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="reveal"><div class="s-label">03 — Updates</div><h2 class="s-title">Latest News</h2></div>
+    <div class="ticker-bar reveal" style="transition-delay:.1s">
+      <span class="ticker-lbl">LIVE</span>
+      <div class="ticker-scroll">
+        <span class="ticker-inner">🎉 Paper accepted · Elsevier Progress in Disaster Science &nbsp;·&nbsp; 🏆 1st Place EmpowHer Hackathon 2025 &nbsp;·&nbsp; 📍 EMI 2025 · Anaheim, CA &nbsp;·&nbsp; 🎓 MS Completed · Wayne State 2024 &nbsp;·&nbsp; 🌴 PhD Researcher at FIU Miami &nbsp;·&nbsp; 🎉 Paper accepted · Elsevier Progress in Disaster Science &nbsp;·&nbsp; 🏆 1st Place EmpowHer Hackathon 2025 &nbsp;·&nbsp; 📍 EMI 2025 · Anaheim, CA &nbsp;·&nbsp; 🎓 MS Completed · Wayne State 2024 &nbsp;·&nbsp; 🌴 PhD Researcher at FIU Miami</span>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="tl-item big"><div class="tl-date">Nov 2025</div><div class="tl-body"><span class="chip">★ MILESTONE</span><h4>Paper Accepted — Elsevier Progress in Disaster Science</h4><p>"Computational Review of Disaster Resilience Research in Bangladesh" — with Dr. Himadri Sen Gupta &amp; Dr. Omar Nofal.</p></div></div>
+      <div class="tl-item big"><div class="tl-date">Oct 2025</div><div class="tl-body"><span class="chip">★ AWARD</span><h4>1st Place — EmpowHer Hackathon 2025, Miami</h4><p>FloodGuard Miami won the Tech Unicorn Track at EmpowHer Online Hackathon 2025.</p></div></div>
+      <div class="tl-item"><div class="tl-date">Sep 2025</div><div class="tl-body"><h4>RSO Representative — FIU FES</h4><p>Joined as a student organization representative at Florida International University.</p></div></div>
+      <div class="tl-item"><div class="tl-date">Jun 2025</div><div class="tl-body"><h4>Barnes &amp; Noble Book Scholarship — FIU</h4><p>Selected by Florida International University for the Spring 2025 scholarship award.</p></div></div>
+      <div class="tl-item big"><div class="tl-date">May 2025</div><div class="tl-body"><span class="chip">★ CONFERENCE</span><h4>Presented at EMI 2025 — Anaheim, California</h4><p>"The Impact of Modeling Resolution on Flood Risk Analysis Outcomes" — guided by Dr. Omar Nofal, FIU.</p></div></div>
+      <div class="tl-item"><div class="tl-date">Feb 2025</div><div class="tl-body"><h4>Associate Member — Sigma Xi Honor Society</h4><p>Became an Associate Member of Sigma Xi, FIU Chapter.</p></div></div>
+      <div class="tl-item big"><div class="tl-date">Dec 2024</div><div class="tl-body"><span class="chip">★ MILESTONE</span><h4>Convocation — Wayne State University</h4><p>Completed Master of Science in Civil Engineering. Now a proud WSU alumnus.</p></div></div>
+      <div class="tl-item"><div class="tl-date">Nov 2024</div><div class="tl-body"><h4>Article Published — Florida Building Commission</h4><p>Standards for Wind-Driven Rain Intrusion through Sliding Glass Door Systems during Hurricanes.</p></div></div>
+      <div class="tl-item big"><div class="tl-date">Aug 2024</div><div class="tl-body"><span class="chip">★ MILESTONE</span><h4>PhD Journey Begins — Florida International University</h4><p>Joined Digital Twin lab at FIU, Miami, focusing on hurricane resilience research.</p></div></div>
+      <div class="tl-item"><div class="tl-date">Jan 2024</div><div class="tl-body"><h4>TRB Annual Meeting — Washington, DC</h4><p>Attended the Transportation Research Board annual meeting and connected with peers worldwide.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pubs">
+  <div class="wrap">
+    <div class="reveal"><div class="s-label">04 — Publications</div><h2 class="s-title">Selected Works</h2></div>
+    <div class="pub-list">
+      <div class="pub-card"><div class="pub-yr">2025</div><div class="pub-info"><h4>Computational Review of Disaster Resilience Research in Bangladesh</h4><p>Elsevier — Progress in Disaster Science · with H. Sen Gupta, O. Nofal</p><span class="ps ps-a">Accepted</span></div></div>
+      <div class="pub-card"><div class="pub-yr">2025</div><div class="pub-info"><h4>The Impact of the Modeling Resolution on Flood Risk Analysis Outcomes</h4><p>EMI 2025 — Engineering Mechanics Institute Conference · Anaheim, CA</p><span class="ps ps-r">Presented</span></div></div>
+      <div class="pub-card"><div class="pub-yr">2024</div><div class="pub-info"><h4>Reviewing the Standards for Wind-Driven Rain Intrusion through Tracks of Sliding Glass Door Systems during Hurricanes</h4><p>Florida Building Commission · with Dr. Omar Nofal & Dr. Arindam Gan Chowdhury</p><span class="ps ps-p">Published</span></div></div>
+    </div>
+    <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap" class="reveal">
+      <a href="https://scholar.google.com/citations?user=2y27LskAAAAJ&hl=en" target="_blank" class="btn btn-o" style="font-size:.8rem;padding:.6rem 1.4rem">Google Scholar ↗</a>
+      <a href="https://www.researchgate.net/profile/Mostafa-Sameer" target="_blank" class="btn btn-o" style="font-size:.8rem;padding:.6rem 1.4rem">ResearchGate ↗</a>
+      <a href="https://orcid.org/0000-0002-5972-0796" target="_blank" class="btn btn-o" style="font-size:.8rem;padding:.6rem 1.4rem">ORCID ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="reveal"><div class="s-label">05 — Expertise</div><h2 class="s-title">Skills &amp; Tools</h2></div>
+    <div class="sk-grid">
+      <div class="sk-group reveal" style="transition-delay:.1s">
+        <h3>Programming &amp; Data Science</h3>
+        <div class="sk-item"><div class="sk-label"><span>Python · Pandas · PyTorch · Scikit-learn</span><span class="sk-pct">90%</span></div><div class="sk-bar"><div class="sk-fill" data-w="90"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>MATLAB</span><span class="sk-pct">80%</span></div><div class="sk-bar"><div class="sk-fill" data-w="80"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>R / R-Studio</span><span class="sk-pct">75%</span></div><div class="sk-bar"><div class="sk-fill" data-w="75"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>C Programming</span><span class="sk-pct">65%</span></div><div class="sk-bar"><div class="sk-fill" data-w="65"></div></div></div>
+      </div>
+      <div class="sk-group reveal" style="transition-delay:.2s">
+        <h3>Civil Engineering Software</h3>
+        <div class="sk-item"><div class="sk-label"><span>ArcGIS / GIS Analysis</span><span class="sk-pct">88%</span></div><div class="sk-bar"><div class="sk-fill" data-w="88"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>SAP 2000 / ETABS</span><span class="sk-pct">82%</span></div><div class="sk-bar"><div class="sk-fill" data-w="82"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>AutoCAD</span><span class="sk-pct">78%</span></div><div class="sk-bar"><div class="sk-fill" data-w="78"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>CARLA Driving Simulator</span><span class="sk-pct">70%</span></div><div class="sk-bar"><div class="sk-fill" data-w="70"></div></div></div>
+      </div>
+      <div class="sk-group reveal" style="transition-delay:.3s">
+        <h3>Research Domains</h3>
+        <div class="sk-item"><div class="sk-label"><span>Structural Engineering</span><span class="sk-pct">90%</span></div><div class="sk-bar"><div class="sk-fill" data-w="90"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>Flood Risk Assessment</span><span class="sk-pct">87%</span></div><div class="sk-bar"><div class="sk-fill" data-w="87"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>ML for Infrastructure</span><span class="sk-pct">82%</span></div><div class="sk-bar"><div class="sk-fill" data-w="82"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>Transportation Engineering</span><span class="sk-pct">78%</span></div><div class="sk-bar"><div class="sk-fill" data-w="78"></div></div></div>
+      </div>
+      <div class="sk-group reveal" style="transition-delay:.4s">
+        <h3>Professional</h3>
+        <div class="sk-item"><div class="sk-label"><span>Technical Writing &amp; Publishing</span><span class="sk-pct">85%</span></div><div class="sk-bar"><div class="sk-fill" data-w="85"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>QA/QC · AASHTO · ASTM</span><span class="sk-pct">80%</span></div><div class="sk-bar"><div class="sk-fill" data-w="80"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>Project Management</span><span class="sk-pct">75%</span></div><div class="sk-bar"><div class="sk-fill" data-w="75"></div></div></div>
+        <div class="sk-item"><div class="sk-label"><span>Conference Presentations</span><span class="sk-pct">85%</span></div><div class="sk-bar"><div class="sk-fill" data-w="85"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap ct-grid">
+    <div class="reveal">
+      <div class="s-label">06 — Contact</div>
+      <h2 class="s-title">Let's Connect</h2>
+      <div class="ct-text"><p>Open to research collaborations, academic discussions, and opportunities in structural engineering, disaster resilience, and climate-adaptive infrastructure.</p></div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/mostafa-sameer/" class="slink" target="_blank">🔗 LinkedIn<span class="slink-arr">mostafa-sameer ↗</span></a>
+        <a href="https://scholar.google.com/citations?user=2y27LskAAAAJ" class="slink" target="_blank">📚 Google Scholar<span class="slink-arr">Publications ↗</span></a>
+        <a href="https://www.researchgate.net/profile/Mostafa-Sameer" class="slink" target="_blank">🔬 ResearchGate<span class="slink-arr">Profile ↗</span></a>
+        <a href="https://github.com/mostafasameer-transportation" class="slink" target="_blank">💻 GitHub<span class="slink-arr">mostafasameer ↗</span></a>
+        <a href="https://orcid.org/0000-0002-5972-0796" class="slink" target="_blank">🆔 ORCID<span class="slink-arr">0000-0002-5972-0796 ↗</span></a>
+        <a href="https://kfupm.academia.edu/MostafaSameer" class="slink" target="_blank">🎓 Academia.edu<span class="slink-arr">Profile ↗</span></a>
+      </div>
+    </div>
+    <div class="info-cards reveal" style="transition-delay:.2s">
+      <div class="ic-card"><div class="ic-lbl">Email</div><div class="ic-val"><a href="mailto:mostafasameer.aust@gmail.com">mostafasameer.aust@gmail.com</a></div></div>
+      <div class="ic-card"><div class="ic-lbl">Institution</div><div class="ic-val">Florida International University, Miami, FL</div></div>
+      <div class="ic-card"><div class="ic-lbl">Advisor</div><div class="ic-val">Dr. Wallied Orabi · Florida International University</div></div>
+      <div class="ic-card"><div class="ic-lbl">Research IDs</div><div class="ic-val">Web of Science ResearcherID: OLR-3415-2025<br>IEB Membership: M42838</div></div>
+      <div class="ic-card"><div class="ic-lbl">Full CV</div><div class="ic-val"><a href="https://drive.google.com/file/d/1OiKqVv9SVvWmgXThqdnG9rRNhw3PMW0v/view" target="_blank">Download CV ↗</a></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-copy">© 2026 Mostafa Sameer · All rights reserved · Last updated Feb 2026</div>
+  <div class="f-status"><div class="f-dot"></div>Available for Research Collaboration</div>
+</footer>
+
+<script>
+// NAV shrink on scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',scrollY>80)
+})
+
+// CANVAS PARTICLES
+;(function(){
+  const cv=document.getElementById('heroCanvas')
+  const ctx=cv.getContext('2d')
+  let W,H,pts=[]
+  function resize(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}
+  resize()
+  window.addEventListener('resize',resize)
+  function Pt(){
+    this.x=Math.random()*W;this.y=Math.random()*H
+    this.vx=(Math.random()-.5)*.35;this.vy=(Math.random()-.5)*.35
+    this.r=Math.random()*1.5+.4;this.a=Math.random()*.4+.1
+  }
+  Pt.prototype.tick=function(){
+    this.x+=this.vx;this.y+=this.vy
+    if(this.x<0||this.x>W)this.vx*=-1
+    if(this.y<0||this.y>H)this.vy*=-1
+  }
+  for(let i=0;i<100;i++)pts.push(new Pt())
+  ;(function loop(){
+    ctx.clearRect(0,0,W,H)
+    pts.forEach(p=>{
+      p.tick()
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2)
+      ctx.fillStyle=`rgba(56,189,248,${p.a})`;ctx.fill()
+    })
+    for(let i=0;i<pts.length;i++){
+      for(let j=i+1;j<pts.length;j++){
+        const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y
+        const d=Math.sqrt(dx*dx+dy*dy)
+        if(d<110){
+          ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y)
+          ctx.strokeStyle=`rgba(56,189,248,${.07*(1-d/110)})`;ctx.lineWidth=.5;ctx.stroke()
+        }
+      }
+    }
+    requestAnimationFrame(loop)
+  })()
+})()
+
+// TYPEWRITER
+;(function(){
+  const words=['PhD Researcher @ FIU','Structural Engineer','Flood Risk Analyst','ML for Infrastructure','Hurricane Resilience']
+  let wi=0,ci=0,del=false
+  const el=document.getElementById('tw')
+  function tick(){
+    const w=words[wi]
+    if(!del){el.textContent=w.slice(0,++ci);if(ci===w.length){del=true;setTimeout(tick,1800);return}}
+    else{el.textContent=w.slice(0,--ci);if(ci===0){del=false;wi=(wi+1)%words.length}}
+    setTimeout(tick,del?50:80)
+  }
+  tick()
+})()
+
+// SCROLL REVEAL + SKILL BARS
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('vis')
+      e.target.querySelectorAll('.sk-fill').forEach(b=>{b.style.width=b.dataset.w+'%'})
+    }
+  })
+},{threshold:.12})
+document.querySelectorAll('.reveal,.tl-item,.pub-card,.sk-group').forEach(el=>io.observe(el))
+</script>
+<a class="profile-home-mobile" href="https://mostafasameer.me/">← Main portfolio</a>
+<style>
+.profile-home-mobile{display:none}
+@media(max-width:560px){
+  .profile-home-mobile{display:inline-flex;position:fixed;right:14px;top:14px;z-index:120;
+    padding:8px 11px;background:rgba(6,11,24,.92);border:1px solid rgba(56,189,248,.28);
+    color:#38bdf8;text-decoration:none;border-radius:3px;font:500 .72rem var(--mono)}
+}
+</style>
+</body>
+</html>
