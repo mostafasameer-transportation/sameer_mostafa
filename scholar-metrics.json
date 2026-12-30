@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03",
-  "status": "Google Scholar metrics · 33 citations · h-index 3 · i10-index 2",
-  "source": "Updated from the Google Scholar profile screenshot supplied by the profile owner on 3 December 2026. Total citations are 33 in both the All and Since 2021 columns. Per-paper citation counts reflect only the counts visible in that screenshot.",
+  "updated": "2026-12-29",
+  "status": "Google Scholar metrics · 37 citations · h-index 3 · i10-index 2",
+  "source": "Manually updated from the Google Scholar profile screenshots supplied by the profile owner on 29 December 2026. Total citations: 37. Per-paper counts are the visible values in the supplied screenshots; entries not showing a citation count are left unreported.",
   "papers": [
     {
       "title": "Data-Driven Decarbonization: Clustering of National CO₂ Emission Profiles and Economic Indicators for Sustainable Energy Transitions",
@@ -15,12 +15,12 @@
     },
     {
       "title": "Mapping the Machine Learning Landscape in Autonomous Vehicles: A Scientometric Review of Research Trends, Applications, Challenges, and Future Directions",
-      "citations": 12,
+      "citations": 15,
       "year": 2025
     },
     {
       "title": "Computational Review of Disaster Resilience Research in Bangladesh",
-      "citations": 11,
+      "citations": 12,
       "year": 2025
     },
     {
@@ -75,12 +75,12 @@
     }
   ],
   "metrics": {
-    "totalCitations": 33,
-    "citationsAll": 33,
-    "citationsSince2021": 33,
+    "totalCitations": 37,
+    "citationsAll": 37,
+    "citationsSince2021": 37,
     "hIndex": 3,
     "i10Index": 2,
-    "verifiedDate": "2026-12-03",
-    "verifiedFrom": "User-provided Google Scholar profile screenshot"
+    "verifiedDate": "2026-12-29",
+    "verifiedFrom": "User-provided Google Scholar profile screenshots"
   }
 }
