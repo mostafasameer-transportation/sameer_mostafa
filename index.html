@@ -2113,8 +2113,33 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   <div class="wrap hero-inner">
     
     <div class="hero-grid">
-      <div class="hero-photo">
-        <img src="/assets/profile-image-01.jpg?v=6" alt="Portrait of Mostafa Sameer">
+      <div class="hero-identity-visual">
+        <div class="research-emblem" role="img" aria-label="Original animated emblem combining Nexus Lab infrastructure networks, FloodGuard Miami flood resilience, and bridge engineering research">
+          <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="emblemMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fffe0"/><stop offset=".48" stop-color="#31bca6"/><stop offset="1" stop-color="#187d8c"/></linearGradient>
+              <linearGradient id="emblemWater" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#68e7ef"/><stop offset="1" stop-color="#168caa"/></linearGradient>
+              <filter id="emblemGlow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <circle class="emblem-orbit emblem-orbit-a" cx="80" cy="80" r="72" fill="none" stroke="#4fe2c4" stroke-width="1.6" stroke-dasharray="4 7"/>
+            <circle class="emblem-orbit emblem-orbit-b" cx="80" cy="80" r="62" fill="none" stroke="#70c8f0" stroke-width="1" stroke-dasharray="2 8"/>
+            <path d="M25 108 Q80 96 135 108 L135 128 Q80 116 25 128Z" fill="#0b5260" stroke="#6de8df" stroke-width="1.5"/>
+            <path d="M29 113 Q43 106 57 113 T85 113 T113 113 T131 113" fill="none" stroke="url(#emblemWater)" stroke-width="4" stroke-linecap="round" class="emblem-wave"/>
+            <path d="M29 122 Q43 115 57 122 T85 122 T113 122 T131 122" fill="none" stroke="#42b9df" stroke-width="2.2" stroke-linecap="round" class="emblem-wave emblem-wave-two"/>
+            <path d="M25 86 H135 M34 82 V68 M126 82 V68 M34 68 L80 25 L126 68" fill="none" stroke="url(#emblemMetal)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#emblemGlow)"/>
+            <path d="M34 68 Q80 16 126 68" fill="none" stroke="#d2fff1" stroke-width="2.4" stroke-dasharray="3 4"/>
+            <path d="M48 86 V70 M64 86 V55 M80 86 V47 M96 86 V55 M112 86 V70" stroke="#b5f8e5" stroke-width="2"/>
+            <g class="emblem-network" fill="#d8fff2" stroke="#1aa88e" stroke-width="1.5">
+              <path d="M48 40 L64 29 L80 38 L96 25 L112 40 M48 40 L64 55 L80 38 L96 55 L112 40" fill="none" stroke="#8ff5d6" stroke-width="1.6"/>
+              <circle cx="48" cy="40" r="4"/><circle cx="64" cy="29" r="4"/><circle cx="80" cy="38" r="4"/><circle cx="96" cy="25" r="4"/><circle cx="112" cy="40" r="4"/>
+            </g>
+            <circle cx="80" cy="80" r="5" fill="#f4fffa" stroke="#1a9d8a" stroke-width="2"/>
+          </svg>
+          <span class="research-emblem-label">NEXUS · FLOOD · BRIDGES</span>
+        </div>
+        <div class="hero-photo">
+          <img src="/assets/profile-image-01.jpg?v=6" alt="Portrait of Mostafa Sameer">
+        </div>
       </div>
       <div>
         <div class="eyebrow">
@@ -5782,6 +5807,25 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 .graduation-gallery-bottom .photo-carousel-stage{height:clamp(250px,48vw,620px)}
 .graduation-gallery-bottom .photo-carousel-stage .photo-slide{object-fit:contain}
 @media(max-width:620px){.graduation-gallery-bottom{padding:24px 0 32px}.graduation-gallery-bottom .photo-carousel-stage{height:clamp(220px,65vw,380px)}}
+</style>
+<style id="original-research-emblem">
+.hero-identity-visual{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+.research-emblem{position:relative;width:118px;height:118px;display:grid;place-items:center;isolation:isolate;animation:emblemFloat 5.5s ease-in-out infinite;filter:drop-shadow(0 9px 16px rgba(0,0,0,.24))}
+.research-emblem::before{content:"";position:absolute;inset:9px;border-radius:50%;background:radial-gradient(circle,rgba(26,156,139,.24),rgba(4,36,37,.12) 68%,transparent 70%);border:1px solid rgba(122,242,213,.34);box-shadow:0 0 22px rgba(52,222,187,.18),inset 0 0 18px rgba(58,206,184,.13);z-index:-1}
+.research-emblem svg{width:100%;height:100%;overflow:visible}
+.emblem-orbit-a{transform-origin:80px 80px;animation:emblemOrbit 18s linear infinite}
+.emblem-orbit-b{transform-origin:80px 80px;animation:emblemOrbitReverse 13s linear infinite}
+.emblem-wave{animation:emblemWaterFlow 3.2s ease-in-out infinite}
+.emblem-wave-two{animation-delay:-1.6s}
+.emblem-network{transform-origin:80px 38px;animation:emblemNetworkPulse 3.6s ease-in-out infinite}
+.research-emblem-label{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:3px 7px;border:1px solid rgba(128,238,211,.36);border-radius:20px;background:rgba(3,29,27,.84);color:#c9ffed;font:600 7px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+@keyframes emblemFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(1deg)}}
+@keyframes emblemOrbit{to{transform:rotate(360deg)}}
+@keyframes emblemOrbitReverse{to{transform:rotate(-360deg)}}
+@keyframes emblemWaterFlow{0%,100%{transform:translateX(-2px);opacity:.7}50%{transform:translateX(2px);opacity:1}}
+@keyframes emblemNetworkPulse{0%,100%{opacity:.72;filter:drop-shadow(0 0 1px #8ff5d6)}50%{opacity:1;filter:drop-shadow(0 0 5px #8ff5d6)}}
+@media(max-width:620px){.hero-identity-visual{gap:10px}.research-emblem{width:96px;height:96px}.research-emblem-label{font-size:6px}.hero-photo{width:150px;height:150px}}
+@media(prefers-reduced-motion:reduce){.research-emblem,.emblem-orbit-a,.emblem-orbit-b,.emblem-wave,.emblem-network{animation:none!important}}
 </style>
 </body>
 </html>
