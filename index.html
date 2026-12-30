@@ -5937,5 +5937,34 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
 #hero .hero-photo img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;object-fit:cover!important;object-position:center 42%!important;border-radius:18px!important;opacity:1!important;visibility:visible!important}
 @media(max-width:760px){#hero .hero-photo{width:min(100%,250px)!important;max-width:250px!important;aspect-ratio:3/4!important}#hero .hero-photo img{object-position:center 38%!important}}
 </style>
+
+<style id="luminous-desktop-cursor">
+@media (hover:hover) and (pointer:fine){
+  html,body,body *{cursor:none!important}
+  #luminous-cursor-core{position:fixed;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#b8ffe9;box-shadow:0 0 8px 3px rgba(119,255,218,.95),0 0 22px 9px rgba(49,225,183,.55);pointer-events:none;z-index:2147483646;transform:translate(-50%,-50%);opacity:0;transition:width .16s ease,height .16s ease,opacity .18s ease,background .16s ease}
+  #luminous-cursor-aura{position:fixed;left:0;top:0;width:34px;height:34px;border:1.5px solid rgba(151,255,225,.85);border-radius:50%;box-shadow:0 0 15px rgba(58,238,192,.38),inset 0 0 10px rgba(58,238,192,.12);pointer-events:none;z-index:2147483645;transform:translate(-50%,-50%);opacity:0;transition:width .2s ease,height .2s ease,border-color .2s ease,background .2s ease,opacity .18s ease}
+  body.cursor-ready #luminous-cursor-core,body.cursor-ready #luminous-cursor-aura{opacity:1}
+  body.cursor-over-action #luminous-cursor-core{width:15px;height:15px;background:#fff;box-shadow:0 0 10px 4px #a4ffe5,0 0 28px 12px rgba(49,225,183,.72)}
+  body.cursor-over-action #luminous-cursor-aura{width:48px;height:48px;border-color:#d5fff3;background:rgba(75,255,205,.08)}
+  .cursor-click-flare{position:fixed;left:0;top:0;width:14px;height:14px;border:2px solid #c9ffef;border-radius:50%;pointer-events:none;z-index:2147483644;transform:translate(-50%,-50%) scale(.3);box-shadow:0 0 12px #5dffce,0 0 28px rgba(66,255,206,.7);animation:cursorFlare .62s ease-out forwards}
+  .cursor-click-flare:before,.cursor-click-flare:after{content:"";position:absolute;inset:-9px;border:1px solid rgba(165,255,229,.8);border-radius:50%}
+  .cursor-click-flare:after{inset:-17px;border-color:rgba(81,239,195,.55)}
+  @keyframes cursorFlare{0%{opacity:1;transform:translate(-50%,-50%) scale(.25)}65%{opacity:.9}100%{opacity:0;transform:translate(-50%,-50%) scale(3.5)}}
+}
+@media (hover:none),(pointer:coarse){#luminous-cursor-core,#luminous-cursor-aura{display:none!important}}
+@media(prefers-reduced-motion:reduce){.cursor-click-flare{animation:none!important;opacity:0!important}#luminous-cursor-core,#luminous-cursor-aura{transition:none!important}}
+</style>
+<script id="luminous-desktop-cursor-script">
+(()=>{if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+const core=document.createElement('div'),aura=document.createElement('div');
+core.id='luminous-cursor-core';aura.id='luminous-cursor-aura';document.body.append(core,aura);
+let x=-100,y=-100,ax=-100,ay=-100,raf=0;
+const move=e=>{x=e.clientX;y=e.clientY;core.style.left=x+'px';core.style.top=y+'px';if(!raf)raf=requestAnimationFrame(function follow(){ax+=(x-ax)*.24;ay+=(y-ay)*.24;aura.style.left=ax+'px';aura.style.top=ay+'px';if(Math.abs(x-ax)+Math.abs(y-ay)>.3)raf=requestAnimationFrame(follow);else raf=0});document.body.classList.add('cursor-ready');const target=e.target.closest('a,button,[role="button"],input,select,textarea,summary,label');document.body.classList.toggle('cursor-over-action',!!target)};
+document.addEventListener('pointermove',move,{passive:true});
+document.addEventListener('pointerdown',e=>{if(e.button!==0)return;const f=document.createElement('span');f.className='cursor-click-flare';f.style.left=e.clientX+'px';f.style.top=e.clientY+'px';document.body.appendChild(f);f.addEventListener('animationend',()=>f.remove(),{once:true});setTimeout(()=>f.remove(),750)},{passive:true});
+document.addEventListener('pointerleave',()=>document.body.classList.remove('cursor-ready','cursor-over-action'));
+document.addEventListener('pointerenter',()=>document.body.classList.add('cursor-ready'));
+})();
+</script>
 </body>
 </html>
