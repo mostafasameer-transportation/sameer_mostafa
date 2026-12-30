@@ -6309,5 +6309,33 @@ html{scroll-behavior:smooth}
 </style><style id="researchercollab-social-icon-style">
 .researchercollab-social-icon svg{width:20px;height:20px;display:block;filter:drop-shadow(0 0 3px rgba(141,230,197,.22));transition:transform .2s ease,filter .2s ease}
 .researchercollab-social-icon:hover svg,.researchercollab-social-icon:focus-visible svg{transform:scale(1.12);filter:drop-shadow(0 0 8px rgba(141,230,197,.7))}
-</style></body>
+</style><style id="mobile-video-credit-separation">
+@media(max-width:760px){
+  .hero-video-credit{
+    position:absolute!important;
+    top:clamp(220px,48vw,300px)!important;
+    bottom:auto!important;
+    right:12px!important;
+    left:auto!important;
+    z-index:8!important;
+    display:inline-flex!important;
+    align-items:center;
+    max-width:calc(100% - 24px);
+    padding:6px 10px!important;
+    border-radius:8px!important;
+    background:rgba(2,13,18,.88)!important;
+    border:1px solid rgba(153,231,207,.48)!important;
+    box-shadow:0 3px 14px rgba(0,0,0,.28),0 0 10px rgba(89,224,181,.12);
+    color:#f2fff9!important;
+    font-size:9px!important;
+    line-height:1.35!important;
+    white-space:nowrap;
+    text-shadow:0 1px 2px rgba(0,0,0,.55);
+  }
+}
+@media(max-width:390px){
+  .hero-video-credit{top:clamp(205px,54vw,245px)!important;right:8px!important;font-size:8px!important}
+}
+</style>
+</body>
 </html>
