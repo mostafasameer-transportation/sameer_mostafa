@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-mostafa.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#050608;
@@ -4984,6 +4984,153 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   @media(max-width:900px){.floodguard-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.floodguard-hero{grid-template-columns:1fr}}
   @media(max-width:600px){.floodguard-detail-grid,.floodguard-research-note{grid-template-columns:1fr}.floodguard-hero{padding:20px}.floodguard-award{padding:18px}}
 
+
+  /* Professional editorial refresh: ivory canvas, ink navy, and restrained teal. */
+  :root{
+    --bg:#F5F6F3;--bg-2:#EEF1EF;--panel:#FFFFFF;--panel-2:#F8FAF8;
+    --ink:#172B3A;--ink-soft:#4C5F6B;--ink-faint:#71818A;
+    --accent:#176B78;--accent-dim:#125763;--accent-soft:rgba(23,107,120,.09);
+    --pulse:#4C8B78;--pulse-soft:rgba(76,139,120,.10);
+    --rule:rgba(23,43,58,.09);--rule-strong:rgba(23,43,58,.15);
+    color-scheme:light;
+  }
+  html{background:#F5F6F3}
+  body{
+    background:#F5F6F3!important;color:#172B3A!important;
+    font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif!important;
+    font-size:16px;line-height:1.72;
+  }
+  body::before,body::after{display:none!important;content:none!important}
+  #ambientResearchField{opacity:.12!important;filter:saturate(.45)}
+  h1,h2,h3,h4,.nav-name,.stat .num{
+    font-family:'DM Serif Display',Georgia,serif!important;
+    font-weight:400;letter-spacing:-.018em;
+  }
+  .mono,.cv-kicker,.floodguard-kicker,.floodguard-award-label,.section-num{
+    font-family:'IBM Plex Mono',monospace!important;
+  }
+  a{color:#176B78}
+  a:hover{color:#0F5360}
+  #navbar{
+    background:rgba(250,251,249,.94)!important;
+    border-bottom:1px solid rgba(23,43,58,.12)!important;
+    box-shadow:0 5px 22px rgba(25,43,52,.045)!important;
+    backdrop-filter:blur(18px) saturate(145%);
+  }
+  .nav-inner{max-width:1320px!important;padding-top:13px!important;padding-bottom:13px!important}
+  .nav-name{color:#172B3A!important;font-size:19px!important}
+  .nav-dot{background:#3E8876!important;box-shadow:0 0 0 3px rgba(62,136,118,.12)!important}
+  .nav-links{gap:clamp(10px,1.25vw,19px)!important}
+  .nav-links a{
+    color:#435663!important;font-family:'Manrope',sans-serif!important;
+    font-size:12.5px!important;font-weight:700!important;letter-spacing:.005em;
+    text-shadow:none!important;border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover,.nav-links a.active{color:#176B78!important;border-bottom-color:#176B78!important}
+  .nav-theme-toggle,.nav-toggle{
+    background:#FFFFFF!important;color:#294653!important;
+    border:1px solid rgba(23,43,58,.15)!important;box-shadow:0 2px 8px rgba(23,43,58,.04)
+  }
+  .hero{padding-top:48px!important;background:transparent!important}
+  .hero::before{display:none!important}
+  .hero-inner{padding-bottom:30px!important}
+  .graduation-cover{
+    border:1px solid rgba(23,43,58,.13)!important;border-radius:16px!important;
+    background:#E8EEEB!important;box-shadow:0 12px 32px rgba(23,43,58,.08)!important;
+  }
+  .photo-carousel-stage{background:#E8EEEB!important}
+  .graduation-cover figcaption{background:#FFFFFF!important;color:#566873!important;font-family:'Manrope',sans-serif!important}
+  .hero h1{font-size:clamp(2.7rem,4.2vw,3.65rem)!important;color:#172B3A!important}
+  .hero .role{color:#506571!important}
+  .hero .bio{color:#344B58!important}
+  .eyebrow{color:#176B78!important;letter-spacing:.045em!important}
+  .hero-photo{border-color:#FFFFFF!important;box-shadow:0 0 0 1px rgba(23,43,58,.13),0 12px 30px rgba(23,43,58,.12)!important}
+  .linkrow a{
+    background:#FFFFFF!important;color:#245565!important;border:1px solid rgba(23,43,58,.13)!important;
+    border-radius:8px!important;box-shadow:0 2px 8px rgba(23,43,58,.025);
+  }
+  .linkrow a:hover{background:#EDF5F3!important;border-color:#6CA69A!important}
+  .stats{
+    background:#FFFFFF!important;border-top:1px solid rgba(23,43,58,.12)!important;
+    border-bottom:1px solid rgba(23,43,58,.12)!important;backdrop-filter:none!important;
+  }
+  .stat{border-color:rgba(23,43,58,.09)!important}
+  .stat .num{color:#176B78!important}
+  .stat .lbl,.stat-marquee-item{color:#596B75!important}
+  section{position:relative}
+  section:not(.hero){border-bottom:1px solid rgba(23,43,58,.065)}
+  .section-head{align-items:center!important;gap:14px!important;margin-bottom:24px!important}
+  .section-head h2{color:#172B3A!important;font-size:clamp(1.65rem,2.5vw,2rem)!important}
+  .section-num{color:#819099!important;font-size:11px!important;letter-spacing:.08em}
+  .section-icon{box-shadow:inset 0 0 0 1px rgba(23,43,58,.045)}
+  .section-intro,.net-intro{color:#526570!important;max-width:76ch}
+  .paper,.analytics-card,.analytics-panel,.metric-panel,.metric-card,.skillblock,.proj-card,
+  .nexus-student-card,.floodguard-detail-card{
+    border:1px solid rgba(23,43,58,.11)!important;border-radius:12px!important;
+    background:#FFFFFF!important;box-shadow:0 5px 18px rgba(23,43,58,.035)!important;
+  }
+  .paper:hover,.analytics-card:hover,.proj-card:hover,.nexus-student-card:hover{
+    box-shadow:0 10px 25px rgba(23,43,58,.07)!important;border-color:rgba(23,107,120,.24)!important
+  }
+  .paper .title,.nexus-student-card h4,.floodguard-detail-card h4{color:#1C3544!important}
+  .paper .authors,.paper .venue,.paper .desc,.nexus-student-focus{color:#596B75!important}
+  .chip{background:#EDF3F1!important;color:#315A60!important;border:1px solid rgba(23,107,120,.1)!important}
+  .timeline .t-item::before,.t-item::before{box-shadow:0 0 0 4px rgba(23,107,120,.09)!important}
+  .cv-card{
+    background:linear-gradient(125deg,#EAF2F0,#F8FAF8 65%,#FFFFFF)!important;
+    border:1px solid rgba(23,107,120,.17)!important;box-shadow:0 12px 32px rgba(23,43,58,.055)!important;
+  }
+  .cv-primary{background:#176B78!important;border-color:#176B78!important;color:#FFFFFF!important}
+  .cv-primary:hover{background:#125763!important}
+  .cv-secondary{background:#FFFFFF!important;color:#254858!important;border-color:rgba(23,43,58,.16)!important}
+  .nexus-profile-hero{
+    border-radius:15px!important;box-shadow:0 12px 28px rgba(23,43,58,.06)!important;
+  }
+  .floodguard-hero{
+    border-radius:15px!important;box-shadow:0 12px 28px rgba(23,43,58,.08)!important;
+  }
+  footer{background:transparent!important;color:#71818A!important}
+  @media(max-width:760px){
+    .nav-inner{padding-top:10px!important;padding-bottom:10px!important}
+    .hero{padding-top:30px!important}
+    .hero h1{font-size:clamp(2.35rem,9vw,2.85rem)!important}
+    .section-head h2{font-size:1.55rem!important}
+    section{padding-top:48px!important;padding-bottom:48px!important}
+  }
+  /* Keep the optional dark mode coherent with the new typography. */
+  html[data-theme="dark"]{
+    color-scheme:dark;
+    --bg:#101820;--bg-2:#14202A;--panel:#182631;--panel-2:#1D2E39;
+    --ink:#EAF0F2;--ink-soft:#B5C2C8;--ink-faint:#8799A2;
+    --accent:#75B9C1;--accent-dim:#4D9AA5;--accent-soft:rgba(117,185,193,.12);
+    --pulse:#8CC5A6;--pulse-soft:rgba(140,197,166,.11);
+    --rule:rgba(225,238,240,.09);--rule-strong:rgba(225,238,240,.15);
+    background:#101820;
+  }
+  html[data-theme="dark"] body{background:#101820!important;color:#EAF0F2!important}
+  html[data-theme="dark"] body::before,html[data-theme="dark"] body::after{display:none!important;content:none!important}
+  html[data-theme="dark"] #navbar{background:rgba(16,24,32,.94)!important;border-bottom-color:rgba(225,238,240,.11)!important}
+  html[data-theme="dark"] .nav-name,html[data-theme="dark"] .section-head h2,html[data-theme="dark"] .hero h1{color:#EAF0F2!important}
+  html[data-theme="dark"] .nav-links a{color:#C2D0D5!important}
+  html[data-theme="dark"] .nav-links a:hover,html[data-theme="dark"] .nav-links a.active{color:#8CC5CE!important;border-bottom-color:#75B9C1!important}
+  html[data-theme="dark"] .hero .bio{color:#D5E0E3!important}
+  html[data-theme="dark"] .hero .role,html[data-theme="dark"] .section-intro{color:#AFC0C7!important}
+  html[data-theme="dark"] .stats,html[data-theme="dark"] .paper,html[data-theme="dark"] .analytics-card,
+  html[data-theme="dark"] .analytics-panel,html[data-theme="dark"] .metric-panel,html[data-theme="dark"] .metric-card,
+  html[data-theme="dark"] .skillblock,html[data-theme="dark"] .proj-card,html[data-theme="dark"] .nexus-student-card,
+  html[data-theme="dark"] .floodguard-detail-card{background:#182631!important;border-color:rgba(225,238,240,.11)!important;color:#EAF0F2!important}
+  html[data-theme="dark"] .paper .title,html[data-theme="dark"] .nexus-student-card h4,html[data-theme="dark"] .floodguard-detail-card h4{color:#EAF0F2!important}
+  html[data-theme="dark"] .paper .authors,html[data-theme="dark"] .paper .venue,html[data-theme="dark"] .paper .desc{color:#B5C2C8!important}
+  html[data-theme="dark"] .linkrow a,html[data-theme="dark"] .cv-secondary{background:#1B2B36!important;color:#C9E2E5!important;border-color:rgba(225,238,240,.14)!important}
+  html[data-theme="dark"] .cv-card{background:linear-gradient(125deg,#1B3038,#182631 65%,#1C2932)!important;border-color:rgba(117,185,193,.2)!important}
+  html[data-theme="dark"] .cv-primary{background:#75B9C1!important;color:#10212A!important;border-color:#75B9C1!important}
+  html[data-theme="dark"] .stat .num{color:#8CC5CE!important}
+  html[data-theme="dark"] .stat .lbl,html[data-theme="dark"] .stat-marquee-item{color:#B5C2C8!important}
+  html[data-theme="dark"] .graduation-cover,html[data-theme="dark"] .photo-carousel-stage{background:#1A2933!important;border-color:rgba(225,238,240,.14)!important}
+  html[data-theme="dark"] .graduation-cover figcaption{background:#182631!important;color:#B5C2C8!important}
+  html[data-theme="dark"] .section-num{color:#91A2AA!important}
+  @media(prefers-reduced-motion:reduce){#ambientResearchField{display:none!important}}
+
 </style>
 
 <script id="profile-theme-toggle-script">
@@ -4993,7 +5140,7 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   if(!button)return;
   var saved=null;
   try{saved=localStorage.getItem('mostafa-profile-theme')}catch(e){}
-  var initial=saved==='light'?'light':'dark';
+  var initial=saved==='dark'?'dark':'light';
   function applyTheme(theme,save){
     root.setAttribute('data-theme',theme);
     var light=theme==='light';
