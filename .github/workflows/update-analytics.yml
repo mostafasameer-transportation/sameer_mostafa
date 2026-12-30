@@ -124,7 +124,8 @@ jobs:
               all_time_pageviews: allTimePageviews,
               last_30_days_visits: daily,
               countries,
-              cities,
+              // City events are used only to exclude custom events from country totals.
+              // City and regional details are intentionally not published.
               updated_at: new Date().toISOString()
             };
             fs.writeFileSync('analytics.json', JSON.stringify(output, null, 2) + '\n');
