@@ -2294,7 +2294,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
           </div>
           <div class="badge">animated</div>
         </div>
-        <svg id="collabSvg" viewBox="0 0 760 460" xmlns="http://www.w3.org/2000/svg" aria-label="Diagram of Mostafa Sameer's research collaboration network">
+        <div class="collab-visual-layout"><div class="collab-visual-main"><svg id="collabSvg" viewBox="0 0 1000 620" xmlns="http://www.w3.org/2000/svg" aria-label="Portrait-centered spider web collaboration network">
           <defs>
             <radialGradient id="centerGlow" cx="50%" cy="50%" r="65%">
               <stop offset="0%" stop-color="#7CB7FF" stop-opacity="0.95"/>
@@ -2313,7 +2313,16 @@ section img,figure img,.photo-mosaic img,.paper figure img{
           <g id="networkRipples" aria-hidden="true"></g>
           <g id="networkPulses" aria-hidden="true"></g>
           <g id="nodes"></g>
-        </svg>
+        </svg></div>
+        <aside class="collab-reading-card">
+          <div class="collab-reading-kicker">HOW TO READ THE WEB</div>
+          <h4>People connected through research</h4>
+          <p>The central portrait represents Mostafa Sameer. Each surrounding portrait represents a collaborator. Select a person to highlight the connection and explore documented paper links.</p>
+          <div class="collab-reading-legend"><span class="collab-legend-avatar main"></span><span>My profile</span></div>
+          <div class="collab-reading-legend"><span class="collab-legend-avatar"></span><span>Collaborator profile placeholder</span></div>
+          <div class="collab-reading-note">Where a verified public photograph was not available, a neutral faceless avatar is used rather than an assumed identity.</div>
+          <div class="collab-network-count"><strong>16</strong><span>listed collaborators</span></div>
+        </aside></div>
         <div class="collab-mobile-key" id="collabMobileKey" aria-label="Collaborators"></div>
         <div class="collab-detail" id="collabDetail">
           <div class="collab-kicker">Explore a research collaborator</div>
@@ -3323,7 +3332,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
 
 /* ---------- collaboration network svg ---------- */
 (function(){
-  var center = { name:'Mostafa Sameer', x:380, y:230 };
+  var center = { name:'Mostafa Sameer', x:500, y:310 };
   var collaborators = [
     { name:'Mahbub Hassan', tag:'ML in AV · GCC mobility', angle:-90, note:'Scientometric review work in autonomous vehicles and mobility systems.', options:['Machine learning in autonomous vehicles','Sustainable and autonomous mobility','GCC transport systems'] },
     { name:'Omar Nofal', tag:'Flood & hurricane risk', angle:-67.5, note:'Flood impacts, hurricane risk, and building resilience studies.', options:['Coastal flood risk and resilience','Hurricane impacts on buildings','Digital twins for risk assessment'] },
@@ -3342,7 +3351,7 @@ section img,figure img,.photo-mosaic img,.paper figure img{
     { name:'M. E. Kabir', tag:'Autonomous vehicles · ML', angle:225, note:'Listed co-author on the IEEE Access scientometric review.', options:['Machine learning in autonomous vehicles','Scientometric research mapping'], papers:[{title:'Mapping the Machine Learning Landscape in Autonomous Vehicles: A Scientometric Review of Research Trends, Applications, Challenges, and Future Directions',venue:'IEEE Access · 2025',url:'https://doi.org/10.1109/ACCESS.2025.3620637'}] },
     { name:'T. Haque', tag:'Disaster resilience', angle:247.5, note:'Listed co-author on the Bangladesh disaster resilience review.', options:['Disaster resilience research in Bangladesh','Research synthesis and topic modeling'], papers:[{title:'Computational Review of Disaster Resilience Research in Bangladesh',venue:'Progress in Disaster Science · 2025',url:'https://doi.org/10.1016/j.pdisas.2025.100486'}] }
   ];
-  var R=178, edgesG=document.getElementById('edges'), nodesG=document.getElementById('nodes');
+  var R=232, edgesG=document.getElementById('edges'), nodesG=document.getElementById('nodes');
   var pulsesG=document.getElementById('networkPulses'), ripplesG=document.getElementById('networkRipples');
   var detail=document.getElementById('collabDetail'), mobileKey=document.getElementById('collabMobileKey');
   var select=document.getElementById('collabSelect'), selectedName=document.getElementById('collabSelectedName');
@@ -3351,6 +3360,13 @@ section img,figure img,.photo-mosaic img,.paper figure img{
   var ns='http://www.w3.org/2000/svg', selected=-1;
   if(!edgesG||!nodesG||!detail)return;
   function el(tag,attrs){var e=document.createElementNS(ns,tag);Object.keys(attrs).forEach(function(k){e.setAttribute(k,attrs[k]);});return e;}
+  var defs=document.getElementById('collabSvg').querySelector('defs');
+  if(defs){var clip=el('clipPath',{id:'mostafaAvatarClip'});clip.appendChild(el('circle',{cx:center.x,cy:center.y,r:42}));defs.appendChild(clip);}
+  var hub=el('g',{class:'net-hub','aria-label':'Mostafa Sameer'});
+  hub.appendChild(el('circle',{cx:center.x,cy:center.y,r:54,class:'net-hub-halo'}));
+  hub.appendChild(el('circle',{cx:center.x,cy:center.y,r:46,class:'net-hub-ring'}));
+  hub.appendChild(el('image',{href:'/assets/profile-image-01.jpg?v=6',x:center.x-42,y:center.y-42,width:84,height:84,'clip-path':'url(#mostafaAvatarClip)','preserveAspectRatio':'xMidYMid slice'}));
+  var hubLabel=el('text',{x:center.x,y:center.y+72,class:'net-hub-label','text-anchor':'middle'});hubLabel.textContent='MOSTAFA SAMEER';hub.appendChild(hubLabel);nodesG.appendChild(hub);
   function setSelection(idx){
     selected=idx;
     var c=collaborators[idx];
@@ -5702,6 +5718,37 @@ img[loading="lazy"]:hover{filter:brightness(1.07) saturate(1.08)}
   .network-single .collab-detail{margin-top:16px}
   @media(max-width:560px){.network-single .collab-mobile-key{grid-template-columns:1fr 1fr;gap:7px}.network-single .collab-person{grid-template-columns:34px minmax(0,1fr);padding:8px;gap:8px}.network-single .collab-person::before{width:32px;height:32px}.network-single .collab-person strong{font-size:12px}.network-single .collab-person span{font-size:10px}}
   @media(prefers-reduced-motion:reduce){.network-single .collab-person{transition:none}}
+</style>
+
+<style id="collaboration-spiderweb-editorial-layout">
+  .collab-visual-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:16px;align-items:stretch;margin:12px 0 4px}
+  .collab-visual-main{min-width:0;border:1px solid rgba(120,222,195,.2);border-radius:18px;background:radial-gradient(ellipse at 50% 48%,rgba(38,131,110,.18),transparent 62%),linear-gradient(145deg,#062a25,#082f29);overflow:hidden}
+  .collab-visual-main #collabSvg{width:100%;height:auto;display:block;min-height:380px}
+  .net-edge{stroke:#7be3c7;stroke-opacity:.26;stroke-width:1.5;stroke-dasharray:4 8}
+  .net-edge.flow{animation:netDash 5s linear infinite}
+  .net-edge.is-selected{stroke:#aaffdf!important;stroke-opacity:1!important;stroke-width:3!important;filter:drop-shadow(0 0 5px rgba(112,255,215,.8))}
+  .net-node{cursor:pointer}
+  .net-node circle:first-child{fill:#0d4c40;stroke:#8debd0;stroke-width:2.2;filter:drop-shadow(0 0 8px rgba(101,232,194,.35))}
+  .net-node .net-avatar-head{fill:#d1f4e9;stroke:none;pointer-events:none}
+  .net-node .net-avatar-body{fill:#68c6ab;stroke:#b9f5e3;stroke-width:1;pointer-events:none}
+  .net-node:hover circle:first-child,.net-node:focus circle:first-child,.net-node.is-selected circle:first-child{stroke:#e4fff6;stroke-width:3.6;fill:#176d5a;filter:drop-shadow(0 0 13px rgba(127,255,220,.8))}
+  .net-hub-halo{fill:rgba(94,238,197,.09);stroke:#74e3c5;stroke-opacity:.55;stroke-width:2;animation:netCenterPulse 3s ease-in-out infinite}
+  .net-hub-ring{fill:#0c4b3e;stroke:#e0fff4;stroke-width:3}
+  .net-hub-label{fill:#e9fff6;font:700 14px 'Times New Roman',serif;letter-spacing:1px}
+  .collab-reading-card{padding:22px 18px;border:1px solid rgba(105,204,178,.22);border-radius:18px;background:linear-gradient(155deg,#0b3b32,#08271f);color:#eafff7;display:flex;flex-direction:column;gap:14px}
+  .collab-reading-kicker{font:700 11px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#73dfc0}
+  .collab-reading-card h4{font-size:22px;line-height:1.15;margin:0;color:#f1fff9}
+  .collab-reading-card p{font-size:14px;line-height:1.65;color:#b9d8ce;margin:0}
+  .collab-reading-legend{display:flex;align-items:center;gap:10px;color:#d5eee5;font-size:13px}
+  .collab-legend-avatar{width:25px;height:25px;flex:0 0 25px;border-radius:50%;border:1px solid #9cebd5;background:radial-gradient(circle at 50% 32%,#d1f4e9 0 17%,transparent 18%),radial-gradient(ellipse at 50% 95%,#68c6ab 0 34%,transparent 35%),#0c4b3e}
+  .collab-legend-avatar.main{background-image:url('/assets/profile-image-01.jpg?v=6');background-size:cover;background-position:center;border:2px solid #d8fff0}
+  .collab-reading-note{padding:12px;border:1px solid rgba(111,220,190,.2);border-radius:12px;background:rgba(15,91,73,.3);font-size:12px;line-height:1.55;color:#add7c8}
+  .collab-network-count{margin-top:auto;padding-top:14px;border-top:1px solid rgba(145,225,201,.16);display:flex;align-items:baseline;gap:9px}
+  .collab-network-count strong{font:700 36px 'Times New Roman',serif;color:#eafff7}.collab-network-count span{font-size:13px;color:#a9d3c4}
+  .network-single .collab-mobile-key{margin-top:16px}
+  @media(max-width:900px){.collab-visual-layout{grid-template-columns:1fr}.collab-reading-card{display:grid;grid-template-columns:1fr 1fr;gap:10px}.collab-reading-card h4,.collab-reading-card p,.collab-reading-note,.collab-network-count{grid-column:1/-1}.collab-reading-card h4{font-size:20px}}
+  @media(max-width:600px){.collab-visual-main #collabSvg{min-height:270px}.collab-reading-card{display:flex;padding:16px}.collab-reading-card h4{font-size:19px}.net-hub-label{font-size:13px}}
+  @media(prefers-reduced-motion:reduce){.net-hub-halo,.net-edge.flow{animation:none!important}}
 </style>
 
 </body>
