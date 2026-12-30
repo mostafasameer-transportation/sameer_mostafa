@@ -5167,10 +5167,10 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
 
 
 <style id="deep-navy-video-hero">
-/* Deep navy, full-bleed moving infrastructure backdrop */
+/* Lighter, more natural moving infrastructure backdrop */
 .hero{
   isolation:isolate;
-  background:#061b43!important;
+  background:#14253a!important;
   min-height:640px;
   padding-top:64px;
 }
@@ -5179,23 +5179,21 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   inset:0;
   z-index:0;
   overflow:hidden;
-  background:
-    linear-gradient(120deg,rgba(3,22,62,.96),rgba(4,25,66,.86) 48%,rgba(3,13,34,.72)),
-    url('wayne-state-cover.jpg') center/cover no-repeat;
+  background:#152235 url('wayne-state-cover.jpg') center/cover no-repeat;
   pointer-events:none;
 }
 .hero-video-backdrop video{
   position:absolute;
   top:50%;
   left:50%;
-  width: max(100vw, 177.78vh);
-  height: max(100%, 56.25vw);
+  width:max(100vw,177.78vh);
+  height:max(100%,56.25vw);
   min-width:100%;
   min-height:100%;
   transform:translate(-50%,-50%);
   border:0;
-  opacity:.78;
-  filter:saturate(.82) contrast(1.08) brightness(.78);
+  opacity:1;
+  filter:brightness(1.08) contrast(1.04) saturate(1.08);
 }
 .hero::before{
   content:'';
@@ -5203,8 +5201,8 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   inset:0;
   z-index:1;
   background-image:
-    linear-gradient(rgba(144,190,255,.045) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(144,190,255,.045) 1px,transparent 1px);
+    linear-gradient(rgba(220,235,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(220,235,255,.035) 1px,transparent 1px);
   background-size:38px 38px;
   mask-image:linear-gradient(to bottom,black 0%,black 68%,transparent 100%);
   pointer-events:none;
@@ -5216,54 +5214,64 @@ body .rec-quote{font-size:15px!important;line-height:1.65!important}
   z-index:1;
   pointer-events:none;
   background:
-    linear-gradient(90deg,rgba(3,22,62,.91) 0%,rgba(4,26,68,.78) 47%,rgba(3,13,34,.66) 100%),
-    linear-gradient(180deg,rgba(2,14,39,.24) 0%,rgba(3,12,29,.22) 58%,#070b13 100%);
+    linear-gradient(90deg,rgba(5,17,34,.56) 0%,rgba(5,17,34,.30) 48%,rgba(5,17,34,.13) 100%),
+    linear-gradient(180deg,rgba(5,17,34,.08) 0%,rgba(5,17,34,.08) 62%,rgba(7,11,19,.82) 100%);
 }
-#netCanvas{z-index:1!important;opacity:.32}
+#netCanvas{z-index:1!important;opacity:.22}
 .hero-inner{z-index:2!important}
-.hero h1{color:#fff!important;text-shadow:0 3px 26px rgba(0,0,0,.28)}
-.hero .eyebrow{color:#9bdcff!important}
-.hero .role{color:#d4e2f4!important}
-.hero .bio{color:#f0f5fc!important;text-shadow:0 1px 12px rgba(0,0,0,.18)}
-.hero .linkrow a{color:#dcecff!important;background:rgba(4,23,58,.46)!important;border-color:rgba(188,218,255,.24)!important}
-.hero .linkrow a:hover{background:rgba(36,91,157,.45)!important;border-color:#9bdcff!important}
+.hero h1{color:#fff!important;text-shadow:0 2px 20px rgba(0,0,0,.38)}
+.hero .eyebrow{color:#b9e7ff!important}
+.hero .role{color:#edf4fb!important;text-shadow:0 1px 8px rgba(0,0,0,.28)}
+.hero .bio{color:#fff!important;text-shadow:0 1px 9px rgba(0,0,0,.35)}
+.hero .linkrow a{color:#fff!important;background:rgba(7,20,38,.42)!important;border-color:rgba(230,241,255,.34)!important}
+.hero .linkrow a:hover{background:rgba(7,20,38,.68)!important;border-color:#d8efff!important}
 .hero .graduation-cover{
-  background:rgba(5,22,54,.45)!important;
-  border-color:rgba(190,219,255,.25)!important;
-  box-shadow:0 22px 65px rgba(0,0,0,.28)!important;
-  backdrop-filter:blur(5px);
+  background:rgba(8,20,36,.24)!important;
+  border-color:rgba(230,241,255,.28)!important;
+  box-shadow:0 22px 65px rgba(0,0,0,.22)!important;
+  backdrop-filter:blur(2px);
 }
-.hero .photo-carousel-stage{background:rgba(4,18,45,.22)!important}
-.hero .graduation-cover figcaption{background:rgba(3,15,39,.82)!important;color:#d4e2f4!important}
-.hero .stats{background:rgba(3,18,47,.68)!important;border-color:rgba(194,220,255,.18)!important}
-.hero .stat{border-color:rgba(194,220,255,.16)!important}
-.hero .stat .lbl{color:#c7d7eb!important}
+.hero .photo-carousel-stage{background:rgba(8,20,36,.12)!important}
+.hero .graduation-cover figcaption{background:rgba(8,20,36,.72)!important;color:#edf4fb!important}
+.hero .stats{background:rgba(8,20,36,.58)!important;border-color:rgba(230,241,255,.22)!important}
+.hero .stat{border-color:rgba(230,241,255,.18)!important}
+.hero .stat .lbl{color:#e1eaf4!important}
 @media(max-width:760px){
   .hero{min-height:0;padding-top:38px!important}
-  .hero-video-backdrop video{opacity:.58}
+  .hero-video-backdrop video{opacity:.92}
   .hero::after{
     background:
-      linear-gradient(90deg,rgba(3,22,62,.88),rgba(4,26,68,.78)),
-      linear-gradient(180deg,rgba(2,14,39,.18),#070b13 100%);
+      linear-gradient(90deg,rgba(5,17,34,.52),rgba(5,17,34,.26)),
+      linear-gradient(180deg,rgba(5,17,34,.08),rgba(7,11,19,.78));
   }
 }
 @media(prefers-reduced-motion:reduce){
   .hero-video-backdrop video{display:none!important}
-  .hero-video-backdrop{background:#061b43!important}
+  .hero-video-backdrop{background:#14253a!important}
 }
-
 .hero-video-credit{
   position:absolute;right:18px;bottom:14px;z-index:4;
-  color:rgba(231,241,255,.72)!important;
+  color:rgba(255,255,255,.88)!important;
   font:500 11px/1.4 'Atkinson Hyperlegible',Arial,sans-serif;
   letter-spacing:.025em;text-decoration:none!important;
   padding:5px 8px;border-radius:6px;
-  background:rgba(3,13,34,.38);
-  border:1px solid rgba(210,229,255,.13);
+  background:rgba(5,17,34,.42);
+  border:1px solid rgba(255,255,255,.24);
 }
-.hero-video-credit:hover{color:#fff!important;background:rgba(3,13,34,.72)}
+.hero-video-credit:hover{color:#fff!important;background:rgba(5,17,34,.72)}
 @media(max-width:760px){.hero-video-credit{right:10px;bottom:9px;font-size:10px}}
 </style>
 
+
+<script id="hero-video-playback-speed">
+(function(){
+  var video=document.querySelector('.hero-video-backdrop video');
+  if(!video)return;
+  function setSpeed(){try{video.playbackRate=1.6;video.defaultPlaybackRate=1.6;}catch(e){}}
+  setSpeed();
+  video.addEventListener('loadedmetadata',setSpeed,{once:true});
+  video.addEventListener('play',setSpeed);
+})();
+</script>
 </body>
 </html>
