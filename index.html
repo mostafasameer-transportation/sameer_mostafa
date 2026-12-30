@@ -5499,5 +5499,90 @@ a{ text-underline-offset:3px; }
 }
 </style>
 
+
+<style id="deep-background-black-text-contrast">
+/* Deeper overall canvas and stronger text contrast in light mode. */
+:root{
+  --bg:#020304;--bg-2:#05070A;--panel:#090D12;--panel-2:#0D131A;
+}
+body{
+  background:
+    radial-gradient(circle at 15% 10%,rgba(70,105,145,.055),transparent 28%),
+    radial-gradient(circle at 85% 20%,rgba(50,115,105,.045),transparent 24%),
+    linear-gradient(180deg,#020304 0%,#05070A 55%,#020304 100%)!important;
+}
+html[data-theme="dark"]{
+  --bg:#05080C;--bg-2:#080D12;--panel:#0D141B;--panel-2:#111B24;
+  --ink:#F4F6F8;--ink-soft:#C2CBD3;--ink-faint:#98A5B1;
+  --accent:#8ABEFF;--accent-dim:#6BA7F4;--accent-soft:rgba(138,190,255,.13);
+  --pulse:#72E8D5;--pulse-soft:rgba(114,232,213,.12);
+  --rule:rgba(255,255,255,.09);--rule-strong:rgba(255,255,255,.17);
+  background:#05080C!important;
+}
+html[data-theme="dark"] body{background:#05080C!important;color:#F4F6F8!important}
+html[data-theme="dark"] #navbar{background:rgba(3,6,9,.96)!important}
+html[data-theme="dark"] .stats,
+html[data-theme="dark"] .paper,
+html[data-theme="dark"] .analytics-card,
+html[data-theme="dark"] .analytics-panel,
+html[data-theme="dark"] .metric-panel,
+html[data-theme="dark"] .metric-card,
+html[data-theme="dark"] .skillblock,
+html[data-theme="dark"] .proj-card,
+html[data-theme="dark"] .nexus-student-card,
+html[data-theme="dark"] .floodguard-detail-card,
+html[data-theme="dark"] .net-panel{
+  background:#0D141B!important;border-color:rgba(255,255,255,.12)!important;color:#F4F6F8!important;
+}
+/* Light mode remains light, but uses near-black typography and darker neutral surfaces. */
+html[data-theme="light"]{
+  --bg:#D6DAD8;--bg-2:#CDD2CF;--panel:#E3E6E4;--panel-2:#DDE1DE;
+  --ink:#050505;--ink-soft:#171A19;--ink-faint:#303634;
+  --accent:#075B68;--accent-dim:#064B56;--accent-soft:rgba(7,91,104,.12);
+  --pulse:#17624E;--pulse-soft:rgba(23,98,78,.12);
+  --rule:rgba(0,0,0,.16);--rule-strong:rgba(0,0,0,.24);
+  background:#D6DAD8!important;
+}
+html[data-theme="light"] body{
+  background:linear-gradient(180deg,#D9DDDB 0%,#CDD2CF 52%,#D9DDDB 100%)!important;
+  color:#050505!important;
+}
+html[data-theme="light"] body::before{opacity:.10!important}
+html[data-theme="light"] body::after{opacity:.12!important}
+html[data-theme="light"] :is(p,li,span,label,small,strong,b,dd,dt,.what,.desc,.detail,.bio,.section-intro,.net-intro,.cv-copy,.cv-copy p,.paper .authors,.paper .venue,.paper .desc,.proj-card p,.metric-panel p,.analytics-card p,.nexus-student-focus,.floodguard-detail-card p,.floodguard-footnote,.stat .lbl,.stat-marquee-item,.timeline .what,.t-item .what,footer){
+  color:#050505!important;
+}
+html[data-theme="light"] :is(h1,h2,h3,h4,h5,h6,.nav-name,.paper .title,.paper h3,.proj-card h3,.metric-panel h3,.analytics-panel h3,.nexus-student-card h4,.floodguard-detail-card h4){
+  color:#000000!important;
+}
+html[data-theme="light"] a,
+html[data-theme="light"] .nav-links a,
+html[data-theme="light"] .linkrow a{color:#050505!important}
+html[data-theme="light"] .section-num,
+html[data-theme="light"] .timeline .when,
+html[data-theme="light"] .t-item .when{color:#064B56!important}
+html[data-theme="light"] .paper,
+html[data-theme="light"] .analytics-card,
+html[data-theme="light"] .analytics-panel,
+html[data-theme="light"] .metric-panel,
+html[data-theme="light"] .metric-card,
+html[data-theme="light"] .skillblock,
+html[data-theme="light"] .proj-card,
+html[data-theme="light"] .nexus-student-card,
+html[data-theme="light"] .floodguard-detail-card,
+html[data-theme="light"] .net-panel{
+  background:#E3E6E4!important;background-image:none!important;
+  border-color:rgba(0,0,0,.19)!important;
+  box-shadow:0 7px 22px rgba(0,0,0,.075)!important;
+}
+html[data-theme="light"] .chip{background:#C9D1CD!important;color:#050505!important;border-color:rgba(0,0,0,.16)!important}
+html[data-theme="light"] .cv-card{background:linear-gradient(125deg,#C9D2CD,#E0E4E1 68%,#E7EAE8)!important;border-color:rgba(0,0,0,.2)!important}
+html[data-theme="light"] .cv-primary{background:#075B68!important;color:#fff!important}
+html[data-theme="light"] .cv-secondary{background:#E3E6E4!important;color:#050505!important;border-color:rgba(0,0,0,.24)!important}
+html[data-theme="light"] #navbar{background:rgba(214,218,216,.97)!important;border-bottom-color:rgba(0,0,0,.18)!important}
+html[data-theme="light"] .hero :is(h1,.role,.bio,.eyebrow,.linkrow a,.stat .lbl){color:#fff!important}
+html[data-theme="light"] .hero .graduation-cover figcaption{color:#fff!important}
+</style>
+
 </body>
 </html>
