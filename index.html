@@ -2949,20 +2949,57 @@ section img,figure img,.photo-mosaic img,.paper figure img{
       <span class="section-icon section-icon-skills" style="--section-icon-color:#D7A6FF" data-tooltip="Technical and research skills" title="Technical and research skills" tabindex="0"><svg viewBox="0 0 24 24" focusable="false"><path d="m14 6 4-4 4 4-4 4M13 7l4 4-9 9a2.8 2.8 0 0 1-4-4zM4 4l5 5"/></svg></span>
       <span class="section-num">06</span><h2>Skills</h2>
     </div>
-    <div class="research-skill-map" role="img" aria-label="Research skills network connecting modeling and simulation, geospatial design, and analysis and programming">
-  <svg viewBox="0 0 1000 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-    <defs><linearGradient id="skillLineGlow" x1="0" x2="1"><stop offset="0" stop-color="#4cc8a2" stop-opacity=".2"/><stop offset=".5" stop-color="#a0ffe0" stop-opacity=".95"/><stop offset="1" stop-color="#4cc8a2" stop-opacity=".2"/></linearGradient><filter id="skillNodeGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-    <g fill="none" stroke="url(#skillLineGlow)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 8">
-      <path d="M500 90 L250 40 L110 40 M500 90 L375 145 L110 145 M500 90 L750 40 L890 40 M500 90 L625 145 L890 145 M500 90 L500 18"/>
-      <path d="M250 40 L205 18 M250 40 L205 62 M750 40 L795 18 M750 40 L795 62 M375 145 L330 123 M375 145 L330 167 M625 145 L670 123 M625 145 L670 167"/>
+    <div class="research-skill-map" role="img" aria-label="Animated high-resolution research network showing how simulation, geospatial engineering, data analytics, and programming connect to infrastructure research">
+  <div class="skill-map-topline"><span>RESEARCH CAPABILITY NETWORK</span><span class="skill-map-live"><i></i> SYSTEMS CONNECTED</span></div>
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <defs>
+      <linearGradient id="skillFlowLine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39a987" stop-opacity=".12"/><stop offset=".48" stop-color="#a6ffe0" stop-opacity=".95"/><stop offset="1" stop-color="#3aa989" stop-opacity=".18"/></linearGradient>
+      <radialGradient id="skillHubFill"><stop offset="0" stop-color="#c9ffef" stop-opacity=".35"/><stop offset=".55" stop-color="#1f9d78" stop-opacity=".2"/><stop offset="1" stop-color="#0b3b30" stop-opacity=".05"/></radialGradient>
+      <filter id="skillGlowWide" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="skillGlowSoft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <pattern id="skillGridFine" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ce9c9" stroke-opacity=".06" stroke-width="1"/></pattern>
+    </defs>
+    <rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#skillGridFine)" opacity=".7"/>
+    <g class="skill-network-lines" fill="none" stroke="url(#skillFlowLine)" stroke-width="2" stroke-linecap="round">
+      <path id="skillPathSim" d="M600 145 C510 115 430 82 300 66 S170 58 92 58"/>
+      <path id="skillPathGeo" d="M600 145 C510 160 435 205 330 222 S190 242 92 242"/>
+      <path id="skillPathAnalytics" d="M600 145 C700 112 785 78 900 65 S1040 58 1108 58"/>
+      <path id="skillPathCode" d="M600 145 C700 165 775 206 880 222 S1030 242 1108 242"/>
+      <path id="skillPathResilience" d="M600 145 C600 180 600 208 600 260"/>
+      <path d="M300 66 L230 28 M300 66 L230 104 M330 222 L250 184 M330 222 L250 270 M900 65 L970 28 M900 65 L970 104 M880 222 L960 184 M880 222 L960 270" stroke-dasharray="3 9" opacity=".5"/>
+      <path d="M92 58H300 M92 242H330 M900 65H1108 M880 222H1108" stroke-dasharray="2 10" opacity=".28"/>
     </g>
-    <g fill="#9fffe0" filter="url(#skillNodeGlow)"><circle cx="500" cy="90" r="7"/><circle cx="250" cy="40" r="5"/><circle cx="375" cy="145" r="5"/><circle cx="750" cy="40" r="5"/><circle cx="625" cy="145" r="5"/><circle cx="500" cy="18" r="4"/><circle cx="110" cy="40" r="3.5"/><circle cx="110" cy="145" r="3.5"/><circle cx="890" cy="40" r="3.5"/><circle cx="890" cy="145" r="3.5"/></g>
-    <g fill="#d7fff1" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle"><text x="500" y="75">RESEARCH SKILLS</text><text x="250" y="23">SIMULATION</text><text x="375" y="174">GEOSPATIAL</text><text x="750" y="23">ANALYTICS</text><text x="625" y="174">PROGRAMMING</text></g>
-    <circle class="skill-map-pulse" cx="500" cy="90" r="12" fill="none" stroke="#b4ffe7" stroke-width="1.5"/>
+    <g fill="none" stroke="#80f5cf" stroke-width="1.5" opacity=".42">
+      <circle cx="600" cy="145" r="50" class="skill-orbit skill-orbit-a"/><circle cx="600" cy="145" r="69" class="skill-orbit skill-orbit-b" stroke-dasharray="3 10"/>
+      <circle cx="300" cy="66" r="28"/><circle cx="330" cy="222" r="28"/><circle cx="900" cy="65" r="28"/><circle cx="880" cy="222" r="28"/>
+    </g>
+    <g fill="url(#skillHubFill)" stroke="#9affdf" stroke-width="1.6" filter="url(#skillGlowSoft)"><circle cx="600" cy="145" r="40"/><circle cx="300" cy="66" r="19"/><circle cx="330" cy="222" r="19"/><circle cx="900" cy="65" r="19"/><circle cx="880" cy="222" r="19"/></g>
+    <g fill="#b8ffe8" filter="url(#skillGlowWide)">
+      <circle cx="92" cy="58" r="4"/><circle cx="92" cy="242" r="4"/><circle cx="1108" cy="58" r="4"/><circle cx="1108" cy="242" r="4"/><circle cx="600" cy="260" r="4"/>
+      <circle cx="300" cy="66" r="5"/><circle cx="330" cy="222" r="5"/><circle cx="900" cy="65" r="5"/><circle cx="880" cy="222" r="5"/><circle cx="600" cy="145" r="8"/>
+    </g>
+    <g fill="#dffff3" font-family="Arial,sans-serif" text-anchor="middle">
+      <text x="300" y="20" font-size="15" font-weight="700" letter-spacing="2">MODELING &amp; SIMULATION</text>
+      <text x="330" y="270" font-size="15" font-weight="700" letter-spacing="2">GEOSPATIAL ENGINEERING</text>
+      <text x="900" y="20" font-size="15" font-weight="700" letter-spacing="2">DATA ANALYTICS</text>
+      <text x="880" y="270" font-size="15" font-weight="700" letter-spacing="2">COMPUTATION &amp; AI</text>
+      <text x="600" y="294" font-size="12" font-weight="700" letter-spacing="2">INFRASTRUCTURE RESILIENCE</text>
+      <text x="600" y="141" font-size="13" font-weight="700" letter-spacing="1.3">RESEARCH</text><text x="600" y="158" font-size="13" font-weight="700" letter-spacing="1.3">INTEGRATION</text>
+    </g>
+    <g fill="#baffea" filter="url(#skillGlowWide)">
+      <circle r="4"><animateMotion dur="4.8s" repeatCount="indefinite"><mpath href="#skillPathSim"/></animateMotion></circle>
+      <circle r="3.5"><animateMotion dur="5.6s" begin="-2.2s" repeatCount="indefinite"><mpath href="#skillPathGeo"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="5.2s" begin="-1.4s" repeatCount="indefinite"><mpath href="#skillPathAnalytics"/></animateMotion></circle>
+      <circle r="3.5"><animateMotion dur="6s" begin="-3.1s" repeatCount="indefinite"><mpath href="#skillPathCode"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="4.2s" begin="-1.8s" repeatCount="indefinite"><mpath href="#skillPathResilience"/></animateMotion></circle>
+    </g>
+    <g fill="none" stroke="#baffea" stroke-width="1.4" opacity=".8">
+      <circle cx="600" cy="145" r="10" class="skill-hub-pulse"/><circle cx="600" cy="145" r="10" class="skill-hub-pulse delayed"/>
+    </g>
   </svg>
-  <span class="skill-map-caption">An interconnected toolkit for infrastructure, mobility, and resilience research</span>
+  <div class="skill-map-legend"><span><i class="legend-core"></i> Integrated research methods</span><span><i class="legend-flow"></i> Connected technical disciplines</span><span><i class="legend-packet"></i> Active data pathways</span></div>
 </div>
-<div class="skillblock"><h4>Modeling &amp; Simulation</h4><div class="chip-row"><span class="chip">PTV VISUM</span><span class="chip">PTV VISSIM</span><span class="chip">Synchro</span><span class="chip">CARLA</span><span class="chip">HEC-RAS</span></div></div>
+
     <div class="skillblock"><h4>Geospatial &amp; Design</h4><div class="chip-row"><span class="chip">ArcGIS Pro</span><span class="chip">AutoCAD</span><span class="chip">Civil 3D</span><span class="chip">ParkCAD</span><span class="chip">AutoTURN</span></div></div>
     <div class="skillblock"><h4>Analysis &amp; Programming</h4><div class="chip-row"><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">Minitab</span><span class="chip">Statistical modeling</span><span class="chip">Machine learning</span></div></div>
   </section>
@@ -6023,6 +6060,39 @@ html{scroll-behavior:smooth}
 @keyframes skillBranchPulse{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}
 @media(max-width:620px){#skills .research-skill-map{padding:7px 5px}#skills .research-skill-map svg{min-height:100px}#skills .skillblock{margin-left:13px;padding:12px 10px 13px 14px}#skills .skillblock::before{left:-13px;width:13px}#skills .skillblock::after{left:-18px}}
 @media(prefers-reduced-motion:reduce){#skills .skill-map-pulse,#skills .skillblock::after{animation:none!important}#skills .skillblock .chip{transition:none!important}}
+</style>
+<style id="skill-network-hd-motion-upgrade">
+#skills .research-skill-map{position:relative;isolation:isolate;overflow:hidden;margin:0 0 24px;padding:12px 18px 13px;border:1px solid rgba(119,238,202,.32);border-radius:18px;background:radial-gradient(ellipse at 50% 48%,rgba(27,112,83,.3),rgba(5,25,21,.92) 76%),linear-gradient(135deg,#071e19,#0a2b23);box-shadow:inset 0 0 55px rgba(70,225,177,.08),0 16px 42px rgba(0,0,0,.2)}
+#skills .research-skill-map::before{content:"";position:absolute;inset:-30%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 68%,rgba(113,255,211,.055) 74%,transparent 80% 100%);animation:skillRadarSweep 16s linear infinite}
+#skills .research-skill-map::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(115deg,transparent 25%,rgba(139,255,221,.055) 48%,transparent 65%);transform:translateX(-100%);animation:skillGlassSweep 8s ease-in-out infinite}
+#skills .skill-map-topline{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 7px 4px;color:#a8e8cf;font:700 10px/1.3 Arial,sans-serif;letter-spacing:.17em}
+#skills .skill-map-live{display:inline-flex;align-items:center;gap:7px;color:#8de7c8;letter-spacing:.11em}
+#skills .skill-map-live i{width:6px;height:6px;border-radius:50%;background:#aaffdf;box-shadow:0 0 10px #7dffd0;animation:skillLiveBlink 1.6s ease-in-out infinite}
+#skills .research-skill-map svg{position:relative;z-index:1;display:block;width:100%;height:auto;max-height:310px;overflow:visible;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
+#skills .skill-network-lines path{stroke-dasharray:8 9;animation:skillDashTravel 18s linear infinite}
+#skills .skill-network-lines path:nth-child(even){animation-direction:reverse;animation-duration:23s}
+#skills .skill-orbit-a{transform-origin:600px 145px;animation:skillOrbitSpin 24s linear infinite}
+#skills .skill-orbit-b{transform-origin:600px 145px;animation:skillOrbitSpin 32s linear infinite reverse}
+#skills .skill-hub-pulse{transform-origin:600px 145px;animation:skillHubWave 3s ease-out infinite}
+#skills .skill-hub-pulse.delayed{animation-delay:1.5s}
+#skills .skill-map-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;padding:4px 0 1px;color:rgba(210,246,232,.72);font:10px/1.5 Arial,sans-serif;letter-spacing:.035em}
+#skills .skill-map-legend span{display:inline-flex;align-items:center;gap:7px}
+#skills .skill-map-legend i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#aaffdf;box-shadow:0 0 8px rgba(120,255,208,.7)}
+#skills .skill-map-legend .legend-flow{width:17px;height:2px;border-radius:0;background:linear-gradient(90deg,transparent,#aaffdf,transparent)}
+#skills .skill-map-legend .legend-packet{width:5px;height:5px;background:#fff;box-shadow:0 0 10px 2px #79ffd0}
+#skills .skillblock{margin-left:24px;padding:15px 18px 17px 22px;border-color:rgba(117,218,185,.27);background:linear-gradient(112deg,rgba(11,54,43,.84),rgba(7,32,27,.84));box-shadow:inset 0 0 25px rgba(80,217,174,.045),0 8px 22px rgba(0,0,0,.08);transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+#skills .skillblock:hover{border-color:rgba(143,255,216,.58);box-shadow:inset 0 0 30px rgba(80,217,174,.07),0 10px 28px rgba(0,0,0,.16);transform:translateX(3px)}
+#skills .skillblock::before{left:-24px;width:24px;border-top:1px dashed rgba(118,235,195,.8)}
+#skills .skillblock::after{left:-29px;box-shadow:0 0 12px 4px rgba(94,242,190,.6)}
+#skills .skillblock .chip{padding:8px 14px 8px 12px;border-color:rgba(133,221,191,.36);box-shadow:0 3px 10px rgba(0,0,0,.14),inset 0 1px rgba(255,255,255,.5)}
+@keyframes skillDashTravel{to{stroke-dashoffset:-170}}
+@keyframes skillRadarSweep{to{transform:rotate(360deg)}}
+@keyframes skillGlassSweep{0%,20%{transform:translateX(-100%)}65%,100%{transform:translateX(100%)}}
+@keyframes skillOrbitSpin{to{transform:rotate(360deg)}}
+@keyframes skillHubWave{0%{opacity:.9;transform:scale(.65)}85%,100%{opacity:0;transform:scale(5.2)}}
+@keyframes skillLiveBlink{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.3)}}
+@media(max-width:700px){#skills .research-skill-map{padding:10px 8px}#skills .skill-map-topline{font-size:8px;letter-spacing:.1em}#skills .research-skill-map svg{min-height:160px}#skills .skill-map-legend{gap:7px 12px;font-size:9px}#skills .skillblock{margin-left:17px;padding:13px 12px 14px 15px}#skills .skillblock::before{left:-17px;width:17px}#skills .skillblock::after{left:-22px}}
+@media(prefers-reduced-motion:reduce){#skills .research-skill-map::before,#skills .research-skill-map::after,#skills .skill-map-live i,#skills .skill-network-lines path,#skills .skill-orbit,#skills .skill-hub-pulse{animation:none!important}#skills .skillblock{transition:none!important}}
 </style>
 </body>
 </html>
