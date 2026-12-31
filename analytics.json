@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "all_time_pageviews": 240,
-  "last_30_days_visits": 151,
+  "all_time_pageviews": 247,
+  "last_30_days_visits": 157,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "visits": 127
+      "visits": 128
     },
     {
       "code": "PL",
@@ -79,5 +79,5 @@
       "visits": 1
     }
   ],
-  "updated_at": "2026-12-30T15:14:56.352Z"
+  "updated_at": "2026-12-31T15:27:29.685Z"
 }
